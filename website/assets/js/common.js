@@ -32,6 +32,31 @@
     return S.base + 'read.html?t=' + encodeURIComponent(id) + (seg != null ? '&s=' + seg + '#s' + seg : '');
   }
 
+  // Address of a new GitHub issue reporting an error in a passage, with the details filled in.
+  // Issues for all collections are collected in the repository of the site.
+  function issueUrl(t, h, text) {
+    const loc = [h.ref, h.kind === 'n' ? '(note)' : h.kind === 'v' ? '(variant reading)' : ''].filter(Boolean).join(' ');
+    let quote = (text || '').replace(/\u2028/g, ' / ').replace(/\s+/g, ' ').trim();
+    if (quote.length > 400) quote = quote.slice(0, 400) + ' …';
+    const body = [
+      '**Text:** ' + (authorsOf(t) ? authorsOf(t) + ', ' : '') + t.title + ' (' + t.coll + ')',
+      '**File:** ' + t.file + ', line ' + h.line,
+      '**XML:** ' + xmlUrl(t, h.line),
+      loc ? '**Reference:** ' + loc : '',
+      h.ctx ? '**Division:** ' + h.ctx : '',
+      h.loc ? '**Edition:** ' + h.loc : '',
+      '',
+      '**Passage as it stands:**',
+      '> ' + quote,
+      '',
+      '**What is wrong, and what it should read:**',
+      '',
+      ''
+    ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
+    const title = 'Error in ' + t.title + (h.ref ? ' ' + h.ref : '') + ' (' + t.file.split('/').pop() + ', l.' + h.line + ')';
+    return S.repo + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+  }
+
   function authorsOf(t) { return (t.authors || []).filter(Boolean).join(', '); }
 
   function locLabel(loc) { return loc ? 'ed. ' + loc : ''; }
@@ -175,5 +200,5 @@
     return chars + ' chars';
   }
 
-  G.SaritCommon = { S, catalogue, esc, xmlUrl, readerUrl, citation, renderText, scriptClass, converter, looksEnglish, getScript, setScript, copyText, fmtNum, fmtSize, authorsOf, locLabel };
+  G.SaritCommon = { S, catalogue, esc, xmlUrl, readerUrl, issueUrl, citation, renderText, scriptClass, converter, looksEnglish, getScript, setScript, copyText, fmtNum, fmtSize, authorsOf, locLabel };
 })(self);
