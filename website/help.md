@@ -120,6 +120,10 @@ For every hit the site shows as much as the TEI markup provides:
   when a file marks more than one edition).
 * **XML l.** — a link to the exact line of the TEI file on GitHub.
 
+**report error** opens a new issue in the site's GitHub repository, with the
+text, file, line, reference and passage already filled in; describe the error
+and submit it. You need a GitHub account.
+
 **cite** copies a full citation to the clipboard, including the source edition
 named in the TEI header and the file's GitHub address. **Download results**
 saves all hits as a tab-separated file that opens in Excel or LibreOffice.
