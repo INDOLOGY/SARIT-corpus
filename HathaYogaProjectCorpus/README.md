@@ -20,6 +20,9 @@ commit 1948eab, on 2026-12-20; the library dates the data 2026-12-03.
   `txt_IAST/` (the source of the conversion), `html_IAST/` (the HTML served
   by the library), `metadata/` (catalogue records) and
   `curators_overviews/`.
+- `conversion-scripts/sources.py`: the printed editions and manuscripts,
+  divided by hand into TEI fields, with links to scans at the Internet
+  Archive where one was found.
 - `conversion-scripts/convert.py`: the conversion script. Run it with
   `python3 conversion-scripts/convert.py COMMIT DATA_DATE TODAY`.
 - `conversion-report.tsv`: counts of the elements in each file, and whether
