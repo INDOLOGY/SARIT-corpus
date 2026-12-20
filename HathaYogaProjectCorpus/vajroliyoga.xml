@@ -26,6 +26,7 @@
 </publicationStmt>
 <notesStmt>
 <note>TEI conversion of the e-text Y00049 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by HYP team.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>This e-text is a transcription from a manuscript. (Classification as in the Haṭha Yoga Project’s announcement of the release on the Indology list, December 2026, which describes the release as three critical editions, two short works from manuscript and fifteen printed editions.)</note>
 <note>Traditions, according to the Muktabodha catalogue: Yoga.</note>
 <note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>This e-text reproduces an unpublished and untitled work on Vajrolīyoga, preserved in a manuscript in the collection of the Prājña Pāṭhaśālā Maṇḍala, Wai, transcribed by the team affiliated with the Haṭha Yoga Project. This short and unusual text provides direct, detailed instruction for both men and women regarding an advanced Haṭha Yoga practice designed to control, conserve, and redirect the latent energy in human sexual fluids. At times, this requires using the breath to engage the genitals to avoid spilling seed (<hi rend="italic">bindu</hi>) or its female equivalent (<hi rend="italic">rajas</hi>). The text also discusses recommended diet and training practices, such as learning to control one’s flow of urine, that enable the yogī to gradually achieve control over the body.</p></note>
 </notesStmt>
@@ -62,6 +63,7 @@
 </list>
 </change>
 <change when="2026-12-20" who="Dominik Wujastyk">Divided the description of the printed edition or manuscript in the source description into TEI elements, and added links to scans at the Internet Archive where they were found.</change>
+<change when="2026-12-20" who="Dominik Wujastyk">Added a note stating whether the e-text is a critical edition, a transcription from a manuscript or a transcription of a printed edition.</change>
 </revisionDesc>
 </teiHeader>
 <text xml:id="vajroliyoga" xml:lang="sa-Latn">

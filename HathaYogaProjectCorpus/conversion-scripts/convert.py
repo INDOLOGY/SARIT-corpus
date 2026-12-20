@@ -21,7 +21,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sources import SOURCES  # noqa: E402
+from sources import NATURE, SOURCES  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 CORPUS = HERE.parent
@@ -376,6 +376,10 @@ def build_header(cat, meta, overview, stats, source_name):
              f"The library's catalogue record says: “{esc(notes)}” The file was taken from the library's data repository "
              '(<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, '
              f"commit {DATA_COMMIT[:12]}, of {DATA_DATE}; the library gives the date of its data as 2026-12-03) on {TODAY}.</note>")
+    if cat in NATURE:
+        h.append(f"<note>{NATURE[cat]} (Classification as in the Haṭha Yoga Project’s announcement of the "
+                 "release on the Indology list, December 2026, which describes the release as three critical "
+                 "editions, two short works from manuscript and fifteen printed editions.)</note>")
     if trads:
         h.append(f"<note>Traditions, according to the Muktabodha catalogue: {esc(', '.join(trads))}.</note>")
     if genre:
@@ -450,6 +454,8 @@ def build_header(cat, meta, overview, stats, source_name):
     h.append(f'<change when="{TODAY}" who="Dominik Wujastyk">Divided the description of the printed edition or '
              "manuscript in the source description into TEI elements, and added links to scans at the Internet "
              "Archive where they were found.</change>")
+    h.append(f'<change when="{TODAY}" who="Dominik Wujastyk">Added a note stating whether the e-text is a '
+             "critical edition, a transcription from a manuscript or a transcription of a printed edition.</change>")
     h.append("</revisionDesc>")
     h.append("</teiHeader>")
     return "\n".join(h)

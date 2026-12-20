@@ -142,3 +142,16 @@ SOURCES = {
     "Y00072": skanda(6, "Nāgarakhaṇḍa, adhyāyas 261–263",
                      "piba_the-skanda-mahapuranam-part-6-1987-delhi-nag-publishers"),
 }
+
+
+# The nature of each e-text, following the Haṭha Yoga Project's announcement of
+# the release on the Indology list (December 2026): "It includes e-texts of
+# three critical editions (Khecarīvidyā, Śivasaṃhitā, and the ERC funded
+# Dattātreyayogaśāstra), two short works from manuscript
+# (Aṣṭāṅgayoganirūpaṇa, Vajroliyoga), and fifteen printed editions."
+CRITICAL = "This e-text is a critical edition."
+MANUSCRIPT = "This e-text is a transcription from a manuscript."
+PRINTED = "This e-text is a transcription of a printed edition."
+NATURE = {cat: PRINTED for cat in SOURCES}
+NATURE.update({"Y00009": CRITICAL, "Y00014": CRITICAL, "Y00060": CRITICAL,
+               "Y00005": MANUSCRIPT, "Y00049": MANUSCRIPT})
