@@ -91,6 +91,24 @@ catalogue records say "From the Haṭha Yoga Project", published there in
 December 2026 under catalogue numbers Y00005–Y00072. They include works such as
 the Dattātreyayogaśāstra, the Khecarīvidyā and the Gorakṣasaṃhitā.
 
+The [Haṭha Yoga Project](https://yoga.ames.ox.ac.uk/hyp/) (HYP) ran from 2015
+to 2021 at SOAS University of London, with team members at the École française
+d'Extrême-Orient in Pondicherry. It was funded by a Consolidator Grant of the
+European Research Council ("The Hatha Yoga Project: Mapping Indian and
+Transnational Traditions of Physical Yoga through Philology and Ethnography",
+[grant agreement no. 647963](https://cordis.europa.eu/project/id/647963)).
+Its principal investigator was James Mallinson; the team included Mark
+Singleton, Jason Birch, Daniela Bevilacqua, S. V. B. K. V. Gupta, Priyanka
+Avula, Ramya Rajagopal and Eloisa Stuparich. The project's primary aim was to
+chart the history of physical yoga practice by means of philology, together
+with ethnographic fieldwork among practitioners. Its results include critical
+editions and annotated translations of ten Sanskrit texts on haṭha yoga, as
+well as monographs, articles and the
+[Haṭhapradīpikā Online](https://yoga.ames.ox.ac.uk/hp/) edition; see the
+project's [publications](https://yoga.ames.ox.ac.uk/hyp/publications/).
+Muktabodha's catalogue records attribute the e-texts in this collection to the
+project.
+
 Muktabodha publishes these e-texts under CC BY-NC 4.0. The 20 TEI versions
 searched on this site were converted in December 2026 and are distributed under
 CC BY-NC-SA 4.0. They are kept in the
