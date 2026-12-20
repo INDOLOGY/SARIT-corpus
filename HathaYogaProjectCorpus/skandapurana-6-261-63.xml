@@ -36,7 +36,7 @@
 </listBibl>
 <listBibl>
 <head>Source of the e-text, according to the Muktabodha catalogue</head>
-<bibl>Edition: "Śrīskandamahāpurāṇam", vols. 1–7. Delhi: Nag Publishers, 1987.</bibl>
+<bibl><title level="m">Śrīskandamahāpurāṇam</title><pubPlace>Delhi</pubPlace><publisher>Nag Publishers</publisher><date when="1987">1986–1987</date><extent>7 vols.</extent><biblScope unit="volume">6</biblScope><biblScope unit="section">Nāgarakhaṇḍa, adhyāyas 261–263</biblScope><ref type="url" target="https://archive.org/details/piba_the-skanda-mahapuranam-part-6-1987-delhi-nag-publishers">Scan of vol. 6 at the Internet Archive</ref><note>Muktabodha cites the set (vols. 1–7, 1987) without naming the volume. The volume was chosen from the order of the khaṇḍas in this edition (one khaṇḍa a volume) and has not been checked against the scan.</note></bibl>
 <bibl><note>Type of source: printed edition.</note></bibl>
 </listBibl>
 </sourceDesc>
@@ -44,6 +44,7 @@
 <encodingDesc>
 <editorialDecl>
 <p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The description of the printed edition or manuscript in the source description was divided into TEI elements (editor, title, series, place, publisher, date, volume and pages) by hand from the Muktabodha catalogue record; links to scans of the edition at the Internet Archive were added where one was found.</p>
 <p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
 <segmentation>
 <p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
@@ -60,6 +61,7 @@
 <item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
 </list>
 </change>
+<change when="2026-12-20" who="Dominik Wujastyk">Divided the description of the printed edition or manuscript in the source description into TEI elements, and added links to scans at the Internet Archive where they were found.</change>
 </revisionDesc>
 </teiHeader>
 <text xml:id="skandapurana-6-261-63" xml:lang="sa-Latn">

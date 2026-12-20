@@ -20,6 +20,9 @@ import sys
 import unicodedata
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sources import SOURCES  # noqa: E402
+
 HERE = Path(__file__).resolve().parent
 CORPUS = HERE.parent
 ORIG = CORPUS / "originals"
@@ -391,10 +394,13 @@ def build_header(cat, meta, overview, stats, source_name):
     h.append("</listBibl>")
     h.append("<listBibl>")
     h.append("<head>Source of the e-text, according to the Muktabodha catalogue</head>")
-    if edition:
-        h.append(f'<bibl>Edition: {esc(edition)}</bibl>')
-    if ms:
-        h.append(f'<bibl>Manuscript: {esc(ms)}</bibl>')
+    if cat in SOURCES:
+        h.extend(SOURCES[cat])
+    else:
+        if edition:
+            h.append(f'<bibl>Edition: {esc(edition)}</bibl>')
+        if ms:
+            h.append(f'<bibl>Manuscript: {esc(ms)}</bibl>')
     if typ:
         h.append(f"<bibl><note>Type of source: {esc(typ)}.</note></bibl>")
     h.append("</listBibl>")
@@ -405,6 +411,9 @@ def build_header(cat, meta, overview, stats, source_name):
     h.append("<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted "
              "to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets "
              "of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>")
+    h.append("<p>The description of the printed edition or manuscript in the source description was divided into "
+             "TEI elements (editor, title, series, place, publisher, date, volume and pages) by hand from the Muktabodha "
+             "catalogue record; links to scans of the edition at the Internet Archive were added where one was found.</p>")
     h.append("<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; "
              "or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. "
              "Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) "
@@ -438,6 +447,9 @@ def build_header(cat, meta, overview, stats, source_name):
     h.append("<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>")
     h.append("</list>")
     h.append("</change>")
+    h.append(f'<change when="{TODAY}" who="Dominik Wujastyk">Divided the description of the printed edition or '
+             "manuscript in the source description into TEI elements, and added links to scans at the Internet "
+             "Archive where they were found.</change>")
     h.append("</revisionDesc>")
     h.append("</teiHeader>")
     return "\n".join(h)
