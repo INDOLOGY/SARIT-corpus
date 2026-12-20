@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__vajroliyoga" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Vajroliyoga</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>HYP team</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00049).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00049 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by HYP team.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>This e-text reproduces an unpublished and untitled work on Vajrolīyoga, preserved in a manuscript in the collection of the Prājña Pāṭhaśālā Maṇḍala, Wai, transcribed by the team affiliated with the Haṭha Yoga Project. This short and unusual text provides direct, detailed instruction for both men and women regarding an advanced Haṭha Yoga practice designed to control, conserve, and redirect the latent energy in human sexual fluids. At times, this requires using the breath to engage the genitals to avoid spilling seed (<hi rend="italic">bindu</hi>) or its female equivalent (<hi rend="italic">rajas</hi>). The text also discusses recommended diet and training practices, such as learning to control one’s flow of urine, that enable the yogī to gradually achieve control over the body.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Vajroliyoga</title>. Muktabodha Digital Library, catalogue number Y00049. <note>File “Y00049 - vajroliyoga.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Manuscript: Prajñāpāṭhaśālā, Wai. Ms. L.No. 6-4/399.</bibl>
+<bibl><note>Type of source: manuscript.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00049, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 0 page or folio breaks (pb) and 6 notes; 33 verse groups (61 lines), 4 paragraphs, 2 headings, 0 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="vajroliyoga" xml:lang="sa-Latn">
+<body>
+<div>
+<head>atha yogaśāstraprāraṃbhaḥ || śrīḥ ||</head>
+<head>śrīgaṇeśāya namaḥ || śrīkṛṣṇāya gurave namaḥ || ||</head>
+<lg n="1"><l>svecchayā vartamāno ’pi yogoktair niyamair vinā |</l><l>vajrolī yo vijānāti sa yogī siddhibhājanaṃ || 1 ||</l></lg>
+<lg n="2"><l>tatra vastudvayaṃ vakṣye durlabhaṃ yasya kasya cit |</l><l>kṣīraṃ caikaṃ dvitīyaṃ tu nārī ca vaśavartinī || 2 ||</l></lg>
+<lg n="3"><l>mehanena śanaiḥ samyag ūrdhvākuñcanam abhyaset |</l><l>puruṣo vāpi nārī vā vajrolīsiddhim āpnuyāt || 3 ||</l></lg>
+<lg n="4"><l>cittāyattaṃ nṛṇāṃ śukraṃ śukrāyattaṃ tu jīvitam | <note>[ms. -yataṃ x2]</note></l><l>tasmāc chukraṃ manaś caiva rakṣaṇīyaṃ prayatnataḥ || 4 ||</l></lg>
+<lg n="5"><l>svayaṃ digambaro bhūtvā uttānāyas tathoparī |</l><l>aṅganyāsaṃ tataḥ kṛtvā mantratantravidhānataḥ || 5 ||</l></lg>
+<lg n="6"><l>pādoruṇoni nābhīṣu stanayoś ca lalāṭake |</l><l>śīrṣe nyāsaṃ vidhāyātha mūlamantreṇa tattvavit || 6 ||</l></lg>
+<lg><l>māyāmūlaṃ samuccārya reto muñceti yugmakaṃ ||</l></lg>
+<lg n="6"><l>hrīṃ muñca muñca || 6 ||</l></lg>
+<lg><l>vāgbhavaṃ kāmabījaṃ ca samuccārya bhe o (?) japet ||</l></lg>
+<p>aiṃ klīṃ svāhā ||</p>
+<lg n="7"><l>tataḥ śaktiṃ nijāṃ kṛtvā kuñcaṃ dhṛtvā manuṃ paṭhet || 7 ||</l></lg>
+<lg n="8"><l>liṅge yonau tathā yaś cā prāṇāyāmān samabhyaset |</l><l>śītalīkumbhakaṃ kuryāt vāmadakṣiṇayogataḥ || 8 ||</l></lg>
+<lg n="9"><l>saṃkete nakhaṃ pītvā nārī mandaṃ ca niḥśvaset |</l><l>ayonau dṛḍham āliṅgya yonau liṅgaṃ na cārpayet || 9 ||</l></lg>
+<lg n="10"><l>tatas tv adharapānaṃ ca parasparam athācaret |</l><l>parasparam athāliṅget yāvat prasevedasaṃbhavaḥ || 10 ||</l></lg>
+<lg n="11"><l>yadi skhaled bahir vīryaṃ tadā svedena marddayet |</l><l>yadi bindur na skhalati punar āliṅgya kāminī || 11 ||</l></lg>
+<lg n="12"><l>yonau liṅgaṃ cārpayed vā yathā bindu pated bahiḥ |</l><l>patite ca punaḥ svedajalena parimardayet || 12 ||</l></lg>
+<lg n="13"><l>sarvāṅgāni tataḥ paścāt tu liṅgavīryeṇa yatnataḥ |</l><l>evaṃ dinatrayaṃ kṛtvā strivāraṃ pratyahaṃ tataḥ || 13 ||</l></lg>
+<p>iti śrānti ||</p>
+<lg n="14"><l>trivāraṃ pratyahaṃ kuryān nyāsam ekaṃ prayatnataḥ |</l><l>jātaśramaṃ tataḥ snātuṃ viparītāṃ nijopari || 14 || <note>[ms. stātuṃ]</note></l></lg>
+<lg n="15"><l>kṛtvā kucau tu saṃpīḍya śītalī kārayet tataḥ |</l><l>pāyaye ca svaraṃ tadvad vāmadakṣiṇayogataḥ |</l><l>śaranālena phūtkāraṃ vā yo saṃcārakāraṇāt || 15 ||</l></lg>
+<lg n="16"><l>kuryāc chanaiḥ śanair yogī yāvac chaktiḥ prajāyate |</l><l>tato maithunakāle tu patad binduṃ samunnayet || 16 ||</l></lg>
+<lg n="17"><l>vajrabandhaṃ samāpīḍya kuṃbhayitvā tu mārutam | <note>[ms. kuṃbhaïtvā]</note></l><l>calad binduṃ samākṛṣya manas tatraiva dhārayet || 17 ||</l></lg>
+<lg n="18"><l>jātīphalaṃ ca kṣīraṃ ca navanītaṃ tathaiva ca |</l><l>bhakṣayed uttamaṃ vāsatāmbūlaṃ rasasaṃyutaṃ || 18 || <note>[ms. vasta-]</note></l></lg>
+<lg n="19"><l>vāraṃ vāraṃ tato mantraṃ japed eva raman mudā |</l><l>brahmākṣaraṃ lakārakāyeti śaktiḥ || bindunādasamanvitaṃ || 19 ||</l></lg>
+<lg n="20"><l>bījam etat priyaṃ devyāḥ sarveśvaryapradāyakaṃ |</l><l>siddhidaṃ durlabhaṃ loke japa tatra punaḥ punaḥ || 20 ||</l></lg>
+<lg n="21"><l>evam abhyāsato bindu na yonau patati kva cit | <note>[ms. yo yānau]</note></l><l>itthaṃ maithunaśaktiḥ syāt durmadāv api kāminī |</l><l>marddayed yogayuktātmā śataśo nātra saṃśayaḥ || 21 ||</l></lg>
+<lg n="22"><l>evaṃ bindau sthire yāte mṛtyuṃ jayati sarvathā |</l><l>maraṇaṃ bindupātena jīvanaṃ bindudhāraṇāt || 22 ||</l></lg>
+<lg n="23"><l>evam abhyāsato nārī yadi retasam uddharet | <note>[ms. abhyāsate]</note></l><l>dehe sthiratvam āyāti vajrolyābhyāsayogataḥ || 23 ||</l></lg>
+<lg n="24"><l>abhyāsasya kramaṃ vakṣye nārīṇāṃ ca śanaiḥ śanaiḥ |</l><l>bahiḥ śiśnagataṃ śukraṃ yadi skhalati kāmataḥ || 24 ||</l></lg>
+<lg n="25"><l>ṭaṭikāmukham ākuñcya maṇiṃ tatra praveśayet |</l><l>samuddharet samākṛṣya vāyunā tena vartmanā || 25 ||</l></lg>
+<lg n="26"><l>tadā sṛtau rajo nāśaṃ na gacchati kadā cana |</l><l>mūlādhāre ca nārīṇāṃ sabinduṃ nādatāṃ vrajet || 26 ||</l></lg>
+<lg n="27"><l>ayaṃ yogaḥ puṇyavatāṃ siddhe saṃsāriṇāṃ na hi |</l><l>amunāṃ siddhim āpnoti yogād yogaḥ pravartate || 27 ||</l></lg>
+<p>ayaṃ bhāvaḥ nirvāte vilāsamandire nānāprakāreṇa priyayā saha vilāsaṃ kurvan patad bindum apānena huṅkārasahitena balād ūrdhvam ākṛṣya śītalīṃ kuryāt || idam atra paryavasitaṃ yogī yadā ramyastriyaṃ gacchan yogaṃ ca vāñchati akṛṣyamāṇenāpānena retaḥ samānīrayeta garbham ādadhāmīty abhidhāya liṅgam yonau vinikṣipet || yadi tasyā garbhaṃ na vāñchati tadā kriṣiprāṇena vīryam ūrdhvam ākarṣayet || te retasā reta ādadhāmīty abhidhāya yogī jītaretā bhavati || tad uktaṃ bṛhadāraṇyake || atha yām iched garbhaṃ dadhīteti tasyām ardhaṃ liṅgaṃ niṣṭhāya mukhena mukhaṃ sandhāyābhiprāṇāpānyād indriyeṇa retasā retasyā reta ādada ity aretā bhavati || atha yām icched garbhaṃ dadhīteti tasyām arthaṃ niṣṭhā mukhena mukhaṃ sandhāyā prānyābhiprāṇyādīndriyeṇa retasāreta ādadhāmīti garbhiṇy eva bhavati || śivayoge ||</p>
+<lg><l>stokaṃ stokaṃ tyajen mūtram ūrdhvam ākṛṣya tat punaḥ ||</l></lg>
+<lg><l>gurūpadeśamārgeṇa pratyahaṃ yaḥ samācaret ||</l></lg>
+<lg><l>bindusiddhir bhavet tasya sarvasiddhipradāyinī ||</l></lg>
+<p>etasya ṣaṇmāsābhyāsena śatāṅganopabhoge pi na bindupātaḥ anyac ca purīṣatyāge aṅgulibhir yonisthānaṃ svasya prapīḍayet || dvitīyahastena liṅgaṃ bandhayet || evaṃ mutratyāgakāle gudākuñcane purīṣarodhaḥ śanaiḥ śanaiḥ kārya evaṃ tāvad abhyaset || yāvat svayaṃ mūtrapurīṣe kābhedena bhavataḥ || etadabhyāsato ’pi bindusiddhir bhavati || prathamo ’yaṃ yogaḥ paścād vajrolīkāmukayogī vāṃseyaṃ [?] vajroly eva kiṃ cid viśeṣavatī amarolī ca na bhidyate || yena kena prakāreṇa bindu yatnena dhārayet || daivāc ced bhavati bhage melanaṃ candrasūryayoḥ || amarolī samākhyātā enāṃ nālena śoṣayet || dattvā binduṃ svato yogī bandhayed yonimudrayā || sahajoli samākhyātā sarvatantreṣu gopitā || saṃjñābhedād bhaved bhedaḥ kārye tu tulyagatitrayam || tathā ca svabindor ūrdhvaṃ nayanaṃ vajrolī || bhage raktena saha mīlitasya bindor ūrdhvaṃ nayanaṃ amarolī svadehe saraktasya kevalasya svabindor ūrdhvaṃ nayanaṃ sahajolīti vivekaḥ || ikṣabhikṣatilavaṅgamāraṇaṃ tālakābhraviṣasūtaṭaṃkaṇaṃ || bhānuvajriyayasānumarditambho narendrakutāraparvataṃ || || || cha || ||</p>
+</div>
+</body>
+</text>
+</TEI>

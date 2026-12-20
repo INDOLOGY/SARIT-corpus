@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__dattatreyayogasastra" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Dattātreyayogaśāstra</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>James Mallinson, November 11, 2022</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00014).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00014 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by James Mallinson, November 11, 2022.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Vaiṣṇava General.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>This e-text of the <hi rend="italic">Dattātreyayogaśāstra</hi> presents the critical text as reconstituted by Jim Mallinson. One of the primary outputs of the Haṭha Yoga Project, this forms volume five in the series published by L’Institut français de Pondichéry (IFP). As part of this ERC-funded project, it has been made available to the public in an open-access format. The analysis that follows is distilled from Mallinson’s extensive exploration of this important work.</p><p>Composed somewhere in South India, perhaps in the Telugu country around 1200 CE, the <hi rend="italic">Dattātreyayogaśāstra</hi> is the first manual entirely dedicated to yogic practice that teaches from the perspective of a Vaiṣṇava ascetic tradition. The frame story speaks of a brahman sage named Sāṃkṛti who has wandered the world seeking to understand yoga. Finally, he encounters Dattātreya, here understood to be a sage and not a god, who is in the middle of giving a discourse on yoga to his existing disciples. After welcoming Sāṃkṛti, Dattātreya presents to him “everything” he knows about yoga. In other words, instead of transmitting a single lineage’s understanding of yoga practices, Dattātreya compiles and imparts a compendium of previously unrelated teachings drawn from a range of sources, many of which are directly ascribed to the sages Yājñavalkya, Kapila, and occasionally Ādinātha. By the end of the text, Dattātreya tells Sāṃkṛti that all that is left for him to do is to go practice what has been taught. A key feature of the text is that the brahman Sāṃkṛti, despite being a sage invested in the study of yoga, seems entirely ignorant of both Śākta tantric and Nātha traditions, to the extent of never having heard of Ādinātha. If we take Sāṃkṛti as a stand-in for the <hi rend="italic">Dattātreyayogaśāstra</hi>’s intended audience, this suggests that one of the primary objectives of this work is to introduce and disseminate such teachings, particularly the practice of Haṭha Yoga, among new audiences, such as Vaiṣṇava communities.</p><p>In fact, despite its Vaiṣṇava commitments, there is surprisingly little overlap between the teachings of the <hi rend="italic">Dattātreyayogaśāstra</hi> and the innovative yoga traditions of early Vaiṣṇava lineages as preserved in the Pāñcarātra and Vaikhānasa Āgamas. Instead, as Mallinson demonstrates, the <hi rend="italic">Dattātreyayogaśāstra</hi> seems to be familiar with at least two foundational works from the Nātha tradition of Haṭha Yoga: the <hi rend="italic">Amaraugha</hi> and the <hi rend="italic">Vivekamārtaṇḍa</hi>. Though the text incorporates the fourfold schema of yoga methods—which Jason Birch has shown originates in the textual milieu of the <hi rend="italic">Amaraugha</hi>, most likely within the Nātha monastery at Kadri—all but 36 of the text’s 193 verses are dedicated to Haṭha Yoga. It is also indebted to these sources for its teachings of eight practices variously referred to as ‘<hi rend="italic">bandha</hi>s’ or <hi rend="italic">mudrā</hi>s. To these, for the first time in our surviving literature, the <hi rend="italic">Dattātreya</hi> adds the practice of <hi rend="italic">vajrolī</hi>, which it discusses in some detail. Other key innovations, as Mallinson demonstrates, include fusing a physical approach to yoga with an <hi rend="italic">aṣṭāṅga</hi> yoga framework modeled on the presentation given in the <hi rend="italic">Patañjaliyogaśāstra</hi> and <hi rend="italic">Yogayājñavalkya</hi>, and instruction in the simple alternate-nostril mode of breath retention (<hi rend="italic">sahita kumbhaka</hi>), contrasted with the spontaneous retention of breath (<hi rend="italic">kevala kumbhaka</hi>). Unlike the authors of most yoga texts, who reuse and repurpose prior textual traditions, the author of the <hi rend="italic">Dattātreyayogaśāstra</hi> seems to have composed all of its verses himself, a dynamic which makes this text particularly useful for the comparative dating of the rest of the corpus. The <hi rend="italic">Dattātreyayogaśāstra</hi> is a key but unacknowledged source for the <hi rend="italic">Śivasaṃhitā</hi>, <hi rend="italic">Haṭhapradīpikā</hi>, <hi rend="italic">Haṭharatnāvalī</hi>, and <hi rend="italic">Yogatattvopaniṣad</hi>. It is also cited by name in a number of important early-modern compendiums and commentaries.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Dattātreyayogaśāstra</title>. Muktabodha Digital Library, catalogue number Y00014. <note>File “Y00014 - dattAtreyayogazAstra.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: James Mallinson (Ed.), "The Dattātreyayogaśāstra", Collection Indologie 162, Haṭha Yoga Series 5. Pondicherry: Institut Français de Pondichéry / École française d'Extrême-Orient, 2024.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00014, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 48 page or folio breaks (pb) and 0 notes; 205 verse groups (388 lines), 29 paragraphs, 0 headings, 0 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="dattatreyayogasastra" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="69"/>
+<lg n="1"><l>yogihṛtkamalāvāsaṃ saguṇaṃ nirguṇaṃ punaḥ |</l><l>viṣṇuṃ vande yogagamyaṃ cidrūpaṃ vighnaśāntaye || 1 ||</l></lg>
+<lg n="2"><l>sāṃkṛtir munivaryo 'sau bhūtalaṃ yogalipsayā |</l><l>sakalaṃ paricaṅkramya naimiṣāraṇyam āptavān || 2 ||</l></lg>
+<lg n="3"><l>sugandhinānākusumaiḥ svādumatphalasaṃyutaiḥ |</l><l>śākhibhiḥ śobhitaṃ puṇyaṃ jalakāsāramaṇḍitam || 3 ||</l></lg>
+<lg n="4"><l>sa munis tatra vicaran dadarśāmrataror adhaḥ |</l><l>vedikāyāṃ samāsīnaṃ dattātreyaṃ mahāmunim || 4 ||</l></lg>
+<lg n="5"><l>dṛḍhapadmāsanenāpi nāsāgrārpitayā dṛśā |</l><pb n="70"/><l>ūrumadhyagatottānapāṇiyugmena śobhitam || 5 ||</l></lg>
+<lg n="6"><l>tataḥ praṇamya tam ṛṣiṃ dattātreyaṃ sa sāṃkṛtiḥ |</l><l>tacchiṣyaiḥ saha tatraiva sammukhaṃ copaviṣṭavān || 6 ||</l></lg>
+<lg n="7"><l>tadaiva sa munir yogād viramya svapuraḥsthitam |</l><l>uvāca sāṃkṛtiṃ prītipūrvakaṃ svāgataṃ vacaḥ || 7 ||</l></lg>
+<lg n="8"><l>sāṃkṛte kathaya tvaṃ māṃ kim uddiśya ihāgataḥ |</l><l>iti pṛṣṭaḥ sa taṃ prāha yogaṃ jñātum ihāgataḥ || 8 ||</l></lg>
+<p>śrīdattātreya uvāca</p>
+<lg n="9"><l>yogo hi bahudhā brahman tat sarvaṃ kathayāmi te |</l><l>mantrayogo layaś caiva haṭhayogas tṛtīyakaḥ || 9 ||</l></lg>
+<lg n="10"><l>rājayogaś caturthaḥ syād yogānām uttamaḥ smṛtaḥ |</l><pb n="71"/><l>ārambhaś ca ghaṭaś caiva tathā paricayaḥ smṛtaḥ || 10 ||</l></lg>
+<lg n="11"><l>niṣpattiś cety avasthāś ca catasraḥ parikīrtitāḥ |</l><l>eteṣāṃ vistaraṃ vakṣye yadi tvaṃ śrotum icchasi || 11 ||</l></lg>
+<p>[mantrayogaḥ]</p>
+<lg n="12"><l>aṅgeṣu mātṛkānyāsapūrvaṃ mantraṃ japet sudhīḥ |</l><l>ekena cāpi siddhiḥ syān mantrayogaḥ sa ucyate || 12 ||</l></lg>
+<lg n="13"><l>mṛdus tasyādhikārī syād dvādaśābdais tu sādhanāt |</l><l>prāyeṇa labhate jñānaṃ siddhīś caivāṇimādikāḥ || 13 ||</l></lg>
+<pb n="72"/>
+<lg n="14"><l>alpabuddhir imaṃ yogaṃ sevate sādhakādhamaḥ |</l><l>mantrayogo hy ayaṃ prokto yogānām adhamaḥ smṛtaḥ || 14 ||</l></lg>
+<p>[layayogaḥ]</p>
+<lg n="15"><l>layayogaś cittalayāt saṃketais tu prajāyate |</l><l>ādināthena saṃketāḥ sārdhakoṭiḥ prakīrtitāḥ || 15 ||</l></lg>
+<p>sāṃkṛtir uvāca</p>
+<lg n="16"><l>bhagavann ādinātho hi ko 'yaṃ puruṣa ucyate || 16 ||</l></lg>
+<p>dattātreya uvāca</p>
+<lg n="17"><l>mahādevasya nāmāni ādināthaś ca bhairavaḥ |</l><l>śabareśaś ca devo 'yaṃ līlayā vicaran prabhuḥ || 17 ||</l></lg>
+<pb n="73"/>
+<lg n="18"><l>śrīkaṇṭhaparvate gauryā saha pramathanāyakaiḥ |</l><l>vindhye śrīparvate caiva kadalīvanagocare || 18 ||</l></lg>
+<lg n="19"><l>girikūṭe citrakūṭe sapādaniyate girau |</l><l>kṛpayaikaikasaṃketaṃ śabarebhyo hi dattavān || 19 ||</l></lg>
+<lg n="20"><l>tāni sarvāṇi vaktuṃ hi nānyaḥ śaknoti taṃ vinā |</l><l>kāni cit kathayiṣyāmi sahajābhyāsavat sukham || 20 ||</l></lg>
+<lg n="21"><l>tiṣṭhan gacchan svapan bhuñjan dhyāyec chūnyam ahar niśam |</l><l>ayam eko hi saṃketa ādināthena bhāṣitaḥ || 21 ||</l></lg>
+<lg n="22"><l>nāsāgradṛṣṭimātreṇa aparaḥ parikīrtitaḥ |</l><pb n="74"/><l>śiraḥpāścātyabhāgasya dhyānaṃ mṛtyuṃjayo 'paraḥ || 22 ||</l></lg>
+<lg n="23"><l>bhrūmadhyadṛṣṭimātreṇa paraḥ saṃketa ucyate |</l><l>līlāvibhūtilepaś ca uttamaḥ parikīrtitaḥ || 23 ||</l></lg>
+<lg n="24"><l>svasya dakṣiṇapādasya aṅguṣṭhe laya uttamaḥ |</l><l>uttānaśavavad bhūmau śayanaṃ cottamottamaḥ || 24 ||</l></lg>
+<lg n="25"><l>śithilo nirjane deśe kuryāc cet siddhim āpnuyāt |</l><l>evaṃ ca bahusaṃketān kathayām āsa śaṅkaraḥ || 25 ||</l></lg>
+<lg n="26"><l>saṃketair bahubhiś cānyair yaś cittasya layo bhavet |</l><pb n="75"/><l>sa eva layayogaḥ syād haṭhayogam ataḥ śṛṇu || 26 ||</l></lg>
+<p>[haṭhayogaḥ]</p>
+<lg n="27"><l>yamaś ca niyamaś caiva āsanaṃ ca tataḥ param |</l><l>prāṇāyāmaś caturthaḥ syāt pratyāhāras tu pañcamaḥ || 27 ||</l></lg>
+<lg n="28"><l>tatas tu dhāraṇā proktā dhyānaṃ saptamam ucyate |</l><l>samādhir aṣṭamaḥ proktaḥ sarvapuṇyaphalapradaḥ || 28 ||</l></lg>
+<lg n="29"><l>evam aṣṭāṅgayogaṃ ca yājñavalkyādayo viduḥ |</l><l>kapilādyās tathā siddhā haṭhaṃ kuryus tadanyathā || 29 ||</l></lg>
+<lg n="30"><l>tad yathā ca mahāmudrā mahābandhas tathaiva ca |</l><l>tataś ca khecarīmudrā bandho jālandharas tathā || 30 ||</l></lg>
+<pb n="76"/>
+<lg n="31"><l>uḍḍiyāṇaṃ mūlabandho viparītakṛtis tathā |</l><l>vajrolī cāmarolī ca sahajolī tridhā matā || 31 ||</l></lg>
+<lg><l>eteṣāṃ lakṣaṇaṃ vakṣye kartavyaṃ ca viśeṣataḥ |</l></lg>
+<p>[yamo niyamaś ca]</p>
+<lg n="32"><l>yamā ye daśa saṃproktā ṛṣibhis tattvadarśibhiḥ || 32 ||</l></lg>
+<lg n="33"><l>laghvāhāras tu teṣv eko mukhyo bhavati nāpare |</l><l>ahiṃsā niyameṣv ekā mukhyā bhavati sāṃkṛte || 33 ||</l></lg>
+<p>[āsanam]</p>
+<pb n="77"/>
+<lg n="34"><l>caturāśītilakṣeṣu āsaneṣūttamaṃ śṛṇu |</l><l>ādināthena saṃproktaṃ padmāsanam ihocyate || 34 ||</l></lg>
+<lg n="35"><l>uttānau caraṇau kṛtvā ūrusaṃsthau prayatnataḥ |</l><l>ūrumadhye tathottānau pāṇī kṛtvā tato dṛśau || 35 ||</l></lg>
+<lg n="36"><l>nāsāgre vinyased rājadantamūlaṃ ca jihvayā |</l><l>uttabhya cibukaṃ vakṣasy āsthāpya pavanaṃ śanaiḥ || 36 ||</l></lg>
+<lg n="37"><l>yathāśaktyā samākṛṣya pūrayed udaraṃ śanaiḥ |</l><l>yathāśaktyaiva paścāt tu recayet pavanaṃ śanaiḥ || 37 ||</l></lg>
+<pb n="78"/>
+<lg n="38"><l>idaṃ padmāsanaṃ proktaṃ sarvavyādhivināśanam |</l><l>durlabhaṃ yena kenāpi dhīmatā labhyate bhuvi || 38 ||</l></lg>
+<lg n="39"><l>sāṃkṛte śṛṇu sattvastho yogābhyāsakramaṃ mayā |</l><l>vakṣyamāṇaṃ prayatnena yogānāṃ sarvalakṣaṇaiḥ || 39 ||</l></lg>
+<lg n="40"><l>yuvāvastho 'pi vṛddho vā vyādhito vā śanaiḥ śanaiḥ |</l><l>abhyāsāt siddhim āpnoti sarvayogeṣv atandritaḥ || 40 ||</l></lg>
+<lg n="41"><l>brāhmaṇaḥ śramaṇo vāpi bauddho vāpy ārhato 'pi vā |</l><l>kāpāliko vā cārvākaḥ śraddhayā sahitaḥ sudhīḥ || 41 ||</l></lg>
+<pb n="79"/>
+<lg n="42"><l>yogābhyāsarato nityaṃ sarvasiddhim avāpnuyāt |</l><l>kriyāyuktasya siddhiḥ syād akriyasya kathaṃ bhavet || 42 ||</l></lg>
+<lg n="43"><l>na śāstrapāṭhamātreṇa yogasiddhiḥ prajāyate |</l><l>muṇḍito daṇḍadhārī vā kāṣāyavasano 'pi vā || 43 ||</l></lg>
+<lg n="44"><l>nārāyaṇavado vāpi jaṭilo bhasmalepanaḥ |</l><l>namaḥśivāyavākyo vā bāhyārcāpūjako 'pi vā || 44 ||</l></lg>
+<lg n="45"><l>sthānadvādaśapuṇḍro vā mālābhir bahubhūṣitaḥ |</l><l>kriyāvihīno vā krūraḥ kathaṃ siddhim avāpnuyāt || 45 ||</l></lg>
+<pb n="80"/>
+<lg n="46"><l>na veṣadhāraṇaṃ siddheḥ kāraṇaṃ na ca tatkathā |</l><l>kriyaiva kāraṇaṃ siddheḥ satyam eva tu sāṃkṛte || 46 ||</l></lg>
+<lg n="47"><l>śiśnodarārthaṃ yogasya kathayā veṣadhāriṇaḥ |</l><l>anuṣṭhānavihīnās tu vañcayanti janān kila || 47 ||</l></lg>
+<lg n="48"><l>uccāvacair vipralambhair yatante 'kuśalā narāḥ |</l><l>yogino vayam ity evaṃ mūḍhā bhogaparāyaṇāḥ || 48 ||</l></lg>
+<lg n="49"><l>śanais tathāvidhān jñātvā yogābhyāsavivarjitān |</l><pb n="81"/><l>kṛtārthān vacanair eva varjayed veṣadhāriṇaḥ || 49 ||</l></lg>
+<lg n="50"><l>yatas te vighnabhūtāḥ syur yogābhyāsasya sarvadā |</l><l>varjayet tat prayatnena sadṛśān buddhijān priyān || 50 ||</l></lg>
+<lg n="51"><l>prathamābhyāsakāle tu vighnāḥ syur vividhā mune |</l><l>ālasyaṃ prathamo vighno dvitīyas tu prakathyate || 51 ||</l></lg>
+<lg n="52"><l>pūrvoktadhūrtagoṣṭhī ca tṛtīyo mantrasādhanam |</l><l>caturtho dhātuvādaḥ syāt pañcamaḥ khanyavādakam || 52 ||</l></lg>
+<pb n="82"/>
+<lg n="53"><l>evaṃ bahuvidhā vighnā mṛgatṛṣṇāsamā mune |</l><l>sthirāsanasya jāyante tān jñātvā saṃtyajet sudhīḥ || 53 ||</l></lg>
+<p>[prāṇāyāmaḥ]</p>
+<lg n="54"><l>prāṇāyāmaṃ tataḥ kuryāt padmāsanagataḥ sadā |</l><l>suśobhanaṃ maṭhaṃ kuryāt sūkṣmadvāraṃ tu nirvraṇam || 54 ||</l></lg>
+<lg n="55"><l>suṣṭhu liptaṃ gomayena sudhayā vā prayatnataḥ |</l><l>matkuṇair maśakair lūtair varjitaṃ ca prayatnataḥ || 55 ||</l></lg>
+<lg n="56"><l>dine dine susaṃmṛṣṭaṃ saṃmārjanyāpy atandritaḥ |</l><pb n="83"/><l>vāsitaṃ ca sugandhena dhūpitaṃ guggulādibhiḥ || 56 ||</l></lg>
+<lg n="57"><l>malamūtrādibhir vargair aṣṭādaśabhir eva ca |</l><l>varjitaṃ dvārasampannaṃ vastrāvaraṇam eva vā || 57 ||</l></lg>
+<lg n="58"><l>nātyunnataṃ nātinīcaṃ parasaṃgavivarjitam |</l><l>tasmin maṭhe samāstīrya āsanaṃ nistaraṅgakam || 58 ||</l></lg>
+<lg n="59"><l>tatropaviśya medhāvī padmāsanasamanvitaḥ |</l><l>ṛjukāyaḥ prāñjaliś ca praṇamed iṣṭadevatām || 59 ||</l></lg>
+<lg n="60"><l>tato dakṣiṇahastasya aṅguṣṭhena ca piṅgalām |</l><pb n="84"/><l>nirudhya pūrayed vāyum iḍayā ca śanaiḥ sudhīḥ || 60 ||</l></lg>
+<lg n="61"><l>yathāśaktyavirodhena tataḥ kuryāc ca kumbhakam |</l><l>punas tyajet piṅgalayā śanair eva na vegataḥ || 61 ||</l></lg>
+<lg n="62"><l>punaḥ piṅgalayāpūrya pūrayed udaraṃ śanaiḥ |</l><l>dhārayitvā yathāśakti recayed iḍayā śanaiḥ || 62 ||</l></lg>
+<lg n="63"><l>yayā tyajet tayāpūrya dhārayed avirodhataḥ |</l><l>evaṃ prātaḥ samāsīnaḥ kuryād viṃśati kumbhakān |</l><l>kumbhakaḥ sahito nāma sarvagrahavivarjitaḥ || 63 ||</l></lg>
+<pb n="85"/>
+<lg n="64"><l>evaṃ madhyāhnasamaye kuryād viṃśati kumbhakān |</l><l>evaṃ sāyaṃ prakurvīta punar viṃśati kumbhakān || 64 ||</l></lg>
+<lg n="65"><l>evam evārdharātre 'pi kuryād viṃśati kumbhakān |</l><l>kurvīta recapūrābhyāṃ sahitān prativāsaram || 65 ||</l></lg>
+<lg n="66"><l>sahito recapūrābhyāṃ tasmāt sahitakumbhakaḥ |</l><l>kuryād evaṃ caturvāram anālasyo dine dine || 66 ||</l></lg>
+<lg n="67"><l>evaṃ māsatrayaṃ kuryān nāḍīśuddhis tato bhavet |</l><l>yadā tu nāḍīśuddhiḥ syāt tadā cihnāni bāhyataḥ || 67 ||</l></lg>
+<lg n="68"><l>jāyante yogino dehe tāni vakṣyāmy aśeṣataḥ |</l><l>śarīralaghutā dīptir jaṭharāgnivivardhanam || 68 ||</l></lg>
+<pb n="86"/>
+<lg n="69"><l>kṛśatvaṃ ca śarīrasya tadā jāyeta niścitam |</l><l>tadā varjyāni vakṣyāmi yogavighnakarāṇi tu || 69 ||</l></lg>
+<lg n="70"><l>lavaṇaṃ sarṣapaś cāmlam uṣṇaṃ rūkṣaṃ ca tīkṣṇakam |</l><l>atīva bhojanaṃ tyājyaṃ strīsaṃgaṃ gamanaṃ bahu || 70 ||</l></lg>
+<lg n="71"><l>agnisevā tu saṃtyajyā dhūrtagoṣṭhīś ca saṃtyajet |</l><l>upāyaṃ ca pravakṣyāmi kṣiprayogaprasiddhaye || 71 ||</l></lg>
+<lg n="72"><l>kṣīraṃ ghṛtaṃ ca miṣṭānnaṃ mitāhāraś ca śasyate |</l><l>pūrvoktakāle kurvīta pavanābhyāsam eva ca || 72 ||</l></lg>
+<pb n="87"/>
+<lg n="73"><l>tataḥ paraṃ yatheṣṭaṃ tu śaktaḥ syād vāyudhāraṇe |</l><l>yatheṣṭaṃ dhāraṇād vāyoḥ sidhyet kevalakumbhakaḥ || 73 ||</l></lg>
+<lg n="74"><l>kevale kumbhake siddhe recapūravivarjite |</l><l>na tasya durlabhaṃ kiṃ cit triṣu lokeṣu vidyate || 74 ||</l></lg>
+<lg n="75"><l>prasvedo jāyate pūrvaṃ mardanaṃ tena kārayet |</l><l>tato 'pi dhāraṇād vāyoḥ krameṇaiva śanaiḥ śanaiḥ || 75 ||</l></lg>
+<lg n="76"><l>kampo bhavati dehasya āsanasthasya yoginaḥ |</l><l>tato 'dhikatarābhyāsād dardurī jāyate dhruvam || 76 ||</l></lg>
+<pb n="88"/>
+<lg n="77"><l>yathā tu darduro gacched utplutyotplutya bhūtale |</l><l>padmāsanasthito yogī tathā gacchati bhūtale || 77 ||</l></lg>
+<lg n="78"><l>tato 'dhikatarābhyāsād bhūmityāgaś ca jāyate |</l><l>padmāsanastha evāsau bhūmim aspṛśya vartate || 78 ||</l></lg>
+<lg n="79"><l>nirādhāro vicitraṃ hi tadā sāmarthyam udbhavet |</l><l>alpaṃ vā bahu vā bhuktvā yogī na vyathate tadā || 79 ||</l></lg>
+<lg n="80"><l>alpamūtrapurīṣaḥ syād alpanidrā ca jāyate |</l><l>krimayo dūṣikā lālā svedo durgandhatā tanoḥ || 80 ||</l></lg>
+<pb n="89"/>
+<lg n="81"><l>etāni sarvadā tasya na jāyante tataḥ param |</l><l>tato 'dhikatarābhyāsād balam utpadyate bhṛśam || 81 ||</l></lg>
+<lg n="82"><l>yena bhūcarasiddhiḥ syād bhūcarāṇāṃ jaye kṣamaḥ |</l><l>vyāghro lulāyo vanyo vā gavayo gaja eva vā || 82 ||</l></lg>
+<lg n="83"><l>siṃho vā yoginā tena mriyante hastatāḍitāḥ |</l><l>kandarpasya yathā rūpaṃ tathā tasyāpi yoginaḥ || 83 ||</l></lg>
+<lg n="84"><l>tasmin kāle mahāvighno yoginaḥ syāt pramādataḥ |</l><l>tadrūpavaśagā nāryaḥ kāṃkṣante tasya saṃgamam || 84 ||</l></lg>
+<lg n="85"><l>yadi saṃgaṃ karoty evaṃ bindus tasya vinaśyati |</l><pb n="90"/><l>āyuḥkṣayo bindunāśād asāmarthyaṃ ca jāyate || 85 ||</l></lg>
+<lg n="86"><l>tasmāt strīṇāṃ saṃgavarjaṃ kuryād abhyāsam ādarāt |</l><l>yogino 'ṅge sugandhaḥ syāt satataṃ bindudhāraṇāt || 86 ||</l></lg>
+<lg><l>tasmāt sarvaprayatnena bindū rakṣyo hi yoginā |</l></lg>
+<p>[ārambhāvasthā]</p>
+<lg n="87"><l>tato rahasy upāviṣṭaḥ praṇavaṃ plutamātrayā || 87 ||</l></lg>
+<lg n="88"><l>japet pūrvārjitānāṃ tu pāpānāṃ nāśahetave |</l><l>sarvavighnaharaś cāyaṃ praṇavaḥ sarvadoṣahā || 88 ||</l></lg>
+<lg><l>evam abhyāsayogena siddhir ārambhasaṃbhavā |</l></lg>
+<pb n="91"/>
+<p>[ghaṭāvasthā]</p>
+<lg n="89"><l>tato bhaved ghaṭāvasthā praṇavābhyāsatas tathā || 89 ||</l></lg>
+<lg n="90"><l>prāṇāpānau manovāyū jīvātmaparamātmanau |</l><l>anyonyasyāvirodhena ekadhā ghaṭato yadā || 90 ||</l></lg>
+<lg n="91"><l>tadā ghaṭāhvayāvasthā prasiddhā yogināṃ smṛtā |</l><l>tatra cihnāni yāni syus tāni vakṣyāmi kāni cit || 91 ||</l></lg>
+<p>[pratyāhāraḥ]</p>
+<lg n="92"><l>pūrvaṃ yaḥ kathito 'bhyāsaś caturdhā taṃ parityajet |</l><l>divā vā yadi vā rātrau yāmamātraṃ samabhyaset || 92 ||</l></lg>
+<lg n="93"><l>ekavāraṃ pratidinaṃ kuryāt kevalakumbhakam |</l><pb n="92"/><l>pratyāhāro 'yam eva syād evaṃ kartur hi yoginaḥ || 93 ||</l></lg>
+<lg n="94"><l>indriyāṇīndriyārthebhyo yat pratyāharati sphuṭam |</l><l>yogī kumbhakam āsthāya pratyāhāraḥ sa ucyate || 94 ||</l></lg>
+<lg n="95"><l>yad yat paśyati cakṣurbhyāṃ tat tad ātmeti bhāvayet |</l><l>yad yaj jighrati nāsābhyāṃ tat tad ātmeti bhāvayet || 95 ||</l></lg>
+<lg n="96"><l>jihvayā yad rasayati tat tad ātmeti bhāvayet |</l><l>tvacā yad yat saṃspṛśati tat tad ātmeti bhāvayet || 96 ||</l></lg>
+<pb n="93"/>
+<lg n="97"><l>evaṃ jñānendriyāṇāṃ tu tattatsaṃkhyān tu sādhayet |</l><l>yāmamātraṃ pratidinaṃ yogī yatnād atandritaḥ || 97 ||</l></lg>
+<lg n="98"><l>tadā vicitrasāmarthyaṃ yogino jāyate dhruvam |</l><l>dūraśrutir dūradṛṣṭiḥ kṣaṇād dūragamas tathā || 98 ||</l></lg>
+<lg n="99"><l>vāksiddhiḥ kāmarūpatvam adṛśyakaraṇaṃ tathā |</l><l>malamūtrapralepena lohānāṃ svarṇatā tathā || 99 ||</l></lg>
+<lg n="100"><l>khecaratvaṃ ca jāyante satatābhyāsayogataḥ |</l><l>tathā buddhimatā bhāvyaṃ yoginā yogasiddhaye || 100 ||</l></lg>
+<pb n="94"/>
+<lg n="101"><l>ete vighnā mahāsiddher na ramet teṣu buddhimān |</l><l>na darśayec ca lokāya svasāmarthyaṃ ca sarvadā || 101 ||</l></lg>
+<lg n="102"><l>kadā cid darśayet prītyā bhaktiyuktāya vā punaḥ |</l><l>yathā mūko yathā mūḍho yathā badhira eva vā || 102 ||</l></lg>
+<lg n="103"><l>tathā varteta lokeṣu svasāmarthyasya guptaye |</l><l>no cec chiṣyā hi bahavo bhavanty eva na saṃśayaḥ || 103 ||</l></lg>
+<lg n="104"><l>svasvakāryeṣu yogīndraṃ prārthayanti na saṃśayaḥ |</l><pb n="95"/><l>tatkarmakaraṇavyagraḥ svābhyāse vismṛto bhavet || 104 ||</l></lg>
+<lg n="105"><l>abhyāsena vihīnas tu tato laukikatāṃ vrajet |</l><l>avismṛtya guror vākyam abhyaset tad ahar niśam || 105 ||</l></lg>
+<lg n="106"><l>evaṃ bhaved ghaṭāvasthā satatābhyāsayogataḥ |</l><l>anabhyāsena yogasya vṛthāgoṣṭhyā na sidhyati || 106 ||</l></lg>
+<lg><l>tasmāt sarvaprayatnena yogam eva samabhyaset |</l></lg>
+<p>[paricayāvasthā]</p>
+<lg n="107"><l>tataḥ paricayāvasthā jāyate 'bhyāsayogataḥ || 107 ||</l></lg>
+<lg n="108"><l>vāyuḥ paricito yatnād agninā saha kuṇḍalīm |</l><pb n="96"/><l>bodhayitvā suṣumnāyāṃ praviśed anirodhataḥ || 108 ||</l></lg>
+<lg n="109"><l>vāyunā saha cittaṃ ca praviśec ca mahāpatham |</l><l>mahāpathaṃ śmaśānaṃ ca suṣumnāpy ekam eva hi || 109 ||</l></lg>
+<lg n="110"><l>nāmnā matāntare bhedaḥ phalabhedo na vidyate |</l><l>vartamānaṃ bhaviṣyaṃ ca bhūtārthaṃ cāpi vetty asau || 110 ||</l></lg>
+<lg><l>yasya cittaṃ sapavanaṃ suṣumnāṃ praviśed iha |</l></lg>
+<p>[dhāraṇā]</p>
+<lg n="111"><l>bhāvyān anarthān vijñāya yogī rahasi yatnataḥ || 111 ||</l></lg>
+<lg n="112"><l>pañcadhā dhāraṇaṃ kuryāt tattadbhūtabhayāpaham |</l><pb n="97"/><l>pṛthivīdhāraṇaṃ vakṣye pārthivebhyo bhayāvaham || 112 ||</l></lg>
+<lg n="113"><l>nābher adho gudasyordhvaṃ ghaṭikāḥ pañca dhārayet |</l><l>vāyuṃ tato labhet pṛthvīdhāraṇaṃ tadbhayāpaham || 113 ||</l></lg>
+<lg n="114"><l>pṛthivīsaṃbhavo mṛtyur na bhaved asya yoginaḥ |</l><l>nābhisthāne tato vāyuṃ dhārayet pañca nāḍikāḥ || 114 ||</l></lg>
+<lg n="115"><l>tato jalād bhayaṃ nāsti jalamṛtyur na yoginaḥ |</l><l>nābhyūrdhvamaṇḍale vāyuṃ dhārayet pañca nāḍikāḥ || 115 ||</l></lg>
+<lg n="116"><l>āgneyadhāraṇā seyaṃ na mṛtyus tasya vahninā |</l><pb n="98"/><l>na dahyate śarīraṃ ca praviṣṭasyāgnikuṇḍake || 116 ||</l></lg>
+<lg n="117"><l>nābhibhrūghrāṇamadhye tu pradeśatrayasaṃmite |</l><l>dhārayet pañca ghaṭikā vāyuṃ saiṣā hi vāyavī || 117 ||</l></lg>
+<lg n="118"><l>dhāraṇā na tu vāyos tu bhayaṃ bhavati yoginaḥ |</l><l>bhrūmadhyād upariṣṭāt tu dhārayet pañca nāḍikāḥ || 118 ||</l></lg>
+<lg n="119"><l>vāyuṃ yogī prayatnena seyam ākāśadhāraṇā  |</l><l>ākāśadhāraṇāṃ kurvan mṛtyuṃ jayati tattvataḥ || 119 ||</l></lg>
+<pb n="99"/>
+<lg n="120"><l>yatra tatra sthito vāpi sukham atyantam aśnute |</l><l>evaṃ ca dhāraṇāḥ pañca kuryād yogī vicakṣaṇaḥ || 120 ||</l></lg>
+<lg n="121"><l>tato dṛḍhaśarīraḥ syān mṛtyus tasya na vidyate |</l><l>ity evaṃ pañcabhūtānāṃ dhāraṇāṃ yaḥ samabhyaset || 121 ||</l></lg>
+<lg><l>brahmaṇaḥ pralaye vāpi mṛtyus tasya na vidyate |</l></lg>
+<p>[dhyānam]</p>
+<lg n="122"><l>samabhyaset tadā dhyānaṃ ghaṭikāḥ ṣaṣṭim eva ca || 122 ||</l></lg>
+<lg n="123"><l>vāyuṃ nirudhya dhyāyet tu devatām iṣṭadāyinīm |</l><pb n="100"/><l>saguṇaṃ dhyānam etat syād aṇimādiguṇapradam || 123 ||</l></lg>
+<lg><l>nirguṇaṃ kham iva dhyātvā mokṣamārgaṃ prapadyate |</l></lg>
+<p>[samādhiḥ]</p>
+<lg n="124"><l>nirguṇadhyānasaṃpannaḥ samādhiṃ ca tato 'bhyaset || 124 ||</l></lg>
+<lg n="125"><l>dinadvādaśakenaiva samādhiṃ samavāpnuyāt |</l><l>vāyuṃ nirudhya medhāvī jīvanmukto bhaved dhruvam || 125 ||</l></lg>
+<lg n="126"><l>samādhiḥ samatāvasthā jīvātmaparamātmanoḥ |</l><l>yadi svadeham utsraṣṭum icchā ced utsṛjet svayam || 126 ||</l></lg>
+<pb n="101"/>
+<lg n="127"><l>parabrahmani līyeta tyaktvā karma śubhāśubham |</l><l>atha no cet samutsraṣṭuṃ svaśarīraṃ yadi priyam || 127 ||</l></lg>
+<lg n="128"><l>sarvalokeṣu vicared aṇimādiguṇānvitaḥ |</l><l>kadā cit svecchayā devo bhūtvā svarge 'pi saṃcaret || 128 ||</l></lg>
+<lg n="129"><l>manuṣyo vāpi yakṣo vā svecchayā hi kṣaṇād bhavet |</l><l>siṃho vyāghro gajo vā syād icchayā jantutāṃ vrajet || 129 ||</l></lg>
+<lg n="130"><l>yatheṣṭam evaṃ varteta yogī vidvān maheśvaraḥ |</l><l>kavimārgo 'yam uktas te sāṃkṛte 'ṣṭāṅgayogataḥ || 130 ||</l></lg>
+<lg n="131"><l>siddhānāṃ kapilādīnāṃ mataṃ vakṣye tataḥ param |</l><pb n="102"/><l>abhyāsabhedato bhedaḥ phalaṃ tu samam eva hi || 131 ||</l></lg>
+<p>[mahāmudrā]</p>
+<lg n="132"><l>mahāmudrāṃ pravakṣyāmi bhairaveṇoktam ādarāt |</l><l>pārṣṇiṃ vāmasya pādasya yonisthāne niyojayet || 132 ||</l></lg>
+<lg n="133"><l>prasārya dakṣiṇaṃ pādaṃ hastābhyāṃ dhārayed dṛḍham |</l><l>cibukaṃ hṛdi vinyasya pūrayed vāyunā punaḥ || 133 ||</l></lg>
+<lg n="134"><l>kumbhakena yathāśaktyā dhārayitvā tu recayet |</l><l>vāmāṅgena samabhyasya dakṣiṇāṅgena cābhyaset || 134 ||</l></lg>
+<p>[mahābandhaḥ]</p>
+<lg n="135"><l>prasāritas tu yaḥ pādas tam ūrūpari cānayet |</l><pb n="103"/><l>ayam eva mahābandho mudrāvac cāmum abhyaset || 135 ||</l></lg>
+<p>[mahāvedhaḥ]</p>
+<lg n="136"><l>mahābandhasthito bhūmau sphicau saṃtāḍayec chanaiḥ |</l><l>ayam eva mahāvedhaḥ siddhair abhyasyate naraiḥ || 136 ||</l></lg>
+<p>[khecarīmudrā]</p>
+<lg n="137"><l>antaḥkapālavivare jihvāṃ vyāvṛtya cārpayet |</l><l>bhrūmadhyadṛṣṭir apy eṣā mudrā bhavati khecarī || 137 ||</l></lg>
+<p>[jālandharabandhaḥ]</p>
+<lg n="138"><l>kaṇṭham ākuñcya hṛdaye sthāpayec cibukaṃ dṛḍham |</l><pb n="104"/><l>jālandharo bandha eṣa amṛtāvyayakārakaḥ || 138 ||</l></lg>
+<lg n="139"><l>nābhisthāgniḥ kapālasthasahasrakamalacyutam |</l><l>amṛtaṃ sarvadā sarvaṃ piban jvalati dehinām || 139 ||</l></lg>
+<lg n="140"><l>yathā so 'gnis tad amṛtaṃ na pibet tat pibet svayam |</l><l>yāti paścimamārgeṇa evam abhyāsataḥ sadā || 140 ||</l></lg>
+<lg><l>amṛtīkurute dehaṃ jālandharam ato 'bhyaset |</l></lg>
+<p>[uḍḍiyāṇabandhaḥ]</p>
+<lg n="141"><l>uḍḍiyāṇaṃ tu sahajaṃ guruṇā kathitaṃ sadā || 141 ||</l></lg>
+<pb n="105"/>
+<lg n="142"><l>abhyased astatandras tu vṛddho 'pi taruṇo bhavet |</l><l>nābher ūrdhvam ataḥ paścāt tānaṃ kuryāt prayatnataḥ || 142 ||</l></lg>
+<lg><l>ṣaṇmāsam abhyasen mṛtyuṃ jayaty eva na saṃśayaḥ |</l></lg>
+<p>[mūlabandhaḥ]</p>
+<lg n="143"><l>mūlabandhaṃ tu yo nityam abhyaset sa ca yogavit || 143 ||</l></lg>
+<lg n="144"><l>gudaṃ pārṣṇyā tu saṃpīḍya yonim ākuñcayed balāt |</l><l>vāraṃ vāraṃ yathā cordhvaṃ samāyāti samīraṇaḥ || 144 ||</l></lg>
+<lg n="145"><l>prāṇāpānau nādabindū mūlabandhena caikatām |</l><pb n="106"/><l>gatvā yogasya saṃsiddhiṃ yacchato nātra saṃśayaḥ || 145 ||</l></lg>
+<p>[viparītakaraṇam]</p>
+<lg n="146"><l>karaṇaṃ viparītākhyaṃ sarvavyādhivināśanam |</l><l>nityam abhyāsayuktasya jaṭharāgnir vivardhate || 146 ||</l></lg>
+<lg n="147"><l>āhāro bahulas tasya saṃpādyaḥ sāṃkṛte dhruvam |</l><l>alpāhāro yadi bhaved agnir dehaṃ dahet kṣaṇāt || 147 ||</l></lg>
+<lg n="148"><l>ūrdhvaṃ bhānur adhaś candras tad yathā śṛṇu sāṃkṛte |</l><l>adhaḥśirāś cordhvapādaḥ kṣaṇaṃ syāt prathame dine || 148 ||</l></lg>
+<pb n="107"/>
+<lg n="149"><l>kṣaṇāc ca kiṃ cid adhikam abhyasec ca dine dine |</l><l>valitaṃ palitaṃ caiva ṣaṇmāsordhvaṃ na dṛśyate || 149 ||</l></lg>
+<lg><l>yāmamātraṃ hi yo nityam abhyaset sa tu kālajit |</l></lg>
+<p>atha vajrolīlakṣaṇam</p>
+<lg n="150"><l>vajrolīṃ kathayiṣyāmi gopitāṃ sarvayogibhiḥ || 150 ||</l></lg>
+<lg n="151"><l>atīvaitad rahasyaṃ hi na deyaṃ yasya kasya cit |</l><l>svaprāṇais tu samo yaḥ syāt tasyaiva kathayed dhruvam || 151 ||</l></lg>
+<lg n="152"><l>svecchayā vartamāno 'pi yogoktaniyamair vinā |</l><pb n="108"/><l>vajrolīṃ yo vijānāti sa yogī siddhimān bhavet || 152 ||</l></lg>
+<lg n="153"><l>tatra vastudvayaṃ vakṣye durlabhaṃ yena kena cit |</l><l>labhyate yadi tasyaiva yogasiddhiḥ kare sthitā || 153 ||</l></lg>
+<lg n="154"><l>kṣīraṃ caikaṃ dvitīyaṃ tu nārī ca vaśavartinī |</l><l>na saṃbhaved yadi kṣīraṃ tattulyaṃ kathayāmi te || 154 ||</l></lg>
+<lg><l>pibed āṅgīrasaṃ kiṃ cid yadi kṣīraṃ na labhyate |</l></lg>
+<p>sāṃkṛtir uvāca</p>
+<lg n="155"><l>āṅgīrasākhyaṃ kiṃ vastu bhagavan kathayasva me || 155 ||</l></lg>
+<p>dattātreyaḥ</p>
+<lg n="156"><l>strīṇām āṅgīrasaṃ yonau iḍāpānāt tu jāyate |</l><l>tat pibet puruṣo 'bhyāsī yadi kṣīraṃ na labhyate || 156 ||</l></lg>
+<lg n="157"><l>tathāpi tatkṣīraguṇaṃ kiṃ cin mātram api dhruvam |</l><l>nārīdhātuṃ punaḥ kośe pibed ādarato bhṛśam || 157 ||</l></lg>
+<pb n="109"/>
+<lg n="158"><l>kṣīrābhāve tad rasaṃ tu kṣīratulyaṃ bhaved dhruvam |</l><l>abhyāsaṃ śṛṇu vajrolyā vakṣyāmy atirahasyakam || 158 ||</l></lg>
+<lg n="159"><l>sukhāni labhate nārī siddhiṃ ca puruṣo yathā |</l><l>nārīṃ ramyām adhaḥsthāpya rahasye tu digaṃbarām || 159 ||</l></lg>
+<lg n="160"><l>svayaṃ digambaro bhūtvā uttānāyās tathopari |</l><l>śayānaḥ kuṃbhakaṃ kuryāt kiṃcinnamraḥ svayaṃ bahiḥ || 160 ||</l></lg>
+<lg n="161"><l>anyonyaṃ dṛḍham āliṃgya yonau śiśnaṃ na cārpayet |</l><l>mithaś cādharapānaṃ ca kuryād galaravādikam || 161 ||</l></lg>
+<lg n="162"><l>viluṭhec ca sukhenaiva yāvat prasvedasaṃbhavaḥ |</l><l>yadi skhaled bahir vīryaṃ tataḥ svedena mardayet || 162 ||</l></lg>
+<pb n="110"/>
+<lg n="163"><l>jīrṇavastreṇa saṃmārjya tad vastraṃ rakṣayed budhaḥ |</l><l>yadi bindur na skhalati niṣṭhuraṃ tu yabhed bahiḥ || 163 ||</l></lg>
+<lg n="164"><l>yonau śiśnaṃ tu nārpyeta yāvad bindur bahiḥ patet |</l><l>evaṃ tu tridinaṃ kuryād ekaikaṃ vāram eva ca || 164 ||</l></lg>
+<lg n="165"><l>tatas tu śaranālena phūtkāraṃ vajrakandare |</l><l>śanaiḥ śanaiḥ prakurvīta vāyusaṃcārakāraṇāt || 165 ||</l></lg>
+<lg n="166"><l>tadbhage patitaṃ bindum abhyāsenordhvam āharet |</l><l>calitaṃ ca tathā bindum ūrdhvam ākṛṣya rakṣayet || 166 ||</l></lg>
+<lg n="167"><l>evaṃ ca rakṣito bindur mṛtyuṃ jayati tattvataḥ |</l><pb n="111"/><l>maraṇaṃ bindupātena jīvanaṃ bindudhāraṇāt || 167 ||</l></lg>
+<lg n="168"><l>sindūrasadṛśaṃ yonau strīṇām asti navaṃ rajaḥ |</l><l>tatrāvrato 'py ayaṃ gacchet tadābhyāsena rakṣayet || 168 ||</l></lg>
+<lg n="169"><l>vajrolīm abhyasen nārī rajorakṣārtham eva ca |</l><l>yadi nārī rajo rakṣed vajrolyā sā hi yoginī || 169 ||</l></lg>
+<lg n="170"><l>atītānāgataṃ vetti khecarī vā bhaved dhruvam |</l><l>dehasiddhiṃ ca labhate vajrolyabhyāsayogataḥ || 170 ||</l></lg>
+<lg n="171"><l>abhyāsasya kramaṃ vakṣye nārīṇāṃ ca śanaiḥ śanaiḥ |</l><l>yabhayen niṣṭhuraṃ puṃsāṃ bahiḥ śiśnena yatphalam || 171 ||</l></lg>
+<lg n="172"><l>rajaḥpūritavīryaṃ taṃ śiśnavīryaṃ samāharet |</l><l>liṅgaṃ karābhyām ākuñcya maṇimātraṃ praveśayet || 172 ||</l></lg>
+<lg n="173"><l>yāvan maṇipraveśaḥ syāt tāvad abhyāsam ācaret |</l><l>tataḥ paraṃ samarthā ced ūrdhvam ākuñcayed rajaḥ || 173 ||</l></lg>
+<pb n="112"/>
+<lg n="174"><l>tasyās tadā rajo nāśaṃ na gacchati na saṃśayaḥ |</l><l>tasyāḥ śarīre nādas tu bindutām eva gacchati || 174 ||</l></lg>
+<lg n="175"><l>sa bindus tad rajaś caiva ekībhūya svadehagau |</l><l>vajrolyābhyāsayogena sarvasiddhiḥ prajāyate || 175 ||</l></lg>
+<lg n="176"><l>ayaṃ yogaḥ puṇyavatāṃ dhanyānāṃ tattvaśalinām |</l><l>nirmatsarāṇāṃ sidhyeta na tu mātsaryaśālinām || 176 ||</l></lg>
+<lg n="177"><l>lajjāṃ vihāya kartavyo yogābhyāsas tu īdṛśaḥ |</l><l>iṣṭaiś ca puruṣaiḥ sārdham athavā yogavedibhiḥ || 177 ||</l></lg>
+<lg n="178"><l>yo vettīmaṃ yogaśāstraṃ sandhiṃ tena sahācaret |</l><l>ajñātayogaśāstreṇa vajrolīṃ strī tu nābhyaset || 178 ||</l></lg>
+<lg n="179"><l>sarveṣām api yogānām ayaṃ yogaḥ sukhaṃkaraḥ |</l><l>tasmād ayaṃ vakṣyamāṇo bhogo yogaś ca muktidaḥ || 179 ||</l></lg>
+<pb n="113"/>
+<lg n="180"><l>tasmāt puṇyavatām eva ayaṃ yogaḥ prasidhyati |</l><l>amarīṃ yaḥ piben nityaṃ nasyaṃ kurvan dine dine || 180 ||</l></lg>
+<lg n="181"><l>vajrolīm abhyaseccaivamamarolīti kathyate |</l><l>pūrvoktajīrṇavastraṃ tu prakṣipec ca mite jale || 181 ||</l></lg>
+<lg n="182"><l>tajjale bhasma saṃkṣipya dagdhagomayasaṃbhavam |</l><l>vajrolīmaithunād ūrdhvaṃ strīpuṃsor aṅgalepanam || 182 ||</l></lg>
+<lg n="183"><l>āsīnayoḥ sukhenaiva muktavyāpārayoḥ kṣaṇam |</l><l>sahajolī ca saṃproktā śraddheyā yogibhiḥ sadā || 183 ||</l></lg>
+<p>[rājayogaḥ]</p>
+<lg n="184"><l>etaiḥ sarvais tu kathitair abhyaset kālakālataḥ |</l><l>tato bhaved rājayogo nāntarā bhavati dhruvam || 184 ||</l></lg>
+<pb n="114"/>
+<lg n="185"><l>na diṅmātreṇa siddhiḥ syād abhyāsenaiva jāyate |</l><l>rājayogapadaṃ prāpya sarvasattvavaśaṃkaram || 185 ||</l></lg>
+<lg><l>sarvaṃ kuryān na vā kuryād yathāruci viceṣṭitam |</l></lg>
+<p>[niṣpattyavasthā]</p>
+<lg n="186"><l>yadā tu rājayogena niṣpannā yoginaḥ kriyā || 186 ||</l></lg>
+<lg n="187"><l>tadāvasthā hi niṣpattir bhuktimuktipradā bhavet |</l><l>sarvaṃ te kathitaṃ brahman sāṃkṛte yogam ācara || 187 ||</l></lg>
+<lg n="188"><l>iti tasya vacaḥ śrutvā sāṃkṛtir yogam āptavān |</l><l>sarvasiddhim avāpyāsau dattātreyaprasādataḥ || 188 ||</l></lg>
+<pb n="115"/>
+<lg n="189"><l>ya idaṃ paṭhate nityaṃ sādhubhyaḥ śrāvayed api |</l><l>tasya yogaḥ krameṇaiva sidhyaty eva na saṃśayaḥ || 189 ||</l></lg>
+<lg n="190"><l>yogino 'bhyāsayuktā ye hy araṇyeṣu guhāsu vā |</l><l>bahukālaṃ ramante sma janasaṅgavivarjitāḥ || 190 ||</l></lg>
+<lg n="191"><l>tasmāt sarvaprayatnena yogam eva sadābhyaset |</l><l>yogābhyāso janmaphalaṃ niṣphalā hi tathākriyāḥ || 191 ||</l></lg>
+<lg n="192"><l>mahāmāyāprasādena sarveṣām astu tatsukham |</l><l>etat sarvaṃ tayā yuktaṃ tām evārādhayet tataḥ || 192 ||</l></lg>
+<lg n="193"><l>yaḥ saṃsmṛtyā munīnām api duritaharo yogasiddhipradaś ca</l><l>kāruṇyād yaḥ pravaktā sukhahṛdayahṛto yogaśāstrasya nāthaḥ |</l><pb n="116"/><l>tasyāhaṃ bhaktiśūnyo 'py akhilajanaguror bhakticintāmaṇer hi</l><l>dattātreyasya viṣṇoḥ padanalinayugaṃ nityam eva prapadye || 193 ||</l></lg>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__yogataravali" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Yogatārāvalī</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>HYP team</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00031).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00031 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by HYP team.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Vedānta.</note>
+<note>Genre, according to the Muktabodha catalogue: Stotra.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>In the “string of the stars of yoga” (<hi rend="italic">Yogatārāvalī</hi>), or perhaps even “constellations of yoga,” core Haṭha Yoga concepts are presented in the format of a <hi rend="italic">stotra</hi> composed in the <hi rend="italic">upajāti</hi> meter. As presented in this and other editions, the work is ascribed to Śaṅkarācārya. As Jason Birch has demonstrated, however, on the basis of numerous manuscripts, including those held by the Dakshinamnaya Sri Sharada Peetham at Sringeri, the manuscript tradition assigns the text to a range of authors, including Gorakṣanātha. The “string of the stars of yoga” seems to have circulated in two recensions. The long version (presented in this e-text) incorporates materials affiliated with the tradition of Advaita Vedānta and affirms that the yogī can achieve liberation while living. The shorter form of the text, which also omits the concluding verse, presents neither concept. Birch notes that the text was composed sometime between the writing of the <hi rend="italic">Amanaska</hi> (c. 11th-12th century CE) and the <hi rend="italic">Haṭhayogapradīpikā</hi>.</p><p>After honoring the guru, who is compared to a snake charmer (<hi rend="italic">jāṅgalika</hi>), the <hi rend="italic">Yogatārāvalī</hi> begins (vv. 2-4) by praising the practice of yoga absorption (<hi rend="italic">laya</hi>). Then (vv. 5-7) the focus shifts to the use of <hi rend="italic">jālandhara</hi>, <hi rend="italic">uḍḍīyāna</hi>, and <hi rend="italic">mūlabandha</hi> as means of awakening the <hi rend="italic">kuṇḍalinī</hi>. The text glorifies (vv. 8-13) the spontaneous retention of the breath (<hi rend="italic">kevalakumbhaka</hi>) before teaching Rājayoga (vv. 14-22), which is treated as a means of achieving the state that transcends the mind (<hi rend="italic">unmanī</hi>, or <hi rend="italic">amanaska</hi>). After an interesting and seemingly rather early discussion of the state of yogic sleep (<hi rend="italic">yoganidrā</hi>; vv. 23-25), the <hi rend="italic">stotra</hi> concludes by extolling <hi rend="italic">samādhi</hi>, proclaiming in its penultimate verse that the mind is dissolved in the caves of the peaks of Śrīśaila (<hi rend="italic">śrīśailaśṛṅgakuhareṣu</hi>), perhaps suggesting that a version of the work was composed somewhere in the vicinity of the Nallamala forests in what is now Andhra Pradesh.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Yogatārāvalī</title>. Muktabodha Digital Library, catalogue number Y00031. <note>File “Y00031 - yogatArAvalI.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Haṭha Yoga Project working edition.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00031, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 3 page or folio breaks (pb) and 0 notes; 29 verse groups (116 lines), 0 paragraphs, 2 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="yogataravali" xml:lang="sa-Latn">
+<body>
+<div>
+<head>śrīḥ ||</head>
+<head>yogatārāvalī ||</head>
+<pb n="3"/>
+<lg n="1"><l>vande gurūṇāṃ caraṇāravinde</l><l>sandarśitasvātmasukhāvabodhe |</l><l>niḥśreyase jāṅgalikāyamāne</l><l>saṃsārahālāhalamohaśāntyai || 1 ||</l></lg>
+<lg n="2"><l>sadāśivoktāni sapādalakṣa-</l><l>layāvadhānāni vasanti loke |</l><l>nādānusandhānasamādhim ekaṃ</l><l>manyāmahe mānyatamaṃ layānām || 2 ||</l></lg>
+<lg n="3"><l>sarecapūrair anilasya kumbhaiḥ</l><l>sarvāsu nāḍīṣu viśodhitāsu |</l><l>anāhatākhyo bahubhiḥ prakārair</l><l>antaḥ pravarteta sadā ninādaḥ || 3 ||</l></lg>
+<lg n="4"><l>nādānusandhāna namo 'stu tubhyaṃ</l><l>tvāṃ manmahe tattvapadaṃ layānām |</l><l>bhavatprasādāt pavanena sākaṃ</l><l>vilīyate viṣṇupade mano me || 4 ||</l></lg>
+<lg n="5"><l>jālandharoḍḍīyanamūlabandhāñ</l><l>jalpanti kaṇṭhodarapāyumūlān |</l><l>bandhatraye 'smin paricīyamāne</l><l>bandhaḥ kuto dāruṇakālapāśāt || 5 ||</l></lg>
+<lg n="6"><l>uḍyāṇajālandharamūlabandhair</l><l>unnidritāyām uragāṅganāyām |</l><l>pratyaṅmukhatvāt praviśan suṣumnāṃ</l><l>gamāgamau muñcati gandhavāhaḥ || 6 ||</l></lg>
+<lg n="7"><l>utthāpitādhārahutāśanolkair</l><l>ākuñcanaiḥ śaśvad apānavāyoḥ |</l><l>santāpitāc candramasaḥ sravantīṃ</l><l>pīyūṣadhārāṃ pibatīha dhanyaḥ || 7 ||</l></lg>
+<lg n="8"><l>bandhatrayābhyāsavipākajātāṃ</l><l>vivarjitāṃ recakapūrakābhyām |</l><l>viśoṣayantīṃ viṣayapravāhaṃ</l><l>vidyāṃ bhaje kevalakumbharūpām || 8 ||</l></lg>
+<lg n="9"><l>anāhate cetasi sāvadhānair</l><l>abhyāsaśūrair anubhūyamānā |</l><l>saṃstambhitaśvāsamanaḥpracārā</l><l>sā jṛmbhate kevalakumbhakaśrīḥ || 9 ||</l></lg>
+<lg n="10"><l>sahasraśaḥ santi haṭheṣu kumbhāḥ</l><l>sambhāvyate kevalakumbha eva |</l><l>kumbhottame yatra tu recapūrau</l><l>prāṇasya na prākṛtavaikṛtākhyau || 10 ||</l></lg>
+<lg n="11"><l>trikūṭanāmni stimite 'ntaraṅge</l><l>khe stambhite kevalakumbhakena |</l><l>prāṇānilo bhānuśaśāṅkanāḍyau</l><l>vihāya sadyo vilayaṃ prayāti || 11 ||</l></lg>
+<lg n="12"><l>pratyāhṛtaḥ kevalakumbhakena</l><l>prabuddhakuṇḍalyupabhuktaśeṣaḥ |</l><l>prāṇaḥ pratīcīnapathena mandaṃ</l><l>vilīyate viṣṇupadāntarāle || 12 ||</l></lg>
+<lg n="13"><l>niraṅkuśānāṃ śvasanodgamānāṃ</l><l>nirodhanaiḥ kevalakumbhakākhyaiḥ |</l><l>udeti sarvendriyavṛttiśūnyo</l><l>manolayaḥ ko 'pi mahāmatīnām || 13 ||</l></lg>
+<lg n="14"><l>na dṛṣṭilakṣyāṇi na cittabandho</l><l>na deśakālau na ca vāyurodhaḥ |</l><l>na dhāraṇādhyānapariśramo vā</l><l>samedhamāne sati rājayoge || 14 ||</l></lg>
+<lg n="15"><l>aśeṣadṛśyojjhitadṛṅmayānām</l><l>avasthitānām iha rājayoge |</l><l>na jāgaro nāsti suṣuptibhāvo</l><l>na jīvitaṃ no maraṇaṃ na cittam || 15 ||</l></lg>
+<lg n="16"><l>ahaṃmamatvādi vihāya sarvaṃ</l><l>śrīrājayoge sthiramānasānām |</l><l>na draṣṭṛtā nāsti ca dṛśyabhāvaḥ</l><l>sā jṛmbhate kevalasaṃvid eva || 16 ||</l></lg>
+<pb n="5"/>
+<lg n="17"><l>netre yayonmeṣanimeṣaśūnye</l><l>vāyur yayā varjitarecapūraḥ |</l><l>manaś ca saṅkalpavikalpaśūnyaṃ</l><l>manonmanī sā mayi sannidhattām || 17 ||</l></lg>
+<lg n="18"><l>cittendriyāṇāṃ ciranigraheṇa</l><l>śvāsapracāre śamite yamīndrāḥ |</l><l>nivātadīpā iva niścalāṅgā</l><l>manonmanīmagnadhiyo bhavanti || 18 ||</l></lg>
+<lg n="19"><l>unmanyavasthādhigamāya vidvann</l><l>upāyam ekaṃ tava nirdiśāmaḥ |</l><l>paśyann udāsīnadṛśā prapañcaṃ</l><l>saṅkalpam unmūlaya sāvadhānaḥ || 19 ||</l></lg>
+<lg n="20"><l>prasahya saṅkalpaparaṃparāṇāṃ</l><l>sañchedane santatasāvadhānam |</l><l>ālambanāśād apacīyamānaṃ</l><l>śanaiḥ śanaiḥ śāntim upaiti cetaḥ || 20 ||</l></lg>
+<lg n="21"><l>niśvāsalopair nibhṛtaiḥ śarīrair</l><l>netrāmbujair ardhanimīlitaiś ca |</l><l>āvirbhavantīm amanaskamudrām</l><l>ālokayāmo munipuṅgavānām || 21 ||</l></lg>
+<lg n="22"><l>amī yamīndrāḥ sahajāmanaskād</l><l>ahaṃmamatve śithilāyamāne |</l><l>mano'tigaṃ mārutavṛttiśūnyaṃ</l><l>gacchanti bhāvaṃ gamanāvaśeṣām || 22 ||</l></lg>
+<lg n="23"><l>nivartayantīṃ nikhilendriyāṇi</l><l>pravartayantīṃ paramātmayogam |</l><l>saṃvinmayīṃ tāṃ sahajām avasthāṃ</l><l>kadā gamiṣyāmi gatānyabhāvaḥ || 23 ||</l></lg>
+<lg n="24"><l>pratyagvimarśātiśayena puṃsāṃ</l><l>prācīnasaṅgeṣu palāyiteṣu |</l><l>prādur bhavet kā cid ajāḍyanidrā</l><l>prapañcacintāṃ parivarjayantī || 24 ||</l></lg>
+<pb n="6"/>
+<lg n="25"><l>vicchinnasaṅkalpavikalpamūle</l><l>niḥśeṣanirmūlitakarmajāle |</l><l>nirantarābhyāsanitāntabhadrā</l><l>vijṛmbhate yogini yoganidrā || 25 ||</l></lg>
+<lg n="26"><l>viśrāntim āsādya turīyatalpe</l><l>viśvādyavasthātritayoparisthe |</l><l>saṃvinmayīṃ kām api sarvakālaṃ</l><l>nidrāṃ sakhe nirviśa nirvikalpām || 26 ||</l></lg>
+<lg n="27"><l>prakāśamāne paramātmabhānau</l><l>naśyaty avidyātimire samaste |</l><l>aho budhā nirmaladṛṣṭayo 'pi</l><l>kiñ cin na paśyanti jagat samagram || 27 ||</l></lg>
+<lg n="28"><l>siddhiṃ tathāvidhamanovilayāṃ samādhau</l><l>śrīśailaśṛṅgakuhareṣu tadopalapsye |</l><l>gātraṃ yadā mama latāḥ pariveṣṭayanti</l><l>karṇe yadā viracayanti khagāś ca nīḍam || 28 ||</l></lg>
+<lg n="29"><l>vicaratu matir eṣā nirvikalpe samādhau</l><l>kucakalaśayuge vā kṛṣṇasārekṣaṇānām |</l><l>caratu jaḍamate vā sajjanānāṃ mate vā</l><l>matikṛtaguṇadoṣā māṃ vibhuṃ na spṛśanti || 29 ||</l></lg>
+<trailer>iti śrīmatparamahaṃsaparivrājakācāryaśrīgovindabhagavatpūjyapādaśiṣya śrīmacchaṃkarācāryaviracitā yogatārāvalī sampūrṇā</trailer>
+</div>
+</body>
+</text>
+</TEI>

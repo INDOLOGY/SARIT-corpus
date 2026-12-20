@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__mahakalasamhita-kamakalakhanda" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Mahākālasaṃhitā Kāmakalākhaṇḍa</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00025).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00025 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.
+
+Contains only the chapter on yoga, paṭala 247 (Homavidhiyogaprayoga) of the Kāmakalākhaṇḍa, beginning on p. 69 of the edition.
+
+The edition itself contains incorrect inter-word spacing, e.g. "atyanta nirmmalāṃ śuddhā mādi madhyānta varjjitām", not corrected here.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Nepalese Ṣaḍāmnāya and Sarvāmnāya.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>Though the <hi rend="italic">Mahākālasaṃhitā</hi> continues to be an important work for the Śākta traditions of the Kathmandu Valley, it seems to have been composed and redacted in Mithila, perhaps over a substantial period under the Karṇāṭa (c. 1097–1324 CE) and Oiṇīvāra (c. 1353–1526 CE) dynasties. The text itself very likely incorporates substantial material that is considerably more archaic, but there are also elements that cannot have been produced before the middle of the fifteenth century. While the <hi rend="italic">Mahākālasaṃhitā</hi> proclaims itself to be a vast work in many divisions, thus far only the Guhyakālī Khaṇḍa, which makes up the vast majority of the edition, and the Kāmakalākālī Khaṇḍa, essentially a compact <hi rend="italic">khila</hi>, or supplement, to the text, have been published.</p><p>The Kāmakalākālī Khaṇḍa is dedicated to the veneration of a ninefold form of the goddess (Dakṣiṇakālī, Bhadrakālī, Śmaśānakālī, Kālakālī, Gṛhyakālī, Kāmakalākālī, Dhanakālī, Siddhikālī, and Caṇḍakālī) who has an eighteen-syllable mantra called Trailokyākarṣaṇa. The early chapters teach its extraction, the visualization of the pantheon, and its various modes of ritual application. The division labeled the forty-seventh chapter in this e-text, but recharacterized as the seventh chapter in subsequent printings, is mostly dedicated to discussing the procedure for the ritual installation of the fire for <hi rend="italic">homa</hi> and the various offerings that are to be oblated under different circumstances. Right before our e-text begins, the text has been discussing the benefits that accrue from offering different species of birds, as well as the general procedure for mixing any sort of meat offering into milk and rice (<hi rend="italic">pāyasāhuti</hi>), as meat should never be offered alone. It is at this point that the text turns to presenting the procedure for yoga.</p><p>The text teaches that it is through the restraint of the winds (<hi rend="italic">vāyurodha</hi>) that the yogī pierces the six <hi rend="italic">cakra</hi>s (<hi rend="italic">ṣaṭcakra</hi>), a practice that can perfect the body and extend the lifespan. We are then given a catalog of the channels (<hi rend="italic">nāḍī</hi>) and winds within the body. Here the middle of the body (<hi rend="italic">dehamadhya</hi>) is the place of fire and takes the form of a triangle that is the color of molten gold. It is located between the genitals and the anus, and within it is the bulb (<hi rend="italic">kanda</hi>) in the shape of an egg. This is where the Kuṇḍalī dwells, and it is also the starting point for the fourteen principal <hi rend="italic">nāḍī</hi>s, whose operation and placement in the body are discussed in some detail.</p><p>Once the location of the <hi rend="italic">nāḍī</hi>s and the operation of the ten types of breath have been outlined, the text introduces the practice. Remaining perfectly motionless, with the neck, head, and body held straight and the mouth closed, the practitioner blows/melts/directs the wind into the Kuṇḍalinī, which then enters into the <hi rend="italic">suṣumnā</hi>. Then the breath, in the form of a resonant sound, travels along the <hi rend="italic">piṅgalā</hi> <hi rend="italic">nāḍī</hi> and merges into the lotus of the heart. Transmuted into the mantric phonemes, the breath is then made to fill the <hi rend="italic">iḍā</hi>. Through other distinctive combinations of breath and <hi rend="italic">bīja</hi> making use of a range of auxiliary channels, the yogī condenses these inputs and elevates them into the crown of the head. Then, he visualizes the goddess as formless <hi rend="italic">saccidānanda</hi> that appears as light.</p><p>Unlike in many early-modern systems, after she is venerated for her own sake or propitiated to attain powers, Kuṇḍalinī is then led back down, first into the palate, and then into the heart until finally she is reinstalled in the middle of the body at the bulb (<hi rend="italic">kanda</hi>) in the form of a flame. This is what transmutes the body of the yogī and extends his life. Now, for one of the only times in the Kāmakalākālī Khaṇḍa, the text presents a visualization of the goddess. Flanked by a pair of jackals and surrounded by throngs of Bhairavas and other denizens of the cremation ground, Kāmakalākālī stands in the <hi rend="italic">pratyālīḍha</hi> posture, mounted on a corpse, and has sixteen arms. Having visualized this form of the goddess, the person who meditatively invokes the experience “I am delusion” (<hi rend="italic">dhyātvā kāmakalākālīṃ moham asmīti bhāvayet</hi>) is liberated.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Mahākālasaṃhitā Kāmakalākhaṇḍa</title>. Muktabodha Digital Library, catalogue number Y00025. <note>File “Y00025 - mahAkAlasaMhitA kAmakalAkhaNDa.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Gopīnātha Kavirāja (Ed.), "Mahākālasaṃhitā (Kāmakalākhaṇḍa)". Allahabad: Gaṅgānātha Jhā Kendrīya Saṃskṛta Vidyāpīṭha, 1971, pp. 69–78.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00025, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 10 page or folio breaks (pb) and 0 notes; 108 verse groups (214 lines), 0 paragraphs, 0 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="mahakalasamhita-kamakalakhanda" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="69"/>
+<lg><l>atha yogavidhiṃ mattaḥ śṛṇu sāvahitā satī ||</l></lg>
+<lg><l>japahomārccanadhyānaprayogāścaikato matāḥ |</l><l>ekato [31 ka] vāyurodhena dehaṣaṭcakrabhedanam ||</l></lg>
+<lg><l>sadā śivena yaḥ proktaḥ kramo yogavidhermmama |</l><l>tasminkṛte kimebhirvvā prayogaiḥ sādhanairapi ||</l></lg>
+<lg><l>yo yogena tanūmetāṃ sādhayedvidhivartmanā |</l><l>parārddhaśatajīvī sa evamāha sadāśivaḥ ||</l></lg>
+<lg><l>tatrādau dehasaṃsthānamākarṇaya varānane |</l><l>dve sahasre tu nāḍīnāṃ vasato dehapañjare ||</l></lg>
+<pb n="70"/>
+<lg><l>kīkasāni ca tiṣṭhanti dvātriṃśaditi niścayaḥ |</l><l>vāyavo daśa tiṣṭhanti pañca teṣu mahattarāḥ ||</l></lg>
+<lg><l>sūryyācandramasoḥ sthānaṃ dehamadhye vyavasthitam |</l><l>ākāśabhūmisalilavahnīnāṃ tatra saṃsthitiḥ ||</l></lg>
+<lg><l>vāyustu sarvvadeheṣu calatyeva pratikṣaṇam |</l><l>yasmātprayātyaṇurbhūtvā tasmātprāṇa itīryyate ||</l></lg>
+<lg><l>agnisthānaṃ yadetasmiṃstajjāṃbūnadasannibham |</l><l>trikoṇākārato jñeyamitareṣāṃ tu maṇḍalam ||</l></lg>
+<lg><l>trikoṇamagnisthānaṃ yaddehamadhyaṃ taducyate |</l><l>yadyatra tiṣṭhati tanau tvaṃ tadādau nibodha me ||</l></lg>
+<lg><l>adho meḍhrād dvayaṃgulaṃ tattāvadeva gudopari |</l><l>ekāṃgulapramāṇaṃ taddehamadhyaṃ prakīrttitam ||</l></lg>
+<lg><l>dehamadhyādūrdhvamasti kandaṃ devi navāṅgulam |</l><l>caturaṃgulamucchrāyamāyāmaṃ tāvadeva ca ||</l></lg>
+<lg><l>ākāreṇāṇḍasadṛśaṃ tvagasthipariveṣṭitam |</l><l>tatra saṃcarati prāṇaḥ sve sthāne paramopari ||</l></lg>
+<lg><l>tasyopariṣṭādvijñeyaṃ kuṇḍalīsthānamuttamam |</l><l>kṛtsno yogavidhistatra siddhiścāpi pratiṣṭhitā ||</l></lg>
+<lg><l>kandamadhye sthitāstatra mukhyā nāḍyaścaturddaśa |</l><l>ekaikasyāṃ dvicatvāriṃśacchataṃ pariniṣṭhitāḥ ||</l></lg>
+<lg><l>tisrastāsvapi mukhyāḥ syuḥ suṣumṇeḍātha piṅgalā |</l><l>payasvinī sarasvatyo [31 kha] vāraṇā ca kuhustathā ||</l></lg>
+<lg><l>gāṃdhārī śaṃkhinī pūṣā hastijihvāpyalaṃbuṣā |</l><l>viśvodarāyaśasvinyau mukhyā hyetāścaturddaśa ||</l></lg>
+<pb n="71"/>
+<lg><l>mokṣamārge suṣumṇā sā brahmarandhre pratiṣṭhitā |</l><l>tasyā vāme iḍā jñeyā candrasaṃcārasaṃcitā ||</l></lg>
+<lg><l>dakṣiṇe piṅgalā nāḍī ravisaṃcāraśobhitā |</l><l>sarasvatī kuhūścaiva suṣumṇāpārśvayoḥ sthite ||</l></lg>
+<lg><l>gāṃdhārī hastijihvā ca iḍāyāḥ pṛṣṭhapārśvayoḥ |</l><l>pūṣā payasvinī caiva piṅgalāpṛṣṭhapārśvayoḥ ||</l></lg>
+<lg><l>kuhośca hastijihvāyā madhye viśvodarā sthitā |</l><l>payasvinī kuhormmadhye vāraṇā ca prakīrttitā ||</l></lg>
+<lg><l>pūṣāyāśca sarasvatyāḥ sthitā madhye yaśasvinī |</l><l>gāṃdhāryāśca sarasvatyāḥ śaṃkhinī madhyasaṃsthitā ||</l></lg>
+<lg><l>alaṃbuṣā ca deveśi kandamadhyādadhaḥ sthitā |</l><l>pūrvvabhāge suṣumṇāyā meḍhrāntaṃ ca kuhūḥ sthitā ||</l></lg>
+<lg><l>adhaścordhvaṃ ca vijñeyā vāraṇā sarvvagāminī |</l><l>payasvinī ca yāmyasya pādāṅguṣṭhāṅgamiṣyate ||</l></lg>
+<lg><l>piṅgalā cordhvagā yāmye nāsāntaṃ viddhi parvvati |</l><l>yāmye pūṣā ca netrāntaṃ piṅgalāyāstu pṛṣṭhataḥ ||</l></lg>
+<lg><l>yaśasvinī nāḍikā ca yāmyakarṇāntamiṣyate |</l><l>sarasvatī tathā corddhvamājihvāyāṃ pratiṣṭhitā ||</l></lg>
+<lg><l>āsavyakarṇāddeveśi śaṃkhinī corddhvagā matā |</l><l>gāndhārī savyanetrāntamiḍāyāḥ pṛṣṭhataḥ sthitā ||</l></lg>
+<lg><l>hastijihvā tathā savyaṃ pādāṅguṣṭhāṅgamiṣyate |</l><l>viśvodarā ca yā nāḍī savye savye gatā smṛtā ||</l></lg>
+<lg><l>alaṃbuṣā mahābhāgā pādamūlādadhogatā |</l><l>prāṇo'pānaḥ samānaśca udāno vyāna eva ca |</l><pb n="72"/></lg>
+<lg><l>nāgakūrmmaḥ kṛkaraśca devadatto dhanañja [32 ka] yaḥ |</l><l>ete nāḍīṣu sarvvāsu caranti daśa vāyavaḥ ||</l></lg>
+<lg><l>eteṣu vāyavaḥ pañca mukhyāḥ pūrvvoditāḥ priye |</l><l>teṣu mukhyatamaḥ prāṇaḥ kandasyādhaḥ pratiṣṭhitaḥ ||</l></lg>
+<lg><l>mukhanāsikayormadhye hṛdaye nābhimaṇḍale |</l><l>kandamadhye'pi ca prāṇaḥ svayamevāvatiṣṭhate ||</l></lg>
+<lg><l>apāno meḍhrapāyośca ūruvaṃkṣaṇajānuṣu |</l><l>jaṃghodare ca kaṭyāṃ ca nābhimūle ca tiṣṭhati ||</l></lg>
+<lg><l>vyānaḥ śrotrākṣimadhye ca hṛtkaṭyāṃ gulphayorapi |</l><l>samānaḥ sarvvadeheṣu sarvvavyāpi pratiṣṭhitaḥ ||</l></lg>
+<lg><l>bhuktaṃ sarvvarasaṃ gātre vyāpayanvahninā saha |</l><l>dvisaptatisahasraṣu nāḍīmadhyeṣu sañcaran ||</l></lg>
+<lg><l>samāno vāyurevaikaḥ sthito vyāpya kalevaram |</l><l>nāgādivāyavaḥ pañca tvagasthādiṣu saṃsthitā ||</l></lg>
+<lg><l>niḥśvāsocchvāsakādiśca prāṇakarmma itīṣyate |</l><l>apānavāyoḥ karmaitad viṇmūtrādivisarjjane ||</l></lg>
+<lg><l>prāṇopādānaceṣṭādi vyānakarmmeti kīrttittam |</l><l>udānakarmma tatproktaṃ dehasyonnamanādikam ||</l></lg>
+<lg><l>śoṣaṇādi samānasya śarīre karmma kīrttyate |</l><l>kṣepaṇādiguṇo yaśca nāgakarmmeti kīrttittam ||</l></lg>
+<lg><l>nimīlanādi kūrmmasya kṣuttṛṣṇā kṛkarasya ca |</l><l>devadattasya deveśi nidrā tandreti kīrttitam ||</l></lg>
+<lg><l>dhanañjayasya śoṣādi sarvvakarmma prakīrttitam |</l><l>jñātvaivaṃ nāḍikāsthānaṃ vāyuyānañca yatnataḥ ||</l></lg>
+<pb n="73"/>
+<lg><l>nāḍīnāṃ śodhanaṃ kuryyādyathāvidhi puraḥ saraḥ |</l><l>tatastapovaṃnaṃ gatvā phalamūlodakānvitam ||</l></lg>
+<lg><l>tatra ramye śucau deśe nadyāṃ devālaye pi vā |</l><l>suśobhanaṃ sthalaṃ kṛtvā sarvva rakṣā samanvitaṃ ||</l></lg>
+<lg><l>trikālasnāna saṃyuktaḥ śucirbhūtvā samā [32 kha] hitaḥ |</l><l>mantrairnnyāsairnnyastatanuḥ sitabhasmadharaḥ sadā ||</l></lg>
+<lg><l>samasthalo parikuśānsamāttīryyātha rājinaṃ |</l><l>vināyakaṃ susaṃpūjya kuśapuṣpodakādibhiḥ ||</l></lg>
+<lg><l>gurūndevīnnamaskṛtya tatra cāvadhyacāsanaṃ |</l><l>udaṅmukhaḥ prāṅmukho vā pavitrāsana saṃgataḥ ||</l></lg>
+<lg><l>samagrīva śiraḥ kāyaḥ savṛtāsyaḥ suniścalaḥ |</l><l>suṣumṇā vartmanā vāyuṃ kuṇḍalinyāṃdhametkṣaṇaṃ ||</l></lg>
+<lg><l>gachatyabhivyaktimidaṃ nādabrahma sanātanam |</l><l>tannādo piṅgalā mārge samānīya hṛdabjake ||</l></lg>
+<lg><l>iḍayā pūrayettāva dyāvadvarṇātmakaṃ bhavet |</l><l>bhū meru paridhātāraṃ ratyā viṃdu samanvitam ||</l></lg>
+<lg><l>biṃbamadhyasthamoṃkāra saṃpuṭākṛtamunnatam |</l><l>ekīkṛtya tu tatsarvva mākarṣeddhasti jihvayā ||</l></lg>
+<lg><l>viśvodarālaṃbuṣābhyāṃ brahmarandhre niveśayet |</l><l>niveśyatāṃ tatra devīṃ nirākārāṃ vicintayet ||</l></lg>
+<lg><l>ekāṃ jyotirmmayīṃ śuklāṃ sarvvāṃgāṃ vyomarūpiṇīṃ |</l><l>atyanta nirmmalāṃ śuddhā mādi madhyānta varjjitām ||</l></lg>
+<lg><l>atisūkṣmānākāśā maspṛśyātāmaḥcākṣuṣīṃ |</l><l>kuṭasthāmapya dṛśyāṃ tāṃ saccidānanda vigrahāṃ ||</l></lg>
+<pb n="74"/>
+<lg><l>agaṃdhamarasāṃ svachā mapreyāmanūpamāṃ |</l><l>ānaṃdāmajarānnityāṃ sadasatsarvvakāriṇīm ||</l></lg>
+<lg><l>sarvvādhārāṃ jagaḍyā mamṛtyuṃ cāvyayāmajām |</l><l>anavasthāmapratarkyāṃ vahnisthāṃ sarvvato mukhīṃ ||</l></lg>
+<lg><l>sarvvadṛk sarvvataḥ pādāṃ sarvvaspṛkārvvataḥ śirāṃ |</l><l>nirañjanīṃ nirvvikārāṃ śuddhacaitanya rūpiṇīṃ ||</l></lg>
+<lg><l>nādopāhṛtavījena dhyāyestatra yajedimāṃ |</l><l>kulākula samudbhūtā mamṛtānanda saṃcayāṃ ||</l></lg>
+<lg><l>sūryyakoṭi samāṃ śubhrāṃ nādavīja tayā [33 ka] sthitāṃ |</l><l>ṣaṭcakrabhedena yajedyoge kuṇḍalinī hṛdoḥ ||</l></lg>
+<lg><l>ādhārapadmamadhyentardvipatre tridalepi ca |</l><l>svādhisthāne ṣoḍaśāre pīṭhe ca maṇipūrake ||</l></lg>
+<lg><l>dvādaśe ca viśuddhe pi tatrāpyaṣṭadale tathā |</l><l>hṛdaye daśapatre tu dvādaśārddhe caturddale ||</l></lg>
+<lg><l>kaṇṭhe bhāle yajeddevīṃ jihvayā nādamuccaran |</l><l>gacchantīmbrahmamārggeṇa sūkṣmaṣaṭcakrabhedinīṃ ||</l></lg>
+<lg><l>pradyotadamṛtaṃ divyaṃ kṣīradhāropamadravaṃ |</l><l>pītvā sadāśivenaiva sāmarasyapadaṃ gatām ||</l></lg>
+<lg><l>yajeddhayāyennamaskuryyādyadyadichedananyadhīḥ |</l><l>sāmarasyapadaṃ prāptāṃ yaḥ kṣaṇaṃ cintayetsudhīḥ ||</l></lg>
+<lg><l>rājasūyāśvamedhānāṃ teneṣṭā yajñakoṭayaḥ |</l><l>kāṣṭhāṃkalāṃ kṣaṇaṃ vyāpya yaḥ sthitastatra sādhakaḥ ||</l></lg>
+<lg><l>vājapeyaḥ puṇḍarīko viśvajittena vaikṛtaḥ |</l><l>punastenaiva mārggeṇa nayetkuṇḍalinīmadhaḥ ||</l></lg>
+<pb n="75"/>
+<lg><l>paśyantyāparayā tatra baikharyyā vartmanāpi ca |</l><l>saṃyojyanamvikāmārggāttālumūlādadhonayet ||</l></lg>
+<lg><l>jihvayākṛṣyatāṃ vidyāṃ hṛdabje viniveśayet |</l><l>āmūlādbrahmarandhrāntamekībhūtaṃ vicintayet ||</l></lg>
+<lg><l>hṛdabjādapi niḥ kāśya tathā nāḍī ca yādapi |</l><l>pradīpakalikākāro kanda eva niveśayet ||</l></lg>
+<lg><l>etadabhyāsayogena yatphalaṃ tacchṛṇuṣvabho |</l><l>na kṣutpipāsā na jarā na mṛtyurnnāmayādi ca ||</l></lg>
+<lg><l>purīṣamūtrenaiva syānnidrā taṃdrā bhavenna ca |</l><l>yāvāndoṣaḥ śarīrasya teṣu kopi na jāyate ||</l></lg>
+<lg><l>atītānāgataṃ vetti vāksiddhirapi jāyate |</l><l>sarasvatī tasya mukhe svayametya vasetsadā ||</l></lg>
+<lg><l>parārddhajīvī ca bhavetkāmarūpī bhavatyapi |</l><l>devānākarṣayeccāpi khacaro [33 kha] jāyate tathā ||</l></lg>
+<lg><l>varṇituṃ śakyate nāsya mahimā varṣakoṭibhiḥ |</l><l>sākṣātsarudro bhavati pāñcabhautikadehabhṛt ||</l></lg>
+<lg><l>prāpnoti mokṣamevāsau ṣaṇmāsābhyantare naraḥ |</l><l>mokṣaikasādhakasyāsya vidheranyāstu siddhayaḥ ||</l></lg>
+<lg><l>kevalaṃ vighnakāriṇya ityetadviddhi pārvvati |</l><l>mūḍhāstu kevalaṃ siddhīrabhikāṃkṣanti nityaśaḥ ||</l></lg>
+<lg><l>mokṣārthameva yatate dhīraḥ saṃsārasāgare |</l><l>nāḍyaścaturddaśa proktāḥ pūrvvaṃ mukhyatamāhi yāḥ ||</l></lg>
+<lg><l>tāsu vāyunirodhena bhūyasyaḥ syurhi siddhayaḥ |</l><l>teṣāṃ prakārānākhyātā vistaratvānmayā priye ||</l></lg>
+<pb n="76"/>
+<lg><l>kevalaṃ siddhihetutvaṃ teṣāṃ nātropayogitā |</l><l>vidhimenaṃ vidhātuṃ yo na samartho vimūḍhadhīḥ ||</l></lg>
+<lg><l>sacintayettu sākārāṃ tāṃ devīṃ hṛdayāṃbuje |</l><l>dhyānaṃ saṃprati vakṣyāmi śṛṇu devi samāhitā ||</l></lg>
+<lg><l>dhyānameva hi jantūnāṃ kāraṇaṃ saukhyamokṣayoḥ |</l><l>hṛt padmāṣṭadalopete kandamūlasamutthite ||</l></lg>
+<lg><l>dvādaśāṃgula nālesmiṃścaturaṃgulamuchrite |</l><l>prāṇāyāmairvvikasite keśarānvitakarṇike ||</l></lg>
+<lg><l>hṛtsaroruhamadhyesminprakṛtyātmika karṇike |</l><l>aṣṭaiśvaryyadalopete vidyākeśarasaṃyute ||</l></lg>
+<lg><l>jñānanāle mahākande prāṇāyāmapravodhite |</l><l>viśvārcciṣaṃ mahāvahniṃ vamantīṃ sarvvatomukhīṃ ||</l></lg>
+<lg><l>bhayaṃkarī jagadyoniṃ lalajjihvākarālinīṃ |</l><l>bhāsayantīṃ svakandehamāpādatalamastakaṃ ||</l></lg>
+<lg><l>pretabhūtapiśācādiḍākinīyoginī gaṇaiḥ |</l><l>bhairavādyaiḥ parivṛtāṃ śmaśānatalavāsinīm ||</l></lg>
+<lg><l>jvalatkarālajvalanacitāmadhyakṛtasthitiṃ |</l><l>śavopari samārūḍhāṃ vimuktaciku [34 ka] roccayāṃ ||</l></lg>
+<lg><l>niḥkrāntarasanākaṃpaprakaṃpitajagatrayāṃ |</l><l>dantamaṇḍalanirggachaccārucaṃdrikayā tayā ||</l></lg>
+<lg><l>dyotayantīṃ jagatsarvvaṃ candramaṇḍalavatsadā |</l><l>tuṃgapīvaravakṣojabharanamrakalevarāṃ ||</l></lg>
+<lg><l>pratyālīḍhapadāṃ devīmaṭṭahāsabhayapradāṃ |</l><l>pārśvasthitābhyāṃ pherubhyāṃmatīvavikarālinīṃ ||</l></lg>
+<pb n="77"/>
+<lg><l>nṛmuṇḍamālāsandohakṛtamālāva guṇṭhinī |</l><l>sadyaḥ kṛttanṛmuṇḍābhyāṃ kuṇḍaladvayaśobhinīṃ ||</l></lg>
+<lg><l>kaṭhora pīvarānīla doḥ ṣoḍaśavirājitāṃ |</l><l>narāntra vihitāvadya yogapaṭṭaparichadāṃ ||</l></lg>
+<lg><l>digaṃvarāṃ kharvvatanuṃ hasantīṃ kāmalālasāṃ |</l><l>saṃvarttakālajvalanadurnnirīkṣyatanuprabhāṃ ||</l></lg>
+<lg><l>kalpāntaghoṣamārttaṃṇḍakoṭistambhanakāriṇīṃ |</l><l>nirvvātadīpavattasmindīpatāṃ havyavāhane ||</l></lg>
+<lg><l>tatastasya śikhāmadhye saṃsthitāṃ jagadaṃvikāṃ |</l><l>dhyātvā kāmakalākālīṃ mohamasmīti bhāvayet ||</l></lg>
+<lg><l>tadrūpatāṃ samāsādya muktiṃ tenaiva gachati |</l><l>athavā siddhilipsā cedbhavatyeva na saṃśayaḥ ||</l></lg>
+<lg><l>dhyāyanvai pañcaghaṭikāḥ sarvvarogaiḥ pramucyate |</l><l>ghaṭikādaśakadhyānātpṛthivyā jayamāpnuyāt ||</l></lg>
+<lg><l>nāḍī paṃcadaśadhyānādvahnināsau na dahyate |</l><l>ghaṭikāviṃśatidhyānādvāyuvadyvomago bhavet ||</l></lg>
+<lg><l>mūtraṃ purīṣaṃ jayati paṃcaviśati nāḍibhiḥ |</l><l>saṃpūrṇa divasenaiva sarvvasiddhiḥ prajāyate ||</l></lg>
+<lg><l>ahorātreṇa deveśi jīvanmukto bhavennaraḥ |</l><l>iti yogavidhiḥ sarvvaḥ kathitaste mayā kramāt ||</l></lg>
+<lg><l>uttamo madhyamaḥ pakṣastathaibādhama eva ca |</l><l>uttamo yogamārggeṇa madhyamo dhyānasaṃśrayāt ||</l></lg>
+<lg><l>pūjādhyānādibhirjñeyo [34 kha] pyadhamārādhanakramaḥ |</l><l>kṛte yuge vā tretāyāṃ yoga evottamo vidhiḥ ||</l></lg>
+<pb n="78"/>
+<lg><l>dhyānameva dvāparādau kalau nyāsārccanaṃ khalu |</l><l>alpāyuṣo'lpamedhāśca svalpaprajñā mahālasāḥ ||</l></lg>
+<lg><l>durācārā nāstikāśca kāmalobha parāyaṇāḥ |</l><l>sudṛśāśca narāḥ sarvve bhaviṣyanti kalau yuge ||</l></lg>
+<lg><l>nāyaṃ yogo maheśāni bhaviṣyati guruṃ vinā |</l><l>kevalaṃ nyāsapūjādi kariṣyanti phalārthināṃ ||</l></lg>
+<lg><l>tathāpyāsthāvatāṃ devi phalaṃ kiṃcitprayachati |</l><l>evaṃ jñātvā tu yaḥ kuryyāddhyānanyāsārccanāni hi ||</l></lg>
+<lg><l>avaśyaṃ phalabhāgbhūyānnātra kāryyā vicāraṇā |</l><l>dhyānerccane jape nyāse home ca valikarmmaṇi ||</l></lg>
+<lg><l>bhāvanā yādṛśī yasya siddhiḥ syādevatādṛśī |</l><l>iti te kathito devi prapañcaḥ kāmakālikaḥ ||</l></lg>
+<lg><l>vada satyaṃ punarmmattaḥ kimanyachrotumichasi ||</l></lg>
+<trailer>ityādināthaviracitāyāṃ mahākālasaṃhitāyāṃ homavidhiyoga prayogo nāma dviśatādhika saptacatvāriṃśaḥ paṭalaḥ ||</trailer>
+</div>
+</body>
+</text>
+</TEI>
