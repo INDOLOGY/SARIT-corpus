@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xml:id="sarit__yogayajnavalkya" xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xml:id="sarit__yogayajnavalkya(gītā)" xmlns="http://www.tei-c.org/ns/1.0">
 <teiHeader xml:lang="en">
 <fileDesc>
 <titleStmt>
-<title type="main">Yogayājñavalkya</title>
+<title type="main">Yogayājñavalkya(gītā)</title>
 <title type="sub">A SARIT edition</title>
 <respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>Jason Birch</name></respStmt>
 <respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00038).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
@@ -62,9 +62,12 @@
 </list>
 </change>
 <change when="2026-12-20" who="Dominik Wujastyk">Divided the description of the printed edition or manuscript in the source description into TEI elements, and added links to scans at the Internet Archive where they were found.</change>
+<change when="2026-12-20" who="Dominik Wujastyk">Updated the name of this work to "yogayājñavalkya(gītā)" following the disambiguation given in
+    Wujastyk, "The Yoga Texts Attributed to Yājñavalkya
+and their Remarks on Posture", Asian Literature and Translation, 4.1 (2017): 159-186.  https://doi.org/10.18573/j.2017.10192.</change>
 </revisionDesc>
 </teiHeader>
-<text xml:id="yogayajnavalkya" xml:lang="sa-Latn">
+<text xml:id="yogayajnavalkya(gītā)" xml:lang="sa-Latn">
 <body>
 <div>
 <pb n="3"/>
