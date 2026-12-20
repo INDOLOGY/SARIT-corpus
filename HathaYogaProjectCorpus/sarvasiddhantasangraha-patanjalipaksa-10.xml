@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__sarvasiddhantasangraha-patanjalipaksa-10" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Sarvasiddhāntasaṅgraha Patañjalipakṣa 10</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>Ramya Rajagopal</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00066).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00066 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Vedānta.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>“The Compendium Conveying the Definitive Position Regarding All the Doctrines” (<hi rend="italic">Sarvadarśanasiddhāntasaṃgraha</hi> in the colophon) is a polemical doxography of uncertain origin. Though it is ascribed in some manuscripts to “Śaṅkarācārya” and concludes by elevating a form of Advaita Vedānta, it is highly unlikely that it is a work by Śaṅkarācārya Bhagavatpāda or reflects the classical tradition promoted by his immediate disciples, for it is invested in promoting the <hi rend="italic">Bhāgavata Purāṇa</hi> as the highest source of Vedāntic teachings, a position that is intermittently woven into unrelated discussions in chapters ostensibly on Nyāya philosophy. The compendium’s core project is the refutation by those who accept the authority of the Veda (<hi rend="italic">vedaprāmāṇyavādibhiḥ</hi>) of the traditions for whom the Veda is not authoritative (<hi rend="italic">vedāprāmāṇyasiddhāntāḥ</hi>), such as the Buddhists, Lokāyatas, and Jains. Towards this end, chapters 2–4 present the doctrines of the Lokāyatas, Jains, Mādhyamikas, the Yogācārins, Sautrāntikas, and Vaibhāṣikas, while chapters 5–12 present in a favorable manner the Veda-affirming traditions of Vaiśeṣika, Nyāya, Prābhākara and Bhāṭṭa Mīmāṃsā, Sāṅkhya, Patañjalian Yoga, Veda Vyāsa, and finally Vedānta.</p><p>This e-text contains chapter ten, the theistic Sāṅkhya (<hi rend="italic">seśvarasāṅkhya</hi>) as taught by Patañjali, who is identified here with the deity Ananta. Though it deemphasizes the emphatic dualism of the <hi rend="italic">Yogasūtra</hi>s and its <hi rend="italic">bhāṣya</hi>, the compendium’s representation of Patañjali’s teachings is recognizably faithful to the original. At the same time, the text often incorporates subsequent developments, which it frequently attributes to “the <hi rend="italic">yogaśāstra</hi>s.” From the perspective of the Haṭha Yoga Project, the most important of these is certainly its discussion of <hi rend="italic">āsana</hi>s. While Patañjali himself passes over the term with minimal elaboration, here there are mentions of “lotus” (<hi rend="italic">padmāsana</hi>), “good fortune” (<hi rend="italic">bhadrāsana</hi>), “hero” (<hi rend="italic">vīrāsana</hi>), and “lucky mark” (<hi rend="italic">svastika</hi>), all of which appear in the roughly eighth-century <hi rend="italic">Pātañjalayogaśāstravivaraṇa</hi> ascribed to Śaṅkarācārya. More intriguingly, however, our text also mentions the peacock posture (<hi rend="italic">mayūrāsana</hi>), which, as the Haṭha Yoga Project has discovered, is the very first non-seated posture to surface in the historical record, in the <hi rend="italic">Vimānārcanakalpa</hi>. It also introduces <hi rend="italic">kukkuṭāsana</hi> (the cock), a complex non-seated posture in which the practitioner raises himself off the ground with his legs intertwined while supporting himself with his hands. This first appears in another Vaiṣṇava work, the <hi rend="italic">Vasiṣṭhasaṃhitā</hi>.</p><p>Another substantial divergence of the compendium from Patañjali’s own yoga pertains to its understanding of the nature and complexity of the yogic body. As Shaman Hatley has recently shown, in the context of discussing the representation of the heart within the <hi rend="italic">Yogasūtra</hi>s and its autocommentary, Patañjali thinks about the body of the yogī through an essentially Āyurvedic framework rooted in part in early medical understandings of physical anatomy. In contrast, the compendium adapts its sense of the body from somewhat later tantric models (v. 48–59), which take as their focus elaborate taxonomies of winds and channels. As in many works of yoga influenced by the tantras, a certain component of yoga itself becomes mastery over these taxonomies of <hi rend="italic">nāḍī</hi> and <hi rend="italic">prāṇa</hi> informed by direct observation and experimentation. It is worth noting, however, that this system does not assign such significance to enumerating a fixed canon of <hi rend="italic">cakra</hi>s distinguished in terms of their color, shape, or number of petals. Nevertheless, the text is emphatic, as Patañjali most certainly is not, that the central channel, called <hi rend="italic">suṣumnā</hi>, is the singular path to liberation (<hi rend="italic">muktimārga</hi>) because it is here alone that time can be cheated (<hi rend="italic">kālas tatra hi vañcitaḥ</hi>). Indeed, such teachings are seemingly in tension with the closing portion of our text, which returns to considering the various powers a yogī acquires, which it treats as the highest attainment in the system.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Sarvasiddhāntasaṅgraha Patañjalipakṣa 10</title>. Muktabodha Digital Library, catalogue number Y00066. <note>File “Y00066 - sarvasiddhAntasaGgrahe pataJjalipakSa 10.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: M. Raṅgācārya (Ed.), "The Sarva-siddhānta-saṅgraha of Śaṅkarācārya, Edited with an English Translation under the Orders of the Government of Madras". Madras: Superintendent, Government Press, 1909.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00066, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 7 page or folio breaks (pb) and 0 notes; 69 verse groups (138 lines), 0 paragraphs, 1 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="sarvasiddhantasangraha-patanjalipaksa-10" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="40"/>
+<head>atha patañjalipakṣaḥ</head>
+<lg n="1"><l>atha seśvarasāṅkhyasya vakṣye pakṣaṃ patañjaleḥ |</l><l>patañjaliranantaḥ syādyogaśāstrapravartakaḥ || 1 ||</l></lg>
+<lg n="2"><l>pañcaviṃśatitattvāni puruṣaṃ prakṛteḥ param |</l><l>jānato yogasiddhiḥ syādyogāddoṣakṣayo bhavet || 2 ||</l></lg>
+<lg n="3"><l>pañcaviṃśatitattvāni puruṣaḥ prakṛtirmahān |</l><l>ahaṅkāraśca tanmātrā vikārāścāpi ṣoḍaśa || 3 ||</l></lg>
+<lg n="4"><l>mahābhūtāni cetyetadṛṣiṇaiva suvistṛtam |</l><l>jñānamātreṇa muktiḥ syādityālasyasya lakṣaṇam || 4 ||</l></lg>
+<lg n="5"><l>jñānino'pi bhavatyeva doṣairbuddhibhramaḥ kvacit |</l><l>gurūpadiṣṭavidyāto naṣṭāvidyo'pi pūruṣaḥ || 5 ||</l></lg>
+<lg n="6"><l>dehadarpaṇadoṣāṃstu yogenaiva vināśayet |</l><l>samyagjñāto raso yadvadguḍādernānubhūyate || 6 ||</l></lg>
+<lg n="7"><l>pittajvarayutaistasmāddoṣāneva vināśayet |</l><l>gurūpadiṣṭavidyasya viraktasya narasya tu || 7 ||</l></lg>
+<lg n="8"><l>doṣakṣayakarastasmādyogādanyo na vidyate |</l><l>avidyopāttakartṛtvātkāmātkarmāṇi kurvate || 8 ||</l></lg>
+<lg n="9"><l>tataḥ karmavipākena jātyāyurbhogasambhavaḥ |</l><l>pañcakleśāstvavidyā ca rāgadveṣau tadudbhavau || 9 ||</l></lg>
+<lg n="10"><l>asmitābhiniveśau ca tatrāvidyaiva kāraṇam |</l><l>ātmabuddhiravidyā syādanātmani kaḻebare || 10 ||</l></lg>
+<pb n="41"/>
+<lg n="11"><l>pañcabhūtātmako deho dehī tvātmā tato'paraḥ |</l><l>tajjanyaputrapautrādisantāne'pi mamatvadhīḥ || 11 ||</l></lg>
+<lg n="12"><l>avidyā dehabhogye vā gṛhakṣetrādike tathā |</l><l>naṣṭāvidyo'tha tanmūlarāgadveṣādi varjitaḥ || 12 ||</l></lg>
+<lg n="13"><l>muktaye yogamabhyasyedihāmutraphalāspṛhaḥ |</l><l>cittavṛttinirodhe syādyogaḥ svasminvyavasthitiḥ || 13 ||</l></lg>
+<lg n="14"><l>vṛttayo nātra varṇyante kliṣṭākliṣṭavibheditāḥ |</l><l>kriyāyogaṃ prakurvīta sākṣādyogapravartakam || 14 ||</l></lg>
+<lg n="15"><l>kriyāyogastapo mantrajapo bhaktirdṛḍheśvare |</l><l>kleśakarmavipākādiśūnyaḥ sarvajña īśvaraḥ || 15 ||</l></lg>
+<lg n="16"><l>sa kālenānavacchedādbrahmādīnāṃ gururmataḥ |</l><l>tadvācakaḥ syātpraṇavastajjapo vācyabhāvanam || 16 ||</l></lg>
+<lg n="17"><l>yogāntarāyanāśaḥ syāttena pratyaṅmano bhavet |</l><l>ālasyaṃ vyādhayastīvrāḥ pramādastyānasaṃśayāḥ || 17 ||</l></lg>
+<lg n="18"><l>anavasthitacittatvamaśraddhā bhrāntidarśanam |</l><l>duḥkhāni daurmanasyañca viṣayeṣu ca lolatā || 18 ||</l></lg>
+<lg n="19"><l>śvāsapraśvāsadoṣau ca dehakampo niraṅkuśaḥ |</l><l>ityevamādayo doṣā yogavighnāḥ svabhāvataḥ || 19 ||</l></lg>
+<pb n="42"/>
+<lg n="20"><l>īśvarapraṇidhānena tasmādvighnānvināśayet |</l><l>maitryādibhirmanaśśuddhiṃ kuryādyogasya sādhanam || 20 ||</l></lg>
+<lg n="21"><l>maitrīṃ kuryātsudhīloke karuṇāṃ duḥkhite jane |</l><l>dharme'numodanaṃ kuryādupekṣāmeva pāpinām || 21 ||</l></lg>
+<lg n="22"><l>bhagavatkṣetrasevā ca sajjanasya ca saṅgatiḥ |</l><l>bhagavaccaritābhyāso bhāvanā pratyagātmanaḥ || 22 ||</l></lg>
+<lg n="23"><l>ityevamādibhiryatnaiḥ saṃśuddhaṃ yogino manaḥ |</l><l>śaktaṃ syādatisūkṣmāṇāṃ mahatāmapi bhāvane || 23 ||</l></lg>
+<lg n="24"><l>yogāṅgakāraṇāddoṣe naṣṭe jñānaprakāśanam |</l><l>aṣṭāvaṅgāni yogasya yamo'tha niyamastathā || 24 ||</l></lg>
+<lg n="25"><l>āsanaṃ pavanāyāmaḥ pratyāhāro'tha dhāraṇā |</l><l>dhyānaṃ samādhirityevaṃ tāni vistarato yathā || 25 ||</l></lg>
+<lg n="26"><l>ahiṃsā satyamasteyaṃ brahmacaryāparigrahau |</l><l>yamāḥ pañca bhavantyete jātyādyanuguṇā matāḥ || 26 ||</l></lg>
+<lg n="27"><l>niyamāśśaucasantoṣatapomantreśasevanāḥ |</l><l>yamasya niyamasyāpi siddhau vakṣye phalāni ca || 27 ||</l></lg>
+<lg n="28"><l>ahiṃsāyāḥ phalaṃ tasya sannidhau vairavarjanam |</l><l>satyādamoghavāktvaṃ syādasteyādratnasaṅgatiḥ || 28 ||</l></lg>
+<lg n="29"><l>brahmacaryādvīryalābho janmadhīraparigrahāt |</l><l>śaucātsvāṅge'jugupsā syāddurjanasparśavarjanam || 29 ||</l></lg>
+<lg n="30"><l>sattvaśuddhissaumanasyamaikātmyendriyavaśyate |</l><l>ātmadarśanayogyatvaṃ manaśśaucaphalaṃ bhavet || 30 ||</l></lg>
+<pb n="43"/>
+<lg n="31"><l>anuttamasukhāvāptiḥ santoṣādyogino bhavet |</l><l>indriyāṇāñca kāyasya siddhiḥ syāttapasaḥ phalam || 31 ||</l></lg>
+<lg n="32"><l>indriyasya tu siddhyā syāddūrālokādisambhavaḥ |</l><l>kāyasiddhyāṇimādiḥ syāttasya divyaśarīriṇaḥ || 32 ||</l></lg>
+<lg n="33"><l>japena devatākarṣaḥ samādhistvīśasevayā |</l><l>āsanaṃ syāt sthirasukhaṃ dvandvanāśastato bhavet || 33 ||</l></lg>
+<lg n="34"><l>padmabhadramayūrākhyairvīrasvastikakukkuṭaiḥ |</l><l>āsanairyogaśāstroktairāsitavyañca yogibhiḥ || 34 ||</l></lg>
+<lg n="35"><l>prāṇāpānanirodhaḥ syāt prāṇāyāmastridhā hi saḥ |</l><l>kartavyo yoginā tena recapūrakakumbhakaiḥ || 35 ||</l></lg>
+<lg n="36"><l>recanādrecako vāyoḥ pūraṇātpūrako bhavet |</l><l>sampūrṇakumbhavatsthānādacalassa tu kumbhakaḥ || 36 ||</l></lg>
+<lg n="37"><l>prāṇāyāmaścaturthaḥ syādrecapūrakakumbhakān |</l><l>hitvā nijasthitirvāyoravidyāpāpanāśinī || 37 ||</l></lg>
+<lg n="38"><l>indriyāṇāñca caratāṃ viṣayebhyo nivartanam |</l><l>pratyāhāro bhavettasya phalamindriyavaśyatā || 38 ||</l></lg>
+<lg n="39"><l>cittasya deśabandhaḥ syāddhāraṇā dvividhā hi sā |</l><l>deśabāhyāntaratvena bāhyaḥ syātpratimādikaḥ || 39 ||</l></lg>
+<lg n="40"><l>deśastvābhyantaro jñeyo nābhicakrahṛdādikaḥ |</l><l>cittasya bandhanaṃ tatra vṛttireva na cāparam || 40 ||</l></lg>
+<pb n="44"/>
+<lg n="41"><l>nābhicakrādideśeṣu pratyayasyaikatānatā |</l><l>dhyānaṃ samādhistatraiva tvātmanaḥ śūnyavatsthitiḥ || 41 ||</l></lg>
+<lg n="42"><l>dhāraṇāditraye tvekaviṣaye pāribhāṣikī |</l><l>saṃjñā saṃyama ityeṣā trayoccāraṇalāghavāt || 42 ||</l></lg>
+<lg n="43"><l>yoginassaṃyamajayāt prajñālokaḥ pravartate |</l><l>saṃyamassatu kartavyo viniyogo'tra bhūmiṣu || 43 ||</l></lg>
+<lg n="44"><l>pañcabhyo'pi yamādibhyo dhāraṇāditrayaṃ bhavet |</l><l>antaraṅgaṃ hi nirbījasamādhiḥ syāttataḥ param || 44 ||</l></lg>
+<lg n="45"><l>ajitvā tvaparāṃ bhūmiṃ nārohedbhūmimuttarām |</l><l>ajitvārohaṇe bhūmeryoginassyurupadravāḥ || 45 ||</l></lg>
+<lg n="46"><l>hikkāśvāsapratiśyāyakarṇadantākṣivedanāḥ |</l><l>mūkatājaḍatākāsaśirorogajvarāstviti || 46 ||</l></lg>
+<lg n="47"><l>yasyeśvaraprasādena yogo bhavati tasya tu |</l><l>na rogāḥ sambhavantyete ye'dharottarabhūmijāḥ || 47 ||</l></lg>
+<lg n="48"><l>eka evākhilo dharmo bālyakaumārayauvanaiḥ |</l><l>vārdhakena tu kālena pariṇāmādvinaśyati || 48 ||</l></lg>
+<lg n="49"><l>parāgbhūtasya yātīḍāpiṅgaḻābhyāmaharniśam |</l><l>kālastaṃ śamayetpratyagabhiyātaḥ suṣumnayā || 49 ||</l></lg>
+<lg n="50"><l>muktimārgaḥ suṣumnā syāt kālastatra hi vañcitaḥ |</l><l>candrādityātmakaḥ kālastayormārgadvayaṃ sphuṭam || 50 ||</l></lg>
+<pb n="45"/>
+<lg n="51"><l>kṣīrātsamuddhṛtaṃ tvājyaṃ na punaḥ kṣīratāṃ vrajet |</l><l>pṛthakkṛto guṇebhyastu bhūyo nātmā guṇī bhavet || 51 ||</l></lg>
+<lg n="52"><l>yathā nītā rasendreṇa dhātavaśśātakumbhatām |</l><l>punarāvṛttaye na syustadvadātmāpi yoginām || 52 ||</l></lg>
+<lg n="53"><l>nāḍīcakragatirjñeyā yogamabhyasyatāṃ sadā |</l><l>suṣumnā madhyavaṃśāsthidvāreṇa tu śirogatā || 53 ||</l></lg>
+<lg n="54"><l>iḍā ca piṅgaḻā ghrāṇapradeśe savyadakṣiṇe |</l><l>iḍā candrasya mārgaḥ syātpiṅgaḻā tu ravestathā || 54 ||</l></lg>
+<lg n="55"><l>kuhūradho gatā liṅgaṃ vṛṣaṇaṃ pāyumapyasau |</l><l>viśvodarā dhāraṇā ca savyetarakarau kramāt || 55 ||</l></lg>
+<lg n="56"><l>savyetarāṅghrī vijñeyau hastijihvā yaśasvinī |</l><l>sarasvatī tu jihvā syāt suṣumnāpṛṣṭhanirgatā || 56 ||</l></lg>
+<lg n="57"><l>tatpārśvayoḥ sthitau karṇau śaṅkhinī ca payasvinī |</l><l>gāndhārī savyanetraṃ syānnetraṃ pūṣā tu dakṣiṇam || 57 ||</l></lg>
+<lg n="58"><l>jñānakarmendriyāṇi syurnāḍyaḥ kaṇṭhādvinissṛtāḥ |</l><l>nāḍyo hi yogināṃ jñeyāḥ sirā eva na cāparāḥ || 58 ||</l></lg>
+<lg n="59"><l>prāṇādivāyusañcāro nāḍīṣveva yathā tathā |</l><l>jñātavyo yogaśāstreṣu tadvyāpāraśca dṛśyatām || 59 ||</l></lg>
+<lg n="60"><l>yogī tu saṃyamasthāne saṃyamātsarvavidbhavet |</l><l>pūrvajātiparijñānaṃ saṃskāre saṃyamādbhavet || 60 ||</l></lg>
+<lg n="61"><l>hastyādīnāṃ balāni syurhastyādisthānasaṃyamāt |</l><l>maitryādi labhate yogī maitryādisthānasaṃyamāt || 61 ||</l></lg>
+<pb n="46"/>
+<lg n="62"><l>candre syātsaṃyamāttasya tārakāvyūhavedanam |</l><l>dhruve'nāgatavijñānaṃ sūrye syādbhuvaneṣu dhīḥ || 62 ||</l></lg>
+<lg n="63"><l>kāyavyūhaparijñānaṃ nābhicakre tu saṃyamāt |</l><l>kṣutpipāsānivṛttiḥ syātkarṇakūpe tu saṃyamāt || 63 ||</l></lg>
+<lg n="64"><l>karṇanāḍyāṃ bhavetsthairyamarthajyotiṣi siddhadhīḥ |</l><l>jihvāgre rasasaṃvitsyānnāsāgre gandhavedanam || 64 ||</l></lg>
+<lg n="65"><l>abhyāsādaniśaṃ tasmāddehakāntiśśubhākṛtiḥ |</l><l>kṣudādivinivṛttiśca jāyate vatsarādyataḥ || 65 ||</l></lg>
+<lg n="66"><l>saṃvatsareṇa vividhā jāyante yogasiddhayaḥ |</l><l>yatheṣṭacaritaṃ jñānamatītādyarthagocaram || 66 ||</l></lg>
+<lg n="67"><l>svadehendriyasaṃśuddhirjarāmaraṇasaṃkṣayaḥ |</l><l>vairāgyeṇa nivṛttiḥ syātsaṃsāre yogino'cirāt || 67 ||</l></lg>
+<lg n="68"><l>aṇimādyaṣṭakaṃ tasya yogasiddhasya jāyate |</l><l>tena muktivirodho na śivasyeva yathā tathā || 68 ||</l></lg>
+<lg n="69"><l>āṇemā laghimā caiva mahimā prāptirīśatā |</l><l>prākāmyañca tatheśitvaṃ vaśitvaṃ yatra kāmadam || 69 ||</l></lg>
+<trailer>iti śrīmacchaṅkarācāryaviracite sarvadarśanasiddhāntasaṅgrahe patañjaliseśvarasāṅkhyapakṣo nāma daśamaprakaraṇam ||</trailer>
+</div>
+</body>
+</text>
+</TEI>

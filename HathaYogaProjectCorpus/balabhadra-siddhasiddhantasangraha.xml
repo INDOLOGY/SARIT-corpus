@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__balabhadra-siddhasiddhantasangraha" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Siddhasiddhāntasaṅgraha</title>
+<title type="sub">A SARIT edition</title>
+<author>Balabhadra</author>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>Ramya Rajagopal</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00068).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00068 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Nātha.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>As its title suggests, the <hi rend="italic">Siddhasiddhāntasaṃgraha</hi> presents a condensation (<hi rend="italic">saṃgraha</hi>) of the <hi rend="italic">Siddhasiddhāntapaddhati</hi>. Its author, the otherwise unknown Balabhadra, tells us on several occasions (for example, 6.17) that he composed the text in Varanasi (<hi rend="italic">kāśyāṃ</hi>) at the command of a certain King Kṛṣṇa (<hi rend="italic">kṛṣṇarājājñayā</hi>). It is unclear where this king ruled or under what circumstances he was visiting Kāśī, so the provenance of the text remains obscure. The same is largely true for the work it is distilling. The <hi rend="italic">Siddhasiddhāntapaddhati</hi> itself must have been composed after the thirteenth century, for its author cites Śivānandanātha (the author of the <hi rend="italic">Śambhunirṇayadīpikā</hi> and <hi rend="italic">Ṛjuvimarśinī</hi>). It must also have been composed before 1699, when it appears in a dated manuscript in Telugu script. Some passages in the text, or in a related work called the <hi rend="italic">Nityanāthapaddhati</hi>, are shared with the fifteenth-century Vīraśaiva work, the <hi rend="italic">Śivayogadīpikā</hi>. The text’s sacred geography is somewhat more helpful, for it knows of no place farther south than Śrīśailam and does not incorporate either the Godāvarī or the Tuṅgabhadrā, all of which suggests that it is unlikely to be a product of the Tamil country or the western Deccan. The <hi rend="italic">Siddhasiddhāntapaddhati</hi> is deeply influenced by both the traditions of the Śaiva exegetes of Kashmir and at least some of their scriptural sources; it quotes some, such as the <hi rend="italic">Svacchandatantra</hi>, with attribution while paraphrasing others. It is also plausible that the text is composite, with some of its features, such as the preliminary catalog of Nātha lineages, having been inserted into select manuscripts at some point after its composition.</p><p>Following his source, Balabhadra’s text comprises six main divisions, though he separates out some of the ancillary materials at the end of chapter six, on the definition of the <hi rend="italic">avadhūta</hi> (<hi rend="italic">avadhūtalakṣaṇa</hi>), assigning them an additional concluding chapter. The <hi rend="italic">Siddhasiddhāntapaddhati</hi> is organized around a progressive explanation of the various aspects of the concept of the <hi rend="italic">piṇḍa</hi> (the origin of the <hi rend="italic">piṇḍa</hi>, the inquiry into the <hi rend="italic">piṇḍa</hi>, the deeper understanding of the <hi rend="italic">piṇḍa</hi>, the foundation of the <hi rend="italic">piṇḍa</hi>, the unifying of the flavor of the <hi rend="italic">piṇḍa</hi> and <hi rend="italic">pada</hi>), and the definition of the <hi rend="italic">avadhūta</hi>. Chapter one explores the nature of the body and its origins. Chapter two explores the subtle physiology of the body, consisting of nine <hi rend="italic">cakra</hi>s and sixteen vital supports, which a person must understand if they wish to be called a yogī. Chapter three demonstrates how the geography of the external world is reflected in the human body. Chapter four explores how the <hi rend="italic">śakti</hi> is the foundation of the body and how non-dual Kaula teachings form the foundation of true understanding. Chapter five explores, among other topics, the state of the <hi rend="italic">siddha</hi> and the role of a guru, while chapter six defines the <hi rend="italic">avadhūta</hi> and offers a series of <hi rend="italic">nirukti</hi>s explaining the “real meaning” of the titles and roles performed by other categories of ascetics, before concluding with the refutation of other models for achieving liberation, which Balabhadra assigns to its own chapter. In general, Balabhadra faithfully represents the original, retaining especially the parts of the much longer source text that offer taxonomies and definitions, though occasionally he inserts into the text terms of art not present in the original. Against expectation, neither the <hi rend="italic">Siddhasiddhāntasaṃgraha</hi> nor the <hi rend="italic">Siddhasiddhāntapaddhati</hi> has any interest in postural yoga. Indeed, the treatment of yoga practices in general is rather conservative, more aligned with earlier tantric sources than with the Haṭha Yoga corpus.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Siddhasiddhāntasaṅgraha</title>. Muktabodha Digital Library, catalogue number Y00068. <note>File “Y00068 - balabhadra - siddhasiddhAntasaMgraha.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Gopīnātha Kavirāja (Ed.), "Siddha Siddhānta Sangraha of Balabhadra", Princess of Wales Sarasvati Bhavana Texts 13. Benares: Vidya Vilas Press, 1925.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00068, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 39 page or folio breaks (pb) and 0 notes; 309 verse groups (696 lines), 13 paragraphs, 7 headings, 6 colophons (trailer), in 6 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="balabhadra-siddhasiddhantasangraha" xml:lang="sa-Latn">
+<body>
+<div>
+<head>|| śrīḥ ||</head>
+<head>siddhasiddhāntasaṃgrahaḥ |</head>
+<lg><l>śrīgaṇapaticaraṇāravindābhyāṃ namaḥ |</l></lg>
+<lg n="1.1"><l>yat pādābjarajaḥsparśādarajaskaṃ mano bhavet |</l><l>sa eva gurunātho me kṛpāsindhuḥ prasīdatām || 1.1 ||</l></lg>
+<lg n="1.2"><l>arthā ye siddhasiddhāntapaddhatau sunirūpitāḥ |</l><l>saṃgrahaṃ tanute teṣāṃ kaścicchrīkṛṣṇatuṣṭaye || 1.2 ||</l></lg>
+<lg n="1.3"><l>piṇḍasambhavavicārasaṃvidādhāratatpararasaikyabhūmayaḥ |</l><l>tīkṣṇadhībhiravadhūta ityayaṃ darśitaḥ khalu nirūpya saṃgrahaḥ || 1.3 ||</l></lg>
+<lg n="1.4"><l>kāryyakāraṇakartṛtvaṃ yadā nāsti kulākulam |</l><l>avyaktaṃ paramaṃ tattvaṃ svayaṃ nāma tadā bhavet || 1.4 ||</l></lg>
+<lg n="1.5"><l>tasyāvasthāmātradharmādharmiṇīti prasiddhibhāk |</l><l>nijā śaktirabhūt tasyā aunmukhyāṅkā parotthitā || 1.5 ||</l></lg>
+<lg n="1.6"><l>tataḥ spandanamātrā syādapareti smṛtā tataḥ |</l><l>sūkṣmāhantārdhārdhamātrā cicchilākuṇḍalinyataḥ || 1.6 ||</l></lg>
+<lg n="1.7"><l>nirākṛtitvānnityatvānnirantaratayā tathā |</l><l>niṣpandatvānnirutthatvānnijāḥ pañca guṇāḥ smṛtāḥ || 1.7 ||</l></lg>
+<pb n="2"/>
+<lg n="1.8"><l>astitvamaprameyatvamabhinnatvamanantatā |</l><l>avyaktateti pañca syuḥ parāyāṃ sammatā guṇāḥ || 1.8 ||</l></lg>
+<lg n="1.9"><l>sphurattā sphāratāyuktā sphuṭatā sphoṭatā tathā |</l><l>sphūrtirevaṃ pañca guṇā aparāyāmapi smṛtāḥ || 1.9 ||</l></lg>
+<lg n="1.10"><l>nirantaratvaṃ nairaṃśyaṃ naiścalyaṃ niścayatvakam |</l><l>nirvikalpatvameva syāt sūkṣmāyā guṇapañcakam || 1.10 ||</l></lg>
+<lg n="1.11"><l>pūrṇatvaṃ prativimbatvaṃ tathā prakṛtirūpatā |</l><l>pratyaṅmukhatvamauccalyaṃ pañcaite bhogināṃ guṇāḥ || 1.11 ||</l></lg>
+<lg n="1.12"><l>śaktipañcakasaṃbhūtapañcaviṃśatisaṃśrayāt |</l><l>parapiṇḍasamutpattiḥ siddhāntajñaiḥ samīritā || 1.12 ||</l></lg>
+<p>uktaṃ ca —</p>
+<lg n="1.13"><l>nijā parā'parā sūkṣmā kuṇḍalī tāsu pañcadhā |</l><l>śakticakrakrameṇaiva jātaḥ piṇḍaḥ paraḥ śive || 1.13 ||</l></lg>
+<lg n="1.14"><l>tato'stitāpūrvamarcirmātraṃ syādaparaṃ param |</l><l>tatsvasaṃvedanābhāsamutpannaṃ paramaṃ padam || 1.14 ||</l></lg>
+<lg n="1.15"><l>svecchāmātraṃ tataḥ śūnyaṃ sattāmātraṃ nirañjanam |</l><l>tasmāttataḥ svasākṣādabhūḥ paramātmapadaṃ matam || 1.15 ||</l></lg>
+<lg n="1.16"><l>akalatvāsaṃśayatvānumatatvānyapāratā |</l><l>amaratvamiti proktā guṇāḥ pañcāpare pade || 1.16 ||</l></lg>
+<pb n="3"/>
+<lg n="1.17"><l>niḥkalatvamalolatvamasaṃkhyeyākṣayatveka |</l><l>abhinnateti pañcoktā guṇāḥ syuḥ parame pade || 1.17 ||</l></lg>
+<lg n="1.18"><l>nīlatā pūrṇatā mūrchā unmanī layatetyamī |</l><l>śūnye pañca guṇāḥ proktāḥ siddhasiddhāntavedibhiḥ || 1.18 ||</l></lg>
+<lg n="1.19"><l>sahajatvaṃ sāmarasyaṃ satyatvaṃ sāvadhānatā |</l><l>sarvagatvamiti proktā guṇāḥ pañca nirañjane || 1.19 ||</l></lg>
+<lg n="1.20"><l>abhayatvamabhedyatvamacchedyatvamanāśyatā |</l><l>aśoṣyatvamiti proktā guṇāḥ pañca parātmani || 1.20 ||</l></lg>
+<lg n="1.21"><l>tattvapañcakamākhyātamādyapiṇḍasya paṇḍitaiḥ |</l><l>evaṃ tathā guṇāḥ proktāḥ pañcaviṃśatisaṃkhyakāḥ || 1.21 ||</l></lg>
+<lg n="1.22"><l>saguṇaiḥ samavetaistairādipiṇḍaḥ samudbhavet |</l><l>ādestu paramānandaḥ prabodhaḥ syāttatastataḥ || 1.22 ||</l></lg>
+<lg n="1.23"><l>bhaveccidudayastasmāt prakāśaḥ so'hamityataḥ |</l><l>udayaḥ syāttathollāso'vabhāso'tha vikāśanam || 1.23 ||</l></lg>
+<lg n="1.24"><l>prabheti syurguṇāḥ pañca prabodhasya prakīrttitāḥ |</l><l>niṣpandaharṣāvunmādaḥ spando nityasukhaṃ tathā || 1.24 ||</l></lg>
+<lg n="1.25"><l>iti pañca guṇāḥ proktāḥ paramānandasaṃjñake |</l><l>sadbhāvo'tra vicāraśca kartṛtvaṃ jñātṛtā tathā || 1.25 ||</l></lg>
+<pb n="4"/>
+<lg n="1.26"><l>svātantryamiti pañcaiva guṇāścidudayasya ca |</l><l>nirvikāratvanaiṣkalye sadbodhaḥ samatā tathā || 1.26 ||</l></lg>
+<lg n="1.27"><l>viśrāntirevaṃ saṃproktaṃ prakāśaguṇapañcakam |</l><l>ahantā khaṇḍitaiśvaryyaṃ svānubhūtiḥ samarthatā || 1.27 ||</l></lg>
+<lg n="1.28"><l>sarvajñateti pañcoktāḥ so'hambhāvaguṇā ime |</l><l>ityādyapiṇḍaḥ saṃpṛktaḥ tattvapañcakagairguṇaiḥ || 1.28 ||</l></lg>
+<lg n="1.29"><l>pañcaviṃśatisaṃkhyākairimaireva samutthitaḥ |</l><l>ādyādabhūnmahākāśaṃ tato jāto mahānilaḥ || 1.29 ||</l></lg>
+<lg n="1.30"><l>tasmāttejo mahattasmānmahat kaṃ tan mahā dharā |</l><l>avakāśaṃ tathā chidramaspṛśyatvaṃ tathā ravaḥ || 1.30 ||</l></lg>
+<lg n="1.31"><l>nīlavarṇa iti proktā guṇāḥ pañca mahāmbare |</l><l>sañcāraścālanaṃ spandaḥ śoṣaṇaṃ dhūmravarṇatā || 1.31 ||</l></lg>
+<lg n="1.32"><l>ime pañca guṇāḥ proktā mahāvāyau manīṣibhiḥ |</l><l>dāhakatvaṃ pāvakatvaṃ sūkṣmatvaṃ rūpabhāsitā || 1.32 ||</l></lg>
+<lg n="1.33"><l>raktavarṇatvamevaṃ syuḥ guṇāḥ pañca mahānile |</l><l>pravāhāpyāyanarasadravāśca śvetavarṇatā |</l><l>ime pañca guṇāḥ proktā mahāvāriṇi paṇḍitaiḥ || 1.33 ||</l></lg>
+<pb n="5"/>
+<lg n="1.34"><l>sthūlatvanānākṛtite kāṭhinyaṃ gandhapītate |</l><l>iti pañca guṇāḥ proktā mahāmahyāṃ maharṣibhiḥ || 1.34 ||</l></lg>
+<lg n="1.35"><l>iti sākārapiṇḍasya tattvapañcakamiṣyate |</l><l>pañcaviṃśatisaṃkhyākā guṇāstairmilitaiḥ śivaḥ || 1.35 ||</l></lg>
+<lg n="1.36"><l>śivādbhairava etasmācchrīkaṇṭho'taḥ sadāśivaḥ |</l><l>īśvaro'smādrudra āsīttato viṣṇustato vidhiḥ || 1.36 ||</l></lg>
+<lg n="1.37"><l>mahāsākārapiṇḍasya mūrtyaṣṭakamidaṃ smṛtam |</l><l>brahmaṇaḥ prākkṛtaṃ dṛṣṭvā naranāryyātmapiṇḍakam || 1.37 ||</l></lg>
+<lg n="1.38"><l>pañcapañcātmakaṃ tacca śarīramidamucyate |</l><l>asthitvaṅmāṃsalomāni nāḍyaḥ pṛthvyaṃśakā ime || 1.38 ||</l></lg>
+<lg n="1.39"><l>lālāmūtre asṛksvedau śukramityaṃśakā apām |</l><l>kṣudhātṛṣālasyanidrākāntaryo'śā vibhāvasoḥ || 1.39 ||</l></lg>
+<lg n="1.40"><l>dhāvanaṃ calanaṃ rodhaḥ prasārākuñcane tathā |</l><l>vāyvaṃśā uditā ete pañca siddhāntavedibhiḥ || 1.40 ||</l></lg>
+<lg n="1.41"><l>rāgadveṣau bhayaṃ lajjā moha evaṃ nabhoguṇāḥ |</l><l>iti prākṛtapiṇḍe syuḥ pañcabhūtāni tadaguṇāḥ || 1.41 ||</l></lg>
+<lg n="1.42"><l>mano buddhirahaṅkāraścittaṃ caitanyamityatha |</l><l>siddhasiddhāntagairuktamantaḥkaraṇapañcakam || 1.42 ||</l></lg>
+<pb n="6"/>
+<lg n="1.43"><l>saṃkalpaśca vikalpaśca jaḍatā mūrchanā tathā |</l><l>mananaṃ ceti saṃproktā guṇāḥ syuḥ pañca mānasāḥ || 1.43 ||</l></lg>
+<lg n="1.44"><l>vivekavairāgya parā praśāntikṣamā guṇā buddhigatā bhavanti |</l><l>māno mamatvaṃ sukhaduḥkhamohā guṇā imehaṃ kṛtivarttinaḥ syuḥ || 1.44 ||</l></lg>
+<lg n="1.45"><l>matirdhṛtiḥ saṃsmṛtirutkṛtiśca svīkāra itthaṃ khalu pañca caitāḥ</l><l>caitanyaniṣṭhāstu vimarṣaharṣau dhairyaṃ guṇāścintananiḥspṛhatve || 1.45 ||</l></lg>
+<lg n="1.46"><l>antaḥkaraṇadharmā ye ta ete saṃpradarśitāḥ |</l><l>sattvaṃ rajastamaḥ kālo jīvaśca kulapañcakam || 1.46 ||</l></lg>
+<lg n="1.47"><l>dayā dharmaḥ kriyā bhaktiḥ śraddhetthaṃ sattvagā guṇāḥ |</l><l>dānaṃ bhogaśca śṛṅgāraḥ svārthādāne rajoguṇāḥ || 1.47 ||</l></lg>
+<lg n="1.48"><l>mohapramādau nidrā ca hiṃsākraurye tamoguṇāḥ |</l><l>vivādaḥ kalahaḥ śoko bandho vañcanameva ca || 1.48 ||</l></lg>
+<lg n="1.49"><l>evaṃ pañca guṇāḥ proktāḥ kālasya munipuṅgavaiḥ |</l><l>jāgratsvapnasuṣuptituryyakaturīyā'tītasaṃjñā guṇāḥ || 1.49 ||</l></lg>
+<lg n="1.50"><l>jīvasthā iha kīrtitā iti bhavejjīve'pi tatpañcakam |</l><l>icchā karma vimohinī prakṛtiyuk vāk ceti pañcā'pi te || 1.50 ||</l></lg>
+<lg n="1.51"><l>vyaktākhyadharaśaktipañcakaguṇāḥ santīti siddhāntavāk |</l><l>unmeṣo vāsanā vīpsā cintā ceṣṭaicchikā guṇāḥ || 1.51 ||</l></lg>
+<pb n="7"/>
+<lg n="1.52"><l>smṛtyudyamodvegakāryyaniścayakāriṇī kriyā |</l><l>madamātsaryakapaṭakarttavyāsatyasaṃjñakāḥ || 1.52 ||</l></lg>
+<p>prākṛtā māyikā āśā tṛṣṇā kāṅkṣā spṛhā mṛṣā</p>
+<lg n="1.53"><l>parāsti paśyantyatha madhyamā ca vaikharyyapīṣṭākṣaramātṛkā ca |</l><l>ete guṇā vāci bhavanti pañca prapañcanirmuktajanopadiṣṭāḥ || 1.53 ||</l></lg>
+<lg n="1.54"><l>pañcaviṃśatirete syurvyaktiśaktiguṇā iha |</l><l>kālakarmāgnicandrārkāḥ pratyakṣakṛtihetavaḥ || 1.54 ||</l></lg>
+<lg n="1.55"><l>iti prītilīlāturatvābhilāṣā</l><l>guṇāḥ pañca kāme vasantītyaṇanti |</l><l>śubhaṃ cāśubhaṃ kīrttyakīrttī tathecchā-</l><l>gatāḥ karmaṇi brahmaniṣṭhāstathā te || 1.55 ||</l></lg>
+<lg n="1.56"><l>ullolakallolasamuccalatvapronmādavatyūrmiviśeṣavatyaḥ |</l><l>vilepayantī laharīvilolā vilelihāsaprasarā pravṛttiḥ || 1.56 ||</l></lg>
+<lg n="1.57"><l>sravantikā nāmavatī pravāhā saumyā prasanneti kalāḥ sudhāṃśoḥ |</l><l>udīritā ṣoḍaśa tasya cānyā na vṛttisaṃjñāmṛtanāma tasyāḥ || 1.57 ||</l></lg>
+<lg n="1.58"><l>tapinī grāsinī krūrā krūñcanī śoṣaṇī tathā |</l><l>bodhinī ghasmarākarṣiṇyarthasantuṣṭivarddhinī || 1.58 ||</l></lg>
+<lg n="1.59"><l>ūrmirekhākiraṇinī prabhāvatyaṃśumālinaḥ |</l><l>imā kalā dvādaśa syuranyāpyasti prakāśikā || 1.59 ||</l></lg>
+<pb n="8"/>
+<lg n="1.60"><l>vījinī dīpikā jvālā visphuliṅgā pracaṇḍikā |</l><l>pācikā raudrikā dāhā rocinī śoṣiṇīti tāḥ || 1.60 ||</l></lg>
+<lg n="1.61"><l>kalā daśa bhavantyagnerjyotirnijakalā parā |</l><l>iti pratyakṣakāriṇo guṇāḥ syuḥ siddhasaṃmatāḥ || 1.61 ||</l></lg>
+<lg n="1.62"><l>dvārāṇi dvādaśoktāni nāḍīnāṃ yāni tānyatha |</l><l>darśyante siddhasiddhāntanirṇītāni yathāmatam || 1.62 ||</l></lg>
+<lg n="1.63"><l>iḍāpiṅgale nāsikārandhrage dve</l><l>suṣumṇā bhavettālumūlejarandhram |</l><l>same tāvadhīkṛtya gāndhārikākhyā</l><l>tathā hastijihvā śravoyugmake syāt || 1.63 ||</l></lg>
+<lg n="1.64"><l>bhavecchaṅkhinī liṅgavaktrādidaṇḍā-</l><l>dhvanāpadmajadvāramāptātha pūṣā |</l><l>tathālambuṣā cakṣuṣoḥ santagāsyā-</l><l>gragā syātpayasvinyapāne kuhūśca || 1.64 ||</l></lg>
+<lg n="1.65"><l>daśa nāḍyo daśadvāravarttinya iti kīrttitāḥ |</l><l>dvāsaptatisahastrāṇi nāḍyo'nyā romakūpagāḥ || 1.65 ||</l></lg>
+<lg n="1.66"><l>hṛdi prāṇo gude'pāno nābhigāmī samānakaḥ |</l><l>udānaḥ kaṇṭhanilayo vyānastālusamāśrayaḥ || 1.66 ||</l></lg>
+<lg n="1.67"><l>sarvāṅgavyāpako nāgaḥ kūrmo'kṣṇi kṛkalo nasi |</l><l>devadatto mukhāgrasthaḥ kaṇṭhādhaḥ syāddhanañjayaḥ || 1.67 ||</l></lg>
+<pb n="9"/>
+<lg n="1.68"><l>āhārākāṅkṣakaḥ pūrvo dvitīyaḥ stambhakumbhakaḥ |</l><l>tṛtīye dīpanaṃ pākasturye nāḍīviśodhanam || 1.68 ||</l></lg>
+<lg n="1.69"><l>āpyāyanaṃ ruciścaiva pañcame'śanajalpane |</l><l>moḍanoccāṭane ṣaṣṭhe meṣonmeṣau ca saptame || 1.69 ||</l></lg>
+<lg n="1.70"><l>kṣududgārāvaṣṭame stāṃ jṛmbhaṇaṃ navame bhavet |</l><l>daśame nādaghauṣau tu syurete daśa vāyavaḥ || 1.70 ||</l></lg>
+<lg n="1.71"><l>avalokanapiṇḍasya samutpattiritīritā |</l><l>naranārīrūpamāhuridameva munīśvarāḥ || 1.71 ||</l></lg>
+<lg n="1.72"><l>garbhapiṇḍasamutpattimatha vakṣyāmi saṃmatām |</l><l>ṛtau strītarayoryoge jīvo bindurajāśrayāt || 1.72 ||</l></lg>
+<lg n="1.73"><l>pūrvasmin kalilaṃ tato ravidinaiḥ syād budbudābhaṃ tataḥ</l><l>pakṣādgolakasannibhaṃ kaṭhinatābhāṅmāsamātrādbhavet |</l><l>taddvandvena śirastribhiḥ karapadādyaṃ syāccaturbhiḥ śrutī</l><l>netre ghrāṇagudāsyameḍhrakamatho pṛṣṭhodaraṃ pañcabhiḥ || 1.73 ||</l></lg>
+<lg n="1.74"><l>ṣaḍbhirgātraruhāṇi saptabhiratho syāccetanālakṣaṇā-</l><l>nyaṣṭābhiryadi jāyate suvirahastattattvalābhastataḥ |</l><l>māsejño daśame'tha yonisamayācchukrādhikatve pumān</l><l>śukrasyādhikatānvaye tu vanitā sāmye tayoḥ klībakaḥ || 1.74 ||</l></lg>
+<pb n="10"/>
+<lg n="1.75"><l>anyonyacittapratikūlabhāvāt</l><l>strīpuṃsayorvāmanakubjakhañjāḥ |</l><l>andhādayoṅgāvinipīḍanā syā-</l><l>dretovibhāvātsutayugmatā ca || 1.75 ||</l></lg>
+<lg n="1.76"><l>śukraṃ sārddhapalatrayaṃ nigaditaṃ raktaṃ palāviṃśatiḥ</l><l>tasyārddhaṃ khalu medasoravipalā majjā śataṃ māṃsakam |</l><l>pittaṃ rāvaṇavaktrasaṃmitapalaṃ ṣaṣṭyuttarā syācchata-</l><l>trayyasthāmatha sandhayastadupamāḥ sārddhatrikoṭyaḥ kacāḥ || 1.76 ||</l></lg>
+<lg n="1.77"><l>majjāsthimedāṃsi saśukrakāṇi</l><l>bhavanti vīryyājjanakasya putre |</l><l>māṃsāsṛjī gātraruhāṇi vātaḥ</l><l>pittaṃ kaphastaddvayayogataḥ syāt || 1.77 ||</l></lg>
+<lg n="1.78"><l>daśadhātumayo deha itthaṃ bhavati niścitaḥ |</l><l>garbhapiṇḍotpattirevaṃ siddhasiddhāntasaṃmatā || 1.78 ||</l></lg>
+<trailer>iti siddhasiddhāntasaṅgrahe ṣaḍvidhapiṇḍotpattiḥ prathamopadeśaḥ ||</trailer>
+</div>
+<div>
+<pb n="11"/>
+<head>dvitīyopadeśaḥ |</head>
+<lg n="2.1"><l>navacakrāṇi dehesmin bhavantīti viniścitam |</l><l>teṣāṃ vibhāgo jñātavya ādhārādikramādatha || 2.1 ||</l></lg>
+<lg n="2.2"><l>brahmacakraṃ tridhāvartaṃ bhagamaṇḍalakākṛti |</l><l>ādhāre tadadhaḥkande dhyāyecchaktiṃ hutāśabhām || 2.2 ||</l></lg>
+<lg n="2.3"><l>kāmarūpābhidhaṃ pīṭhaṃ sarvakāmapradāyi tat |</l><l>tadatra bhavatītyuktaṃ siddhasiddhāntavedibhiḥ || 2.3 ||</l></lg>
+<lg n="2.4"><l>svādhiṣṭhānābhidhaṃ cakraṃ dvitīyaṃ yaccaturdalam |</l><l>padmaṃ tatra pravālābhaṃ liṅgaṃ dhyāyet parāṅmukham || 2.4 ||</l></lg>
+<lg n="2.5"><l>tatraivoḍyānapīṭhaṃ syājjagadākarṣasiddhidam |</l><l>bhavatīti mahāsiddhāḥ siddhāntaṃ cakrire purā || 2.5 ||</l></lg>
+<lg n="2.6"><l>tṛtīye nābhicakre tu pañcāvartādisannibhe |</l><l>dhyāyet kuṇḍalikākāre bālārkadyutikuṇḍalīm || 2.6 ||</l></lg>
+<lg n="2.7"><l>turyyaṃ hṛdayacakraṃ yattatrāṣṭadalavārije |</l><l>liṅgaṃ dhyāyet karṇikāntarjyotirmatparamojjvalam || 2.7 ||</l></lg>
+<lg n="2.8"><l>saiva haṃsakalā khyātā sarvendriyavaśaṅkarī |</l><l>yogibhirvidhivad jñātā sarvalokān vaśaṃ nayet || 2.8 ||</l></lg>
+<lg n="2.9"><l>pañcamaṃ kaṇṭhacakraṃ tu caturaṅgulabindubham |</l><l>tadvāmadakṣacandrārkanāḍyordhyāyet suṣumṇikām || 2.9 ||</l></lg>
+<lg n="2.10"><l>anāhatakalā saiva vikhyātā yogināṃ mate |</l><l>anāhatamahāsiddhiviśrāṇanadhurandharā || 2.10 ||</l></lg>
+<pb n="12"/>
+<lg n="2.11"><l>tālucakraṃ ṣaṣṭhamatra sudhādhārāpravāhabhṛt |</l><l>ghaṇṭikā rājadantāntardhyāyet śūnyaṃ manolaye || 2.11 ||</l></lg>
+<lg n="2.12"><l>navamaṃ brahmacakraṃ yatsahasradalavārijam |</l><l>dhyāyedgokṣīrabhaṃ tatra haṃsaṃ tattanmayo bhavet || 2.12 ||</l></lg>
+<lg n="2.13"><l>navacakravicāro'yaṃ kathitaḥ paramārthadaḥ |</l><l>athāhaṃ ṣoḍaśādhārān vakṣyāmi kṛpayā guroḥ || 2.13 ||</l></lg>
+<lg n="2.14"><l>pādāṅguṣṭhātparaṃ dhyāyettejasvatprathamaṃ yadi |</l><l>dṛṣṭiḥ sthairyyaṃ samāyāti nairantaryyeṇa nirmalā || 2.14 ||</l></lg>
+<lg n="2.15"><l>mūlasūtraṃ samālambya sthātavyaṃ pādapārṣṇinā |</l><l>yadā tadānīmādhāro dvitīyo'gnipradīpanaḥ || 2.15 ||</l></lg>
+<lg n="2.16"><l>vikāsasaṅkocanato gudamākuñcayedyadā |</l><l>tṛtīyādhāra uktastadapānasthairyyakārakaḥ || 2.16 ||</l></lg>
+<lg n="2.17"><l>saṅkocanena maṇikasya paratra turyye</l><l>daṇḍādhvanaiva carameṇa niveśya cittam |</l><l>vajrodare sagatibandhanabhedidarpyāṃ</l><l>bhṛṅgasya cedvudidare(?) khalu bindubandhaḥ || 2.17 ||</l></lg>
+<lg n="2.18"><l>eṣā vajrolikā proktā siddhasiddhāntavedibhiḥ |</l><l>jñānādeva bhavedasyāḥ siddhamārgaḥ prakāśitaḥ || 2.18 ||</l></lg>
+<lg n="2.19"><l>nāḍyādhāre pañcame tu sanniveśya manonilam |</l><l>jāraṇaṃ bhavati kṣipraṃ yogināṃ malamūtrayoḥ || 2.19 ||</l></lg>
+<pb n="13"/>
+<lg n="2.20"><l>nābhyādhāre tathā ṣaṣṭhe praṇavoccāraṇakriyām |</l><l>kṛtvaikāgreṇa manasā nādodayamupaityalam || 2.20 ||</l></lg>
+<lg n="2.21"><l>saptame hṛdayādhāre prāṇavāyuṃ nirodhayet |</l><l>yadā tadaivāmburuhaṃ vikāsamadhigacchati || 2.21 ||</l></lg>
+<lg n="2.22"><l>kaṇṭhādhāre'ṣṭame kaṇṭhaṃ cibukena nipīḍayet |</l><l>iḍāpiṅgalayorvāyusthairyyabhāvastadā bhavet || 2.22 ||</l></lg>
+<lg n="2.23"><l>navame ghaṇṭikādhāre jihvāṃ saṅghaṭṭayet kramāt |</l><l>sudhākalāparisrāvastadā syādamaratvadaḥ || 2.23 ||</l></lg>
+<lg n="2.24"><l>jihvāṃ cālanadohābhyāṃ dīrghīkṛtya niveśayet |</l><l>daśamādhāratālvantaḥ kāṣṭhā bhavati sā parā || 2.24 ||</l></lg>
+<lg n="2.25"><l>ekādaśe rasādhāre jihvāgramathanātsphuṭam |</l><l>paramānandasandohakāriṇī kavitā bhavet || 2.25 ||</l></lg>
+<lg n="2.26"><l>dvādaśorddharadādhāre jihvāgraṃ granthayed dṛḍham |</l><l>vyādhayaḥ kṣaṇamātreṇa parikṣīṇā bhavantyalam || 2.26 ||</l></lg>
+<lg n="2.27"><l>trayodaśo nāsikākhya ādhāro yaḥ prakīrtitaḥ |</l><l>tadagraṃ lakṣayennityaṃ mano bhavati susthiram || 2.27 ||</l></lg>
+<lg n="2.28"><l>kapāṭākāramāhuryannāsāmūlaṃ caturdaśam |</l><l>tatra dṛṣṭinibandhena ṣaṇmāsājjyotirīkṣaṇam || 2.28 ||</l></lg>
+<lg n="2.29"><l>bhruvādhāraṃ pañcadaśaṃ paśyeccedūrdhvacakṣuṣā |</l><l>puro'valokayecchrīmān kiraṇākāramujjvalam || 2.29 ||</l></lg>
+<pb n="14"/>
+<lg n="2.30"><l>ṣoḍaśaṃ nayanādhāramūrddhabhāge pracālayet |</l><l>aṅgulyā cedapāṅge sve jyotiḥpuñjaṃ prapaśyati || 2.30 ||</l></lg>
+<lg n="2.31"><l>sadā kṛntanamevā'tha lokayennirmalāśayaḥ |</l><l>ityuktāḥ ṣoḍaśā''dhārā lakṣyatrayamathocyate || 2.31 ||</l></lg>
+<lg n="2.32"><l>mūlakandāddaṇḍalagnāṃ brahmanāḍīṃ sitaprabhām |</l><l>brahmarandhrāvadhi dhyāyet tanmadhye vidyudujjvalām || 2.32 ||</l></lg>
+<lg n="2.33"><l>mūrtiṃ tāṃ lakṣayennityaṃ bisatantutanīyasīm |</l><l>sarvasiddhipradāne sā kalpavallīyate satām || 2.33 ||</l></lg>
+<lg n="2.34"><l>lalāṭordhve'thavā tārākāraṃ guhyāṭamaṇḍalam |</l><l>lakṣayedvālikuhare raktaṃ madhukarākṛtim || 2.34 ||</l></lg>
+<lg n="2.35"><l>tarjjanīmukhaniruddhakarṇako yo'thavā bhavati pūruṣottamaḥ |</l><l>mūrddhamadhyagatasiṃhahāṭake tasya nāda udayeta ghuṃdhviti || 2.35 ||</l></lg>
+<lg n="2.36"><l>cakṣurmadhye puttalīsannibhaṃ vā</l><l>nīlajyotīrūpamudyat prakāśam |</l><l>nairantaryyāllakṣayedetaduktaṃ prājñai-</l><l>rantarlakṣyamallabdhacittaiḥ || 2.36 ||</l></lg>
+<lg n="2.37"><l>ekāṅgulacaturmārge nāsāgrādbahirambaram |</l><l>śyāmalajyotirupamaṃ nairantaryyeṇa lakṣayet || 2.37 ||</l></lg>
+<lg n="2.38"><l>nāsāgrato bahirvyāpi satataṃ dvādaśāṅgule |</l><l>lakṣayeddharitālābhaṃ puraḥ pārthivamaṇḍalam || 2.38 ||</l></lg>
+<pb n="15"/>
+<lg n="2.39"><l>vāyutattvaṃ dhūmravarṇaṃ nāsāgrāt ṣoḍaśāṅgulam |</l><l>lakṣayettanmukhaṃ vā khaṃ sthiradṛggokulekṣaṇe || 2.39 ||</l></lg>
+<lg><l>iti siddhasiddhāntasaṅgrahe nirmalīkaraṇam ||</l></lg>
+<lg n="2.40"><l>ūrddhvadṛṣṭyāntarālambe lakṣayetsiddhavartmagaḥ |</l><l>jyotirmayūkhā dṛśyante tadā'kasmāditastataḥ || 2.40 ||</l></lg>
+<lg n="2.41"><l>athavā yatra kutrāpi vyaumeva parilakṣayet |</l><l>ālambate sthiratvaṃ dṛk yogino'bhyāsataḥ sadā || 2.41 ||</l></lg>
+<lg n="2.42"><l>dvādaśāṅgulamārabhyāṣṭādaśāṅgulakāvadhi |</l><l>śirasyūrddhve'thavā paśyejjyotiḥpuñjaṃ vimuktidam || 2.42 ||</l></lg>
+<lg n="2.43"><l>dṛṣṭyagre taptabharmābhāṃ lakṣayedvā vasundharām |</l><l>dṛṣṭiḥ sthiratvametīti bahirlakṣyamanekadhā || 2.43 ||</l></lg>
+<lg n="2.44"><l>sitaṃ pītaṃ raktaṃ haritamathavā śyāmalanibhaṃ</l><l>pradīpākāraṃ vādhigatatulanaṃ dhūmaśikhayā |</l><l>sphurajjyotīrūpaṃ himakiraṇabimbākṛti tathā</l><l>dineśākāraṃ vā navayavakamīkṣeta manasā || 2.44 ||</l></lg>
+<lg n="2.45"><l>madhyalakṣyamidaṃ proktamiti lakṣyatrayīritā |</l><l>siddhasiddhāntavijñātaṃ vyomapañcakamucyate || 2.45 ||</l></lg>
+<lg><l>bāhyābhyantaradeśamujjvalatamaṃ śūnyaṃ khamālokayet</l><l>dhvāntākāradharaṃ paraṃ khamathavā kalpāntakālāgnibham |</l></lg>
+<pb n="16"/>
+<lg n="2.46"><l>āhosvid gamanaṃ mahatpadamuta pradyotarūpaṃ nabha-</l><l>stattvādyaṃ dinaratnakoṭiruci vā sūryyāmbaraṃ santatam || 2.46 ||</l></lg>
+<lg n="2.47"><l>vyomapañcakavilokanāt pumān jāyate kuliśatulyavigrahaḥ |</l><l>ityavetya vimalena cetasā vyomapañcakamidaṃ prapañcitam || 2.47 ||</l></lg>
+<lg n="2.48"><l>navāṅgaṃ ṣoḍaśādhāraṃ trilakṣyaṃ vyomapañcakam |</l><l>samānaṃ yo na jānāti sa yogī nāmadhārakaḥ || 2.48 ||</l></lg>
+<p>iti prācīnoktiḥ ||</p>
+<lg n="2.49"><l>yogāṅgāni bhavantyaṣṭau yamo niyama āsanam |</l><l>prāṇāyāmastathā pratyāhāraḥ syādatha dhāraṇā || 2.49 ||</l></lg>
+<lg n="2.50"><l>dhyānaṃ samādhireteṣāṃ pṛthagarthānatha bruve |</l><l>dvandvaduḥkhādisahanaṃ yama ityabhidhīyate || 2.50 ||</l></lg>
+<lg n="2.51"><l>vṛttīnāṃ mānasīnāṃ hi yaiḥ syānniyamanaṃ sphuṭam |</l><l>niyamāste prakīrtyante santoṣapramukhā budhaiḥ || 2.51 ||</l></lg>
+<lg n="2.52"><l>svasvarūpe sadāsannabhāva āsanamucyate |</l><l>sukhasvasthāmbujādīnāṃ bhedāttad bahudhā matam || 2.52 ||</l></lg>
+<lg n="2.53"><l>prāṇānāṃ sthairyaheturyyaḥ sa prāṇāyāma iṣyate |</l><l>niḥśvāsatāre cakrādyaiḥ sampuṭīkaraṇaṃ yathā || 2.53 ||</l></lg>
+<lg n="2.54"><l>cetovṛttitaraṅgāṇāṃ viṣayebhyo nivartanam |</l><l>pratyāhāraḥ sa utpanno vikāragrāsakārakaḥ || 2.54 ||</l></lg>
+<pb n="17"/>
+<lg n="2.55"><l>utpannotpannavṛttīnāṃ nirvikāre hi dhāraṇam |</l><l>dhāraṇeti samākhyātā niyamyaikā'vadhāraṇā || 2.55 ||</l></lg>
+<lg n="2.56"><l>paramātmā'sti nirdvandvaḥ svātmārāmo'tra yadbhavet |</l><l>yattatsvarūpamityantarvṛttirdhyānamiti smṛtam || 2.56 ||</l></lg>
+<lg n="2.57"><l>sarvatattvasamāvasthā samādhiriti kīrtitaḥ |</l><l>nirudyamatvānāyāsāvekaśīlaikabhāvate || 2.57 ||</l></lg>
+<lg n="2.58"><l>nirvikalpatvamete te santi bhedāḥ samādhijāḥ |</l><l>aṣṭāṅgayoga ityeṣa nirūpita iha sphuṭam || 2.58 ||</l></lg>
+<trailer>iti siddhasiddhāntasaṅgrahe piṇḍavicāre dvitīyopadeśaḥ ||</trailer>
+</div>
+<div>
+<pb n="18"/>
+<head>atha tṛtīyopadeśaḥ |</head>
+<lg n="3.1"><l>piṇḍasaṃvittiradhunā kathyate yogisaṃmatā |</l><l>yasyāḥ samāśrayād bhāti tattvajñānamadūrataḥ || 3.1 ||</l></lg>
+<lg n="3.2"><l>brahmāṇḍavartti yatkiñcittatpiṇḍe'pyasti sarvathā |</l><l>iti niścaya evātra piṇḍasaṃvittirucyate || 3.2 ||</l></lg>
+<lg n="3.3"><l>kūrmaḥ pādatale'ṅguṣṭhatale pātālamucyate |</l><l>talātalaṃ puro'ṅguṣṭhātpādapṛṣṭhe mahātalam || 3.3 ||</l></lg>
+<lg n="3.4"><l>gulphe rasātalaṃ proktaṃ jaṅghāyāṃ sutalaṃ matam |</l><l>vitalaṃ jānudeśe syādatalaṃ mūla iṣyate || 3.4 ||</l></lg>
+<lg n="3.5"><l>ūrddhvaḥ svabhāvo yaḥ piṇḍe sa syātkālāgnirudrakaḥ |</l><l>pātālapadavācyānāṃ sattvānāmadhidevatā || 3.5 ||</l></lg>
+<lg n="3.6"><l>bhūrādilokatritayaṃ guhye liṅgāgramūlayoḥ |</l><l>tatrādhidevatā śakraḥ piṇḍe'thtavināyakaḥ || 3.6 ||</l></lg>
+<lg n="3.7"><l>daṇḍāgre daṇḍakuhare maharloko janastathā |</l><l>tapo daṇḍatale satyaṃ mūle yomāna(?) etadīṭ || 3.7 ||</l></lg>
+<lg n="3.8"><l>anekavyāpakaḥ piṇḍe dharmo'yamahaso(?)cyutaḥ |</l><l>svarlokabhūtakukṣeḥ sa devatātvena saṃmataḥ || 3.8 ||</l></lg>
+<pb n="19"/>
+<lg n="3.9"><l>hṛdaye rudraloko'sti rudrastatrādhidevatā |</l><l>ugraḥ svabhāvo yaḥ piṇḍe tatsvarūpaḥ sa saṃmataḥ || 3.9 ||</l></lg>
+<lg n="3.10"><l>vakṣasīśvaraloko'sti tatrādhīśvara īśvaraḥ |</l><l>piṇḍe tṛptisvarūpeṇa tiṣṭhatīti mataṃ satām || 3.10 ||</l></lg>
+<lg n="3.11"><l>kaṇṭhaṃ sadāśivanivāsamudāharanti</l><l>tatrādhināyakatayā sa sadāśivo'sti |</l><l>piṇḍe jitendriyagaṇairanubhūyamānaḥ</l><l>saumyasvabhāva iti yaḥ prathitapratiṣṭhaḥ || 3.11 ||</l></lg>
+<lg n="3.12"><l>śrīkaṇṭhalokaḥ khalu kaṇṭhamadhye śrīkaṇṭha evātra bhavedadhīśaḥ |</l><l>sanātanatvātmakatāṃ dadhānaḥ piṇḍāntare vādhikṛtādhivāsaḥ || 3.12 ||</l></lg>
+<lg n="3.13"><l>lambikāmūlake bhairavo'dhīśvara-</l><l>statra yatkirttitastasya loko budhaiḥ |</l><l>prāṇināṃ sarvadā sarvakāryyodyamo</l><l>bhairavākhyādharaḥ piṇḍamadhye mataḥ || 3.13 ||</l></lg>
+<lg n="3.14"><l>tāludvāre śaivalokaḥ prasiddhaḥ</l><l>tatrādhīśaḥ syācchivo viśvavandyaḥ |</l><l>vidvadvaryyairyogaśāntiḥ pratītā</l><l>tadrūpo'sau piṇḍamadhye vibhāti || 3.14 ||</l></lg>
+<lg n="3.15"><l>tālorabhyantare bhāti siddhaloko'tra devatā |</l><l>mahāsiddhaḥ prabodhātmā piṇḍamadhye'nubhūyate || 3.15 ||</l></lg>
+<pb n="20"/>
+<lg n="3.16"><l>lalāṭe'nādiloko'sti tatrānādiradhīśvaraḥ |</l><l>parāhantāsvarūpeṇa piṇḍamadhye'vatiṣṭhate || 3.16 ||</l></lg>
+<lg n="3.17"><l>śṛṅgāṭe kulaloko'sti tatra devaḥ kuleśvaraḥ |</l><l>piṇḍamadhye sadānandasvarūpeṇāvatiṣṭhate || 3.17 ||</l></lg>
+<lg n="3.18"><l>brahmarandhre parabrahmalokastatrādhidevatā |</l><l>parabrahmābhidhā piṇḍe paripūrṇasvarūpataḥ || 3.18 ||</l></lg>
+<lg n="3.19"><l>parāparasya loko'sti tatra devaḥ pareśvaraḥ |</l><l>astitvarūpataḥ so'yaṃ piṇḍamadhye'nubhūyate || 3.19 ||</l></lg>
+<lg n="3.20"><l>trikūṭe śaktiloko'sti parā śaktistu devatā |</l><l>sarvakartṛtvasāmarthyaparāvasthātmatā tanau || 3.20 ||</l></lg>
+<lg n="3.21"><l>piṇḍe saptatalāni syurlokāścātraikaviṃśatiḥ |</l><l>vṛtte vipro nṛpaḥ śauryye udyame viḍ bhayeṅghrijaḥ || 3.21 ||</l></lg>
+<lg n="3.22"><l>syurjambūśālmalīplakṣakuśakrauñcakagomayāḥ |</l><l>śvetomajjāsthināḍīṣu māṃse tvaci kace nakhe || 3.22 ||</l></lg>
+<lg n="3.23"><l>mūtraṃ śukraṃ kapho medo vasā prasvedaretasī |</l><l>kṣārekṣudadhisarpīṃṣi madhuvāripayāṃsi ca || 3.23 ||</l></lg>
+<lg n="3.24"><l>navasu dvāradeśeṣu navakhaṇḍānyakīrttayan |</l><l>atha śailādikān brūmo yathābhāgamavasthitān || 3.24 ||</l></lg>
+<lg n="3.25"><l>merudaṇḍe merurasti kailāso brahmaśaṅkhake |</l><l>pṛṣṭhe himādrirmalayo vāme'ṃśe mandaraḥ paraḥ || 3.25 ||</l></lg>
+<pb n="21"/>
+<lg n="3.26"><l>vindhyādrirdakṣiṇe karṇe vāme mainākaparvataḥ |</l><l>śrīparvato lalāṭe syādevamaṣṭau kulācalāḥ || 3.26 ||</l></lg>
+<lg n="3.27"><l>catuḥṣaṣṭirmatā varṇā yoginyaḥ sakalāstathā |</l><l>hastāṅguliṣu rājante sarva evopaparvatāḥ || 3.27 ||</l></lg>
+<lg n="3.28"><l>gaṅgā sarayūryamunā candrabhāgā sarasvatī |</l><l>vitastā śatarudrā ca narmadairāvatī śirāḥ || 3.28 ||</l></lg>
+<lg n="3.29"><l>dvāsaptatisahasrāṇi nadyo yāḥ parikīrtitāḥ |</l><l>anyā nadyupanadyādyāstā jñeyāstattvadarśibhiḥ || 3.29 ||</l></lg>
+<lg n="3.30"><l>nakṣatrarāśigrahatārakāṇi tathā tithīnāṃ valaye'tra koṣṭhāḥ |</l><l>dvāsaptatirye vilasanti teṣu nivāsamāhuḥ śrutitattvavijñāḥ || 3.30 ||</l></lg>
+<lg n="3.31"><l>anekatārānetrāntastejaḥpuñje kṛtāśrayāḥ |</l><l>trayastriṃśatkoṭidevā romakūpasamāśrayāḥ || 3.31 ||</l></lg>
+<lg n="3.32"><l>anekamunisaṃghātāḥ kakṣaromakṛtāśrayāḥ |</l><l>pīṭhopapīṭhā ye'neke śmaśrusthāne vasanti hi || 3.32 ||</l></lg>
+<lg n="3.33"><l>bhūtapretapiśācarākṣasagaṇā daityāstathā dānavāḥ</l><l>sarve kīkasasandhisaṅgatikarāḥ santīti siddhoditam |</l><l>nāgā akṣitanūruheṣu sakalā ye tūpanāgā matāḥ</l><l>teṣāmasti nivāsabhūmirudaraprodbhūtaromodgame || 3.33 ||</l></lg>
+<lg n="3.34"><l>nānāvidheṣvavayaveṣu vasanti cānye</l><l>gandharvakinnaragaṇāpsaraso'tha yakṣāḥ |</l><pb n="22"/><l>yāḥ syuḥ parā iha sadā khalu devatāśca</l><l>vācyeṣu raśmivitateṣu samullasanti || 3.34 ||</l></lg>
+<lg n="3.35"><l>khecaryyo mātaraścānyā ḍākinyādyugradevatāḥ |</l><l>vāyuvege vasantyatra jaladā aśrupātagāḥ || 3.35 ||</l></lg>
+<lg n="3.36"><l>marmasthāneṣvanekeṣāṃ tīrthānāmasti saṃśrayaḥ |</l><l>matiprakāśeṣvāvāsaḥ siddhānāmapi kīrtitaḥ || 3.36 ||</l></lg>
+<lg n="3.37"><l>sūryyacandramasorvāso netradvaya udīritaḥ |</l><l>latāgulmatṛṇādīnāṃ jaṅghāromasu saṃśrayaḥ || 3.37 ||</l></lg>
+<lg n="3.38"><l>kṛmikīṭapataṅgādyāḥ purīṣe kṛtasaṃśrayāḥ |</l><l>yatsukhaṃ sa bhavetsvargo yadduḥkhaṃ narakaṃ hi tat || 3.38 ||</l></lg>
+<lg n="3.39"><l>nirvikalpo bhavenmokṣo nidrādau jāgarottaram |</l><l>svasvarūpadaśetyuktaṃ piṇḍasaṃvittihetave || 3.39 ||</l></lg>
+<lg n="3.40"><l>akhaṇḍaparipūrṇātmā viśvarūpo maheśvaraḥ |</l><l>ghaṭe ghaṭe citprakāśastiṣṭhatīti prabudhyatām || 3.40 ||</l></lg>
+<p>|| iti piṇḍasaṃvittistṛtīyopadeśaḥ ||</p>
+<pb n="23"/>
+<p>atha caturthopadeśaḥ |</p>
+<lg n="4.1"><l>piṇḍādhāramatho vakṣye yajjñānādātmatattvavit |</l><l>piṇḍādhāro bhavecchaktiḥ citprabuddhā'paramparā || 4.1 ||</l></lg>
+<lg n="4.2"><l>kāryakāraṇakartṝṇāmutthā(?)vasthākaraṃ sphuṭam |</l><l>karttuṃ śaknoti yattasmācchaktirityabhidhīyate || 4.2 ||</l></lg>
+<lg n="4.3"><l>nānāsūtrasvarūpeṇa paṭe tanturyathāśrayaḥ |</l><l>tadvadādhāratāṃ seti dehe nānāṃśubhirjaḍe || 4.3 ||</l></lg>
+<lg n="4.4"><l>atyantasvaprakāśaikavedyābhāvaikasāṃkhyabhūḥ |</l><l>pratyakṣasākṣiṇī yātāṃ bhāvayedaparaṃparām || 4.4 ||</l></lg>
+<lg n="4.5"><l>sahajenātmalīlā sā yadā sañjāyate tadā |</l><l>nirutthānadaśetyuktā śivasaṃjñāpi tatra hi || 4.5 ||</l></lg>
+<lg n="4.6"><l>kulākulasvarūpo'sau sāmarasyasvabhūmikā |</l><l>sattāhantā parā bhāsā sphurattā ca kulākulam || 4.6 ||</l></lg>
+<lg n="4.7"><l>parasparanirābhāsabhāsi samyakprakāśikā |</l><l>parābhāsaikamevāstītyekā sattā nirucyate || 4.7 ||</l></lg>
+<lg n="4.8"><l>anādinidhanā meyasvabhāvāṃśusukho'smyaham |</l><l>ityahantājñānadaśā sphuraṇātmā sphurantikā || 4.8 ||</l></lg>
+<pb n="24"/>
+<lg n="4.9"><l>śuddhabuddhasvarūpasya kalayatyātmavitpadam |</l><l>yatastataḥ kaletyuktā kulapañcakamastyadaḥ || 4.9 ||</l></lg>
+<lg n="4.10"><l>varṇagotrādirāhityādekamevākulaṃ matam |</l><l>umāmaheśasaṃvādādartho'yamavagamyatām || 4.10 ||</l></lg>
+<p>tathāca —</p>
+<lg n="4.11"><l>ananyatvādakhaṇḍatvādadvayatvādanāśanāt |</l><l>nirdharmatvādanaṅgatvādakulaṃ syānnirantaram || 4.11 ||</l></lg>
+<lg n="4.12"><l>kulasya sāmarasyeti sṛṣṭihetuḥ prakāśabhūḥ |</l><l>sā cāparaṃparā śaktirājñeśasyāparaṃ kulam || 4.12 ||</l></lg>
+<lg n="4.13"><l>prapañcasya samastasya jāgradrūpapravarttanāt |</l><l>ekaiva karttuṃ yacchaktā tasmādājñecarīhasā || 4.13 ||</l></lg>
+<p>uktaṃ lalitasvacchandena —</p>
+<lg n="4.14"><l>akulaṃ kulamādhatte kulādvyavahṛtirbhavet |</l><l>ataḥ kulākulasthityānīśaīśopi śaṅkyate || 4.14 ||</l></lg>
+<lg n="4.15"><l>aluptaśaktimānnityassarvākāratayā svayam |</l><l>prasphurantaṃ punaḥ svena svayamekaṃ prapaśyati || 4.15 ||</l></lg>
+<lg n="4.16"><l>śivo'pi śaktirahitaḥ karttuṃ śakto na kiñcana |</l><l>śivaḥ svaśaktisahito hyabhāsādbhāsako bhavet || 4.16 ||</l></lg>
+<lg n="4.17"><l>śaktitattvānandanityaśaktimān parameśvaraḥ |</l><l>saṃvidrūpo'sti viṣaya iti siddhimataṃ satām || 4.17 ||</l></lg>
+<pb n="25"/>
+<lg n="4.18"><l>paraṃparāsvarūpā sā piṇḍādhāratayā śrutā |</l><l>bhavetkuṇḍalinī yadvat piṇḍasaṃsiddhikāriṇī || 4.18 ||</l></lg>
+<lg n="4.19"><l>buddhā'buddhā dvidhā proktā dvitīyā cetanātmikā |</l><l>nānācitrakriyodyogaprapañcamayavigrahā || 4.19 ||</l></lg>
+<lg n="4.20"><l>sarpakuṇḍalinībhāvālloke kuṇḍalinī matā |</l><l>pūrvāstavikṛteḥ puṃso nivṛttyudyamarūpiṇī || 4.20 ||</l></lg>
+<lg n="4.21"><l>ūrddhvagāmitvametasyāmūrddhvākuñcanato bhavet |</l><l>tadapyākuñcanaṃ mūlādhārabandhena siddhyati || 4.21 ||</l></lg>
+<lg n="4.22"><l>cidacidrūpametadyajjagadbhavati santatam |</l><l>mūlādhārakasaṃvittiprasaratvena tanmatam || 4.22 ||</l></lg>
+<lg n="4.23"><l>mūlādhārādisakalacakreṣu nava śaktayaḥ |</l><l>nāthena yadapi proktāstathāpyekāsti tatra sā || 4.23 ||</l></lg>
+<lg n="4.24"><l>śaktiprasarasaṅkocau jagataḥ sṛṣṭisaṃhṛtī |</l><l>bhavato nātra sandehastasmāttanmūlamucyate || 4.24 ||</l></lg>
+<lg n="4.25"><l>mūlādhāre prabuddhe tu siddhirbhavati yoginām |</l><l>niyatopādhijīvātmā vṛthā bhrāntirapi svayam || 4.25 ||</l></lg>
+<lg n="4.26"><l>madhye svarūpatāpanno yayā sā madhyakuṇḍalī |</l><l>sūkṣmāsūkṣmasvarūpeṇa dvividhā sā pratīyate || 4.26 ||</l></lg>
+<lg n="4.27"><l>niścalā niścalagrāhyā sthūlānyā dhyānarūpiṇī |</l><l>arthāntaraparibhrāntihetuḥ sarvasvarūpiṇī || 4.27 ||</l></lg>
+<pb n="26"/>
+<lg n="4.28"><l>sarvatrāstīti sākārā madhyaśaktiḥ prakīrtitā |</l><l>saiva prasarasaṃṅkocātparyyāvṛttimupāgatā || 4.28 ||</l></lg>
+<lg n="4.29"><l>nityānandatayā lolā sūkṣmākhyātamirākṛtiḥ |</l><l>buddheti siddhāstāmāhuḥ prasiddhāḥ siddhavartmani || 4.29 ||</l></lg>
+<lg n="4.30"><l>tattvasāre'yamevārtho nirupaṇapade kṛtaḥ |</l><l>yathā —</l><l>sṛṣṭistu kuṇḍalī khyātā sarvabhāvagatā hi sā || 4.30 ||</l></lg>
+<lg n="4.31"><l>bahudhā sthūlarūpā ca lokānāṃ pratyayātmikā |</l><l>aparā sarvagā sūkṣmā vyāptivyāpakavarjjitā || 4.31 ||</l></lg>
+<lg n="4.32"><l>tasyā bhedaṃ na jānāti mohitaḥ pratyayena tu |</l><l>tataḥ sūkṣmā parā saṃvinmadhyaśaktirmaheśvarī || 4.32 ||</l></lg>
+<lg n="4.33"><l>svasvarūpadaśāyāṃ sā bodhanīyā guruśritā |</l><l>prabodhanātpiṇḍasiddhistasyā bhavati yoginām || 4.33 ||</l></lg>
+<lg n="4.34"><l>ūrdhvaśaktinipāto'tha mumukṣūṇāṃ kṛteṇyate |</l><l>sarvatattvorddhvavṛttitvānnirnāma paramaṃ padam || 4.34 ||</l></lg>
+<lg n="4.35"><l>tatsvasaṃvedasākṣādbhūḥ piśunoktorddhvaśaktikā |</l><l>nipātaḥ svasvarūpe nityathā(?) nirasanaṃ matam || 4.35 ||</l></lg>
+<lg n="4.36"><l>nirutthāne svasvarūpākhaṇḍaiva pratibhāti sā || 4.36 ||</l></lg>
+<p>uktañca-</p>
+<lg n="4.37"><l>śivasyābhyantare śaktiḥ śakterabhyantare śivaḥ |</l><pb n="27"/><l>antaraṃ naiva paśyāmi candracandrikayoriva || 4.37 ||</l></lg>
+<lg n="4.38"><l>nānāśaktisvarūpeṇa sarvapiṇḍāśrayatvataḥ |</l><l>piṇḍādhāra itīṣṭākhyā siddhānta iti dhīmatām || 4.38 ||</l></lg>
+<p>atra saṅgrahaślokaḥ —</p>
+<lg n="4.39"><l>sattve sattve sakalaracanāsaṃvidekā vibhāti</l><l>tattve tattve paramaracanā saṃvidekā vibhāti |</l><l>grāse grāse bahalataralā lampaṭā saṃvidekā</l><l>bhāse bhāse bhajati bhavatā bṛṃhitā saṃvidekā || 4.39 ||</l></lg>
+<trailer>iti siddhasiddhāntasaṃgrahe caturthopadeśaḥ |</trailer>
+</div>
+<div>
+<pb n="28"/>
+<head>atha pañcamopadeśaḥ |</head>
+<lg n="5.1"><l>mama rasakaraṇaṃ vadāmyathāhaṃ paramapadākhilapiṇḍayoridānīm |</l><l>yadanubhavabalena yoganiṣṭhā itarapadeṣu gataspṛhā bhavanti || 5.1 ||</l></lg>
+<lg n="5.2"><l>parapiṇḍasukhaṃ svapiṇḍakāntaṃ prathamoktakramato vidhāya citte |</l><l>parameṇa padena tasya kuryyādrasasāmyaṃ matimān gurūktidṛṣṭyā || 5.2 ||</l></lg>
+<lg n="5.3"><l>paramaṃ padamātmavedyamekaṃ nikhilātyantavibhāsi mātramuktam |</l><l>ayamartha udāhṛto'sti dṛṣṭo jaṭharākhyādharasaṃhitānibandhe || 5.3 ||</l></lg>
+<p>yathā —</p>
+<lg n="5.4"><l>yatra buddhirmano nāsti sattā saṃvitparā kalā |</l><l>ūhāpohau na tarkaśca vācā tatra karoti kim || 5.4 ||</l></lg>
+<lg><l>vāṅmātrād guruṇā samyak kathaṃ tatpadamīryyate |</l><l>tasmāduktaṃ śivenaiva svasaṃvedyaṃ paraṃ padam || 5.5 || iti ||</l></lg>
+<lg n="5.6"><l>nānāvicāracāturyyacarcādhikyāddhanāśrayāt |</l><l>nirupādhitayopādhiśūnyatvāttatsvavedyatā || 5.6 ||</l></lg>
+<lg n="5.7"><l>pāraṃparyyāptasanmārgadarśane yasya yogyatā |</l><l>sa gururbhavati śrīmānātmaviśrāmakāraṇam || 5.7 ||</l></lg>
+<lg n="5.8"><l>tena saṃdarśite mārge svasaṃvedyasya darśanam |</l><pb n="29"/><l>bhavatīti guruṃ devabhāvena paricintayet || 5.8 ||</l></lg>
+<lg n="5.9"><l>taddṛksarojakaruṇārdrakaṭākṣapātāt</l><l>svātmaikavedyakatayā munibhiḥ svapiṇḍam |</l><l>sarvaṃ svasiddhiphalavargamapāsya labdha-</l><l>nairutthyataḥ samarasaṃ kriyate kṛtārthaiḥ || 5.9 ||</l></lg>
+<lg n="5.10"><l>siddhāntametamanuśāsya nirutthitiśrī-</l><l>lābhābhyupāyakathane kurute'tha yatnam |</l><l>svasvāśayapralayakarmamukhānusandhe-</l><l>rāveśato bhavati kaścana tatra naijaḥ || 5.10 ||</l></lg>
+<lg n="5.11"><l>nijāveśānnibiḍatamanairutthyavidhiva-</l><l>nmahānandāvasthā sphurati vitatā kāpi satatam |</l><l>tataḥ saṃvinnityāmalasukhacamatkāragamaka-</l><l>prakāśaprodbodho yadanubhavato bhedavirahaḥ || 5.11 ||</l></lg>
+<lg n="5.12"><l>sākṣāttayāsya kalanāt sphurati prakāmaṃ</l><l>caitanyabhāsakamabhinnamapāramaṅke |</l><l>puṃsaḥ padaṃ paramanāma samabhyudeti</l><l>yasyānubhūtibalato nijapiṇḍavittiḥ || 5.12 ||</l></lg>
+<lg n="5.13"><l>vijñāya piṇḍamatha samyagiti prakārā-</l><l>dārātpade paramanāma nitaṃ (?) vidhāya |</l><pb n="30"/><l>aikyaṃ vidhāya nijaraśmiparāvṛtātmā-</l><l>śvabhyāsasūnmiṣirudeti tato dvitīyā || 5.13 ||</l></lg>
+<lg n="5.14"><l>tadunmeṣapratyāharaṇabhavamāhuḥ samarasa-</l><l>kriyābhūtaṃ yasmānnijakiraṇapuñjaṃ nijatayā |</l><l>prapaśyantastasmānnikhilamanusandhāya munayaḥ</l><l>svarūpe'ṅgīkṛtya svataḥ phalasiddhyai vyavasitāḥ || 5.14 ||</l></lg>
+<lg n="5.15"><l>munīnāṃ piṇḍasaṃsiddhau siddhayaḥ santi sannidhau |</l><l>etamarthaṃ viniścitya kaścicchlokena coktavān || 5.15 ||</l></lg>
+<lg n="5.16"><l>yasmin jñāte jagatsarvaṃ prasiddhaṃ bhāti līlayā |</l><l>siddhayaḥ svayamāyānti tasmājjñeyaṃ paraṃ padam || 5.16 ||</l></lg>
+<lg n="5.17"><l>sahajaṃ saṃyamayutaṃ sopāyaṃ sādvayaṃ kramāt |</l><l>jñānaṃ saṃsādhayettacca svaviśrāntiritīritam || 5.17 ||</l></lg>
+<lg n="5.18"><l>viśvātītaḥ pareśāno viśvarūpeṇa tiṣṭhati |</l><l>ityekaṃ sahajaṃ tvanyadviśvasyātmani darśanam || 5.18 ||</l></lg>
+<lg n="5.19"><l>prasphuradrūpavṛttīnāṃ kṛtvā saṃyamamātmani |</l><l>yaddhāraṇaṃ tadevātra sasaṃyamamiti smṛtam || 5.19 ||</l></lg>
+<lg n="5.20"><l>prakāśamayamātmānaṃ svayameva svarūpataḥ |</l><l>ekīkṛtya sadā laulyātsthitiḥ sopāyaśabdabhāk || 5.20 ||</l></lg>
+<lg n="5.21"><l>ajātimattvadṛk prājñaiḥ sā dvitīyamiti smṛtam |</l><l>catvāra ete bhāvāḥ syuḥ paramodayahetavaḥ || 5.21 ||</l></lg>
+<pb n="31"/>
+<lg n="5.22"><l>tathā ca paramo yogī sutṛpto nirvikalpakaḥ |</l><l>sadā nirutthāpanayā tiṣṭhatīti prasiddhyati || 5.22 ||</l></lg>
+<lg n="5.23"><l>paramasya padasyāptau sādhanaṃ kenacitpurā |</l><l>yatra ślokāṣṭake proktaṃ tadidaṃ dṛśyatāmiha || 5.23 ||</l></lg>
+<lg n="5.24"><l>sahajaṃ svātmasaṃvittiḥ saṃyamaḥ sarvanigrahaḥ |</l><l>sopāyaṃ svasvaviśrāntiradvaitaṃ paramaṃ padam || 5.24 ||</l></lg>
+<lg n="5.25"><l>jñātvaivaṃ sadgurorvaktrānnānyathā śāstrakoṭibhiḥ |</l><l>na kartṛtvānna vijñānānna balādvedapāṭhanāt || 5.25 ||</l></lg>
+<lg n="5.26"><l>na jñānānna ca vai lakṣyātkartrabhyāsānna vāsanāt |</l><l>na vairāgyānna nairāśyād ghaṭanātprāṇadhāraṇāt || 5.26 ||</l></lg>
+<lg n="5.27"><l>na mudrādhāraṇādvā syānna maunavacanāśrayāt |</l><l>audāsīnyānna nirvāṇānna kāyakleśamocanāt || 5.27 ||</l></lg>
+<lg n="5.28"><l>na dāsyānna ca sandeśānna nānāvratadhāraṇāt |</l><l>na ṣaḍdarśanaveṣādidhāraṇānna ca muṇḍanāt || 5.28 ||</l></lg>
+<lg n="5.29"><l>anantopāyayatnebhyaḥ prāpyate paramaṃ padam |</l><l>gurudṛkpātamātrāṇāṃ haṭhānāṃ satyavādinām || 5.29 ||</l></lg>
+<lg n="5.30"><l>kathanāddṛṣṭipātādvā sānnidhyādvāvalokanāt |</l><l>prasādātsadguroḥ samyak prāpyate paramaṃ padam || 5.30 ||</l></lg>
+<lg n="5.31"><l>anvayavyatirekābhyāṃ sārddhaślokadvayoktitaḥ |</l><l>śrīgurorlakṣaṇaṃ prāha yajjñānānmucyate bhayāt || 5.31 ||</l></lg>
+<pb n="32"/>
+<lg n="5.32"><l>samyagānandajananaṃ sadguruḥ so'bhidhīyate |</l><l>nimiṣārddhaṃ tadarddhaṃ vā yadvākyasyāvalokanāt |</l><l>ātmānaṃ sthiramāpnoti tasmai śrīgurave namaḥ || iti || 5.32 ||</l></lg>
+<lg n="5.33"><l>nānāvikalpaviśrāntiṃ kathanātkurute tu yaḥ |</l><l>sadguruḥ sa tu vijñeyo na tu mithyāvikalpakaḥ || 5.33 ||</l></lg>
+<lg n="5.34"><l>parapadamadhigantumutsukānāṃ</l><l>yadamaladṛkkaruṇākaṭākṣamālā |</l><l>jayati dṛḍhatarādhirohaṇaśrīḥ</l><l>paramanidhiḥ sa mamāsti deśikendraḥ || 5.34 ||</l></lg>
+<lg n="5.35"><l>samyakcaitanyaviśrānterupadeśastu sammatam |</l><l>yathā syātsāmarasyākhyaṃ tatparaṃ paramaṃ padam || 5.35 ||</l></lg>
+<lg n="5.36"><l>yatkāruṇyavilokanādapi bhaveccidviśramaḥ pāradaḥ</l><l>tasmin śrīkaruṇāsudhārasanidhau ceto'stu magnaṃ gurau |</l><l>nānyasminbahuvādatarkamakarocchālātibhītiprade</l><l>durbhedabhramadhārake'tikaṭhine kṣārodadhau laukike || 5.36 ||</l></lg>
+<lg n="5.37"><l>upadeśo nigaraṇapadavācyatayocyate |</l><l>tat karoti yatastasmād gururityabhidhīyate || 5.37 ||</l></lg>
+<p>gurudoṣaguṇanirūpaṇapuraḥsaraṃ gurusevāphalaṃ<lb/>viṃśatiślokaiḥ kaścidāha-</p>
+<lg n="5.38"><l>jñānahīno gurustyājyo mithyāvādī vikalpakaḥ |</l><pb n="33"/><l>svaviśrāntiṃ na jānāti pareṣāṃ sa karoti kim || 5.38 ||</l></lg>
+<lg n="5.39"><l>śilāyāḥ kiṃ paraṃ pāraṃ śilāsaṅgātpratāryate |</l><l>svayaṃ tīrṇo bhavedyo'sau sa paraṃ tārayatyalam || 5.39 ||</l></lg>
+<lg n="5.40"><l>vikalpajāgarād ghorāccintākāle na dustarāt |</l><l>prapañcavāsanāvarttātkalājālasamākulāt || 5.40 ||</l></lg>
+<lg n="5.41"><l>vāsanālaharīvegātsvasthastārayituṃ kṣamaḥ |</l><l>svasthairyeṇopadeśena lono(?)tthānena tatkṣaṇāt || 5.41 ||</l></lg>
+<lg n="5.42"><l>parānandamayo bhūtvā niścayaḥ sthiratāṃ vrajet |</l><l>kulāni koṭikoṭīnāṃ tārayatyeva tatkṣaṇāt || 5.42 ||</l></lg>
+<lg n="5.43"><l>dhārayatyeva dṛkpātātkathanādvāvalokanāt |</l><l>tāraṇecchurvaraṃ datte svasvarūpe sthiro bhava || 5.43 ||</l></lg>
+<lg n="5.44"><l>ato'sau mucyate śiṣyo janmasaṃsārabandhanāt |</l><l>atastvaṃ sadguruṃ sākṣāt trikālamabhivādayet || 5.44 ||</l></lg>
+<lg n="5.45"><l>sarvāṅgapraṇipātena śikṣāṃ kṛtvā gururbhavet |</l><l>kimatra bahunoktena śāstrakoṭiśatena ca || 5.45 ||</l></lg>
+<lg n="5.46"><l>labdhaviśrāmavittānāṃ yogināṃ dṛḍhacetasām |</l><l>svasvamadhyanimagnānāṃ nirūtthānāṃ viśeṣataḥ || 5.46 ||</l></lg>
+<lg n="5.47"><l>nimiṣārddhāt sphuṭaṃ bhāti durlabhaṃ paramaṃ padam |</l><l>tasminpiṇḍe bhavellīnaṃ sahasā nātra saṃśayaḥ || 5.47 ||</l></lg>
+<lg n="5.48"><l>līne piṇḍe bhavedyogī sarvajñaḥ siddhipāragaḥ |</l><pb n="34"/><l>icchāvegī svayaṃ karttā līlayaivājarāmaraḥ || 5.48 ||</l></lg>
+<p>[śloka 49 missing]</p>
+<lg n="5.50"><l>avadhyo devadaityānāṃ krīḍate bhairavo yathā |</l><l>ityevaṃ niścayo yo'sau kramādāpnoti līlayā || 5.50 ||</l></lg>
+<lg n="5.51"><l>asādhyāḥ siddhayaḥ sarvāḥ satyamīśvarabhāṣitam |</l><l>prathame roganirmuktaḥ sarvalokapriyo bhavet || 5.51 ||</l></lg>
+<lg n="5.52"><l>kāṅkṣate darśanaṃ tasya svātmā gūḍhasya nityaśaḥ |</l><l>dvitīye vatsare kāvyaṃ kurute tattvabhāṣayā || 5.52 ||</l></lg>
+<lg n="5.53"><l>prajāyate divyayogī dūraśrāvī na saṃśayaḥ |</l><l>vāksiddhiḥ pañcame varṣe parakāyapraveśanam || 5.53 ||</l></lg>
+<lg n="5.54"><l>ṣaḍbhirna chidyate śastrairvajrapātairna bhidyate |</l><l>vāyuvego kṣitityāgī dūradarśī ca saptame || 5.54 ||</l></lg>
+<lg n="5.55"><l>mahāsiddhyaṣṭakaṃ (?)samyagaṣṭame vatsare bhavet |</l><l>navame vajrakāyaḥ syāt khecaro dikcaro bhavet || 5.55 ||</l></lg>
+<lg n="5.56"><l>daśame pavanādvegī yatrecchā tatra gacchati |</l><l>samyagekādaśe varṣe sarvajñaḥ siddhibhāg bhavet || 5.56 ||</l></lg>
+<lg n="5.57"><l>dvādaśe śivatulyo'sau karttā harttā svayaṃ bhavet |</l><l>trailokye pūjyate siddhaḥ satyaṃ bhairavabhāṣitam || 5.57 ||</l></lg>
+<lg n="5.58"><l>evaṃ dvādaśavarṣe tu siddhayogī mahābalaḥ |</l><l>jāyate sadguroḥ pādaprasādānnātra saṃśayaḥ || 5.58 ||</l></lg>
+<lg n="5.59"><l>anububhūṣati yonijaviśramaṃ sa gurupādasaroruhamāśrayet |</l><pb n="35"/><l>tadanusaṃsaraṇātparamaṃ padaṃ samarasīkaraṇaṃ ca na dūrataḥ || 5.59 ||</l></lg>
+<lg n="5.60"><l>ananyabhāvena nirutthitiśrīlābhena cāñcalyavidhūnanena |</l><l>avasthitiḥ śrīkaruṇāsudhābdhiguruprasādādbhavatīti satyam || 5.60 ||</l></lg>
+<trailer>iti siddhasiddhāntasaṅgrahe piṇḍaparamapadayoḥ samarasakaraṇaṃ nāma pañcamopadeśaḥ |</trailer>
+</div>
+<div>
+<pb n="36"/>
+<head>atha ṣaṣṭhopadeśaḥ |</head>
+<lg n="6.1"><l>nirūpya sarvaṃ viṣayamadhikārī nirūpyate |</l><l>avadhūto bhavetso'tra tallakṣaṇamidaṃ yathā || 6.1 ||</l></lg>
+<lg n="6.2"><l>prakṛtijanyavikāravidhūnanaṃ kalayituṃ bhajatīha samarthatām |</l><l>yadavadhūtatayā tadudīryate racitasaṃsṛtipāragatirjanaḥ || 6.2 ||</l></lg>
+<p>lakṣaṇāntaramapyāha kaścit —</p>
+<lg n="6.3"><l>keśapāśataraṅgāṇāṃ vrajaṃ yena vikuṇṭhitam |</l><l>sarvāvasthāvinirmuktaḥ so'vadhūto'bhidhīyate || 6.3 ||</l></lg>
+<lg n="6.4"><l>sakaloccaṃ sthiraṃ pīnaṃ saṃvedyaṃ vāsanoktitam (?) |</l><l>kaupīnakaṃ kaṭau yasya so'vadhūto'bhidhīyate || 6.4 ||</l></lg>
+<lg n="6.5"><l>kasya bhāvamayaiḥ sūtraiḥ svīkārasthairyyatāṃ gataiḥ |</l><l>kanthā viracitā yena so'vadhūto'bhidhīyate || 6.5 ||</l></lg>
+<lg n="6.6"><l>muktidvāre matiryo vai prāptakoṣaprakāśakaḥ |</l><l>māyāvikārānāpannaḥ sa sāttvika udāhṛtaḥ || 6.6 ||</l></lg>
+<lg n="6.7"><l>kṣapaṇaṃ cittavṛttīnāṃ rāgadveṣaviluṇṭhanam |</l><l>kurute vyomamagno yastasmāt kṣapaṇako bhavet || 6.7 ||</l></lg>
+<lg n="6.8"><l>bhrāntikauraṃ janaṃ kṛtvā yo raktavivare sadā |</l><l>prabuddho yaḥ svayaṃ buddhaḥ sadyaḥ so'trābhidhīyate || 6.8 ||</l></lg>
+<lg n="6.9"><l>prasaraṃ bhāsate śaktiḥ saṅkocaṃ bhāsate śivaḥ |</l><pb n="37"/><l>tayoḥ saṃyogakarttā yaḥ sa bhavedyogayogarāṭ || 6.9 ||</l></lg>
+<lg n="6.10"><l>viśvātītaṃ yadā viśvamekamevāvabhāsate |</l><l>saṃyogena yadā yasya siddhayogī bhavettu saḥ || 6.10 ||</l></lg>
+<lg n="6.11"><l>sarvāsāṃ nijavṛttīnāṃ visṛtiṃ bhajate tu yaḥ |</l><l>sa bhavetsiddhasiddhānte siddhayogī mahābalaḥ || 6.11 ||</l></lg>
+<lg n="6.12"><l>udāsīnavadāsīnaḥ svastho'ntarnijabhāsakaḥ |</l><l>mahānandamayo dhīraḥ sa bhavetsiddhayogirāṭ || 6.12 ||</l></lg>
+<lg n="6.13"><l>paripūrṇaḥ prasannātmā sarvāsarvaprado'paraḥ |</l><l>niruttho nirbharānandaḥ sa bhavet siddhayogirāṭ || 6.13 ||</l></lg>
+<lg n="6.14"><l>gatena śokena bhayena vīpsāprāptena harṣaṃ na karoti yogī |</l><l>ānandapūrṇo nijabodhalīno na bādhate kālapatho na nityam || 6.14 ||</l></lg>
+<lg n="6.15"><l>eteṣāmupadeśānāṃ sūcitānāṃ pṛthak pṛthak |</l><l>jāyate tatra viśrāntiḥ sā viśrāntiśca jāyate || 6.15 ||</l></lg>
+<lg n="6.16"><l>yo gaṅgāpadapadmabhaktivimalaḥ śāṇḍilyagotrodbhavaḥ</l><l>cañcacchāradacandrikāsahacarīṃ kīrttinnayanviṣṭape |</l><l>śauryyaudāryamukhairguṇairaviralairālambyamāno'niśaṃ</l><l>sa śrīkṛṣṇavibhuḥ smarārinagare granthaṃ mudācīkarat || 6.16 ||</l></lg>
+<lg n="6.17"><l>kṛṣṇarājājñayā kāśyāṃ siddhasiddhāntasaṅgrahaḥ |</l><l>kṛto yo balabhadreṇa śrīkṛṣṇastena tuṣyatu || 6.17 ||</l></lg>
+<trailer>iti siddhasiddhāntasaṃgrahe'vadhūtādilakṣaṇaḥ ṣaṣṭhopadeśaḥ |</trailer>
+</div>
+<div>
+<pb n="38"/>
+<head>atha saptamopadeśaḥ |</head>
+<lg n="7.1"><l>cārvākāścaturāḥ svatarkanipuṇā dehātmavāde ratāḥ</l><l>sarve sandhiratāḥ sadaiva paratādhānāśritāḥ sāttvikāḥ |</l><l>karttāraṃ prabhajanti caiva yamanāḥ pāpe ratā nirdayā-</l><l>steṣāmaihikamalpameva hi sukhaṃ satyaṃ na mokṣaḥ param || 7.1 ||</l></lg>
+<lg n="7.2"><l>sīhaṭṭe mastakānte trikuṭapuṭabile brahmarandhre lalāṭe</l><l>bhrūnetrenāsikāgre śravaṇapathavare ghaṇṭikārājadaṇḍe |</l><l>kaṇṭhe hṛnnābhimūle trikamakuhare hyuḍḍiyāne'tha śūle</l><l>ye tvevaṃ sthānamagnāḥ paramapadamaho nāsti teṣāṃ niruttham || 7.2 ||</l></lg>
+<lg n="7.3"><l>ādau pūrakakumbharecakavidhau nāḍīpathaṃ śodhitaṃ</l><l>kṛtvā hṛtkamalodare ca sahasā cittaṃ samaṃ mūrchitam |</l><l>tasmādavyayamakṣayaṃ parakalaṃ coṅkāradīpaṃ śubhaṃ</l><l>ye paśyanti samāhitāḥ padamaho nāsti teṣāṃ niruttham || 7.3 ||</l></lg>
+<lg n="7.4"><l>gohāṭe dīptipuñjaṃ pralayaśikhinibhaṃ sindhujālandhare ca</l><l>śṛṅgāṭe jyotirekaṃ taḍidiva taralaṃ brahmanāḍyantarāle |</l><l>kālānte vidyudābhaṃ tadupari śikhare koṭimārttaṇḍacaṇḍe</l><l>ye nityaṃ saṃśayante paramapadamaho nāsti teṣāṃ niruttham || 7.4 ||</l></lg>
+<lg n="7.5"><l>liṅgāccaṇḍākulānte manapavanagame(?) brahmagranthyādibhede</l><l>kṛtvā binduṃ nayante bhramarapadamahāśaṅkhabhambhodarodhe |</l><pb n="39"/><l>netrāntarnādaghoṣaṃ gaganaguṇamayaṃ vajradaṇḍī krameṇa</l><l>ye kurvantīha kaṣṭātparamapadamaho nāsti teṣāṃ niruttham || 7.5 ||</l></lg>
+<lg n="7.6"><l>samyakcālanadohanena satataṃ dīrghīkṛtāṃ lambikāṃ</l><l>tālvabhyantaradarśitāntadaśamadvārodare śaṅkhinīm |</l><l>prāptāṃ madhyamasampuṭe puṭāṃ saptādaśīṃ koṭarāṃ</l><l>pītvā ṣaḍvidhapānakāṣṭhabhajanaṃ vāñchanti ye mohitāḥ || 7.6 ||</l></lg>
+<lg n="7.7"><l>guhyātpaścimapūrvamārgamubhayaṃ ruddhānilaṃ madhyamaṃ</l><l>nītvā dhyānasamādhilakṣyakaraṇairnānāsamādhyāsanaiḥ |</l><l>prāṇāpānagamāgamena satataṃ haṃsodare saṃghaṭā-</l><l>ghenāsyaiva nayanti ye bhavajale majjantyaho duḥkhitāḥ || 7.7 ||</l></lg>
+<lg n="7.8"><l>śaktyākuñcanamagnidīpakaraṇaṃ cādhārasampīḍanāt</l><l>jñātvā kuṇḍalinīprabodhanamano nādādinā mūrddhani |</l><l>nītvā pūrṇagiriṃ nipātanamanaḥ kurvanti ye svāśraye</l><l>khaṇḍajñānaratāstu te nijapadaṃ teṣāṃ hyadvaraṃ param || 7.8 ||</l></lg>
+<lg n="7.9"><l>bandhaṃ bhedaṃ ca mudrāṃ galabilacibukaṃ madhyamārgaṃ suṣumṇāṃ</l><l>candrārke sāmarasyaṃ śamadamaniyamairnādabinduṃ kalānte |</l><l>ye nityaṃ kalayante tadanu ca manasāmunmanī yogayuktaṃ</l><l>teṣāṃ lokāmayante nijasukhavimukhāḥ karmaduḥkhaughabhājaḥ || 7.9 ||</l></lg>
+<lg><l>aṣṭāṅgaṃ yogamārgaṃ kulapuruṣamataṃ ṣaṇmukhīcakrabheda-</l><l>mūrddhādho bāhyamadhye ravikiraṇanibhaṃ sarvato vyāptisāram |</l></lg>
+<pb n="40"/>
+<lg n="7.10"><l>dṛṣṭyagre vīkṣayante taralajalasamaṃ nīlavarṇaṃ tamo vā</l><l>evaṃ ye bhāvayante vimalamatayaste'pi hā kaṣṭabhājaḥ || 7.10 ||</l></lg>
+<lg n="7.11"><l>ādau sāraṇaśaṅkhasāraṇāmataḥ kṛtvā mahāsāraṇaṃ</l><l>sampūrṇaṃ pratisāraṇaṃ vidhibalāddṛṣṭistathā nirmalā |</l><l>ājñālī haṭhayogayogakalayā saddīptasantulikāṃ</l><l>ye kurvanti ca kārayanti ca sa bhrāmyanti vādhanti ca || 7.11 ||</l></lg>
+<lg n="7.12"><l>śaṅkhakṣālanamantaraṃ rasanayā tālvoṣṭhalīlāsamaṃ</l><l>vīte tūlluṭhanaṃ kavāṭamamarīpānaṃ tridhā kharparī |</l><l>vīryyadrāvitamātmajaṃ vikalaye grāsaṃ ca lepañca vā</l><l>kurve tīrthajale syāt tena hi phalaṃ teṣāṃ tu siddhāntajam || 7.12 ||</l></lg>
+<lg n="7.13"><l>ghaṇṭākālahamarddalaṃ tvatha mahābherīninādaṃ yathā</l><l>samyaṅ nādamanāhataṃ dhvaniyutaṃ śṛṇvanti ye tādṛśam |</l><l>piṇḍe siddhiparaṃ nirantaratayā brahmāṇḍamadhye'tha vā</l><l>teṣāṃ siddhamateskateḥ(?) samuditaṃ satyaṃ paraṃ labhyate || 7.13 ||</l></lg>
+<lg n="7.14"><l>vairāgyāmṛtapallavena salilaṃ kandaṃ phalaṃ mūlakaṃ</l><l>bhuktvā yo vanavāsa eva ramate cā'nekadeśāntare |</l><l>sthitvā sāditaniścayena manasā rātrau dine vīkṣyate</l><l>sa tyaktvākhilabhāvamekamamalaṃ prāpnotyaho svaṃ padam || 7.14 ||</l></lg>
+<trailer>iti śrīsiddhasiddhāntasaṅgrahe saptamopadeśaḥ samāptimagamat |</trailer>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__haribhadra-saddarsanasamuccaya" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Ṣaḍdarśanasamuccaya</title>
+<title type="sub">A SARIT edition</title>
+<author>Haribhadra</author>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>Ramya Rajagopal</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00062).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00062 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Jain.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>The “Compilation of the Six Philosophical Views” (<hi rend="italic">Ṣaḍdarśanasamuccaya</hi>) is a foundational work of what has come to be called Indian philosophical doxography. According to Jain tradition, it was composed by the great Śvetāmbara Jain polymath Haribhadra sometime around the eighth century, somewhere near Chittor in the Mewar region of southern Rajasthan. Indeed, such a date would make sense of its incorporation of paraphrases drawn from the writings of the Pūrva Mīmāṃsaka Kumārila Bhaṭṭa and the Pramāṇa Yogācāra Buddhist philosopher Dharmakīrti. In Anil Mundra’s recent characterization, Haribhadra’s project is to individuate the six <hi rend="italic">darśana</hi>s “according to their root differences” (<hi rend="italic">darśanāni ṣaḍ evātra mūlabhedavyapekṣayā</hi>). Towards this end, the text presents, in sequence, a brief synopsis (<hi rend="italic">saṃkṣepa</hi>) of six schools of thought: Buddhism, Nyāya, Sāṃkhya, Jainism, Vaiśeṣika, and Mīmāṃsā, though the text concludes with additional reflections on the Lokāyata materialists. Each of these is then sorted according to its governing deity and ontological principles, though in the case of both Sāṃkhya and Mīmāṃsā, brief allusions are made to the existence of both theistic and non-theistic versions of the tradition. Haribhadra’s project is neither polemical nor inclusionist. He is interested in presenting an accurate outline of the salient features of each school of thought, and though he is candid about his own preference for Jainism, he places this tradition in the middle of the text without treating it as the culmination of the traditions.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Ṣaḍdarśanasamuccaya</title>. Muktabodha Digital Library, catalogue number Y00062. <note>File “Y00062 - haribhadra - SaDdarzanasamuccaya.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Kāmeśvaranātha Miśraḥ (Ed.), "Ṣaḍdarśanasamuccaya". Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00062, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 52 page or folio breaks (pb) and 1 notes; 87 verse groups (174 lines), 0 paragraphs, 2 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="haribhadra-saddarsanasamuccaya" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="1"/>
+<head>||śrīḥ ||</head>
+<head>ṣaḍdarśanasamuccayaḥ |</head>
+<lg n="1"><l>saddarśanaṃ jinaṃ natvā vīraṃ syādvādadeśakam |</l><l>sarvadarśanavācyo'rthaḥ saṃkṣepeṇa nigadyate || 1 ||</l></lg>
+<pb n="3"/>
+<lg n="2"><l>darśanāni ṣaḍevātra mūlabhedavyapekṣayā |</l><l>devatātattvabhedena jñātavyāni manīṣibhiḥ || 2 ||</l></lg>
+<pb n="4"/>
+<lg n="3"><l>bauddhaṃ naiyāyikaṃ sāṃkhyaṃ jainaṃ vaiśeṣikaṃ tathā |</l><l>jaiminīyaṃ ca nāmāni darśanānāmamūnyaho || 3 ||</l></lg>
+<lg n="4"><l>tatra bauddhamate tāvaddevatā sugataḥ kila |</l><l>caturṇāmāryasatyānāṃ duḥkhādīnāṃ prarūpakaḥ || 4 ||</l></lg>
+<pb n="5"/>
+<lg n="5"><l>duḥkhaṃ saṃsāriṇaḥ skandhāste ca pañca prakīrtitāḥ |</l><l>vijñānaṃ vedanā saṃjñā saṃskāro rūpameva ca || 5 ||</l></lg>
+<pb n="7"/>
+<lg n="6"><l>samudeti yato loke rāgādīnāṃ gaṇo'khilaḥ |</l><l>ātmātmīyasvabhāvākhyaḥ samudayaḥ sa saṃmataḥ || 6 ||</l></lg>
+<lg n="7"><l>kṣaṇikāḥ sarvasaṃskārā ityevaṃ vāsanā tu yā |</l><l>sa mārga iti vijñeyo nirodho mokṣa ucyate || 7 ||</l></lg>
+<pb n="8"/>
+<lg n="8"><l>pañcendriyāṇi śabdādyā viṣayāḥ pañca mānasam |</l><l>dharmāyata nametāni dvādaśāyatanāni ca || 8 ||</l></lg>
+<pb n="9"/>
+<lg n="9"><l>pramāṇe dve ca vijñeye tathā saugatadarśane |</l><l>pratyakṣamanumānaṃ ca samyagjñānaṃ dvidhā yataḥ || 9 ||</l></lg>
+<lg n="10"><l>pratyakṣaṃ kalpanā'poḍhamabhrāntaṃ tatra budhyatām |</l><l>trirūpālliṅgato liṅgijñānaṃ tvanumānasaṃjñitam || 10 ||</l></lg>
+<pb n="10"/>
+<lg n="11"><l>rūpāṇi pakṣadharmatvaṃ sapakṣe vidyamānatā |</l><l>vipakṣe nāstitā hetorevaṃ trīṇi vibhāvyantām || 11 ||</l></lg>
+<pb n="11"/>
+<lg n="12"><l>bauddharāddhāntavācyasya saṃkṣepo'yaṃ niveditaḥ |</l><l>naiyāyikamatasyetaḥ kathyamāno niśamyatām || 12 ||</l></lg>
+<lg n="13"><l>ākṣapādamate devaḥ sṛṣṭisaṃhārakṛcchivaḥ |</l><l>vibhurnityaikasarvajño nityabuddhisamāśrayaḥ || 13 ||</l></lg>
+<pb n="13"/>
+<lg n="14"><l>tattvāni ṣoḍaśāmutra pramāṇādīni tadyathā |</l><l>pramāṇaṃ ca prameyaṃ ca saṃśayaśca prayojanam || 14 ||</l></lg>
+<lg n="15"><l>dṛṣṭānto'pyatha siddhānto'vayavastarkanirṇayau |</l><l>vādo jalpo vitaṇḍā ca hetvābhāsāśchalāni ca || 15 ||</l></lg>
+<lg n="16"><l>jātayo nigrahasthānānyeṣāmevaṃ prarūpaṇā |</l><l>arthopalabdhihetuḥ syātpramāṇaṃ taccaturvidham || 16 ||</l></lg>
+<pb n="14"/>
+<lg n="17"><l>pratyakṣamanumānaṃ copamānaṃ śābdikaṃ tathā |</l><l>tatrendriyārthasannikarṣotpannamavyabhicārikam || 17 ||</l></lg>
+<lg n="18"><l>vyavasāyātmakaṃ jñānaṃ vyapadeśavivarjitam |</l><l>pratyakṣamitaranmānantatpūrvaṃ trividhaṃ bhavet || 18 ||</l></lg>
+<pb n="15"/>
+<lg n="19"><l>pūrvavaccheṣavaccaiva dṛṣṭaṃ sāmānyatastathā |</l><l>tatrādyaṃ kāraṇātkāryamanumānamiha gīyate || 19 ||</l></lg>
+<lg n="20"><l>rolambagavalavyālatamālamalinatviṣaḥ |</l><l>vṛṣṭiṃ vyabhicarantīha naivaṃprāyāḥ payomucaḥ || 20 ||</l></lg>
+<pb n="16"/>
+<lg n="21"><l>kāryātkāraṇānumānaṃ yacca taccheṣavanmatam |</l><l>tathāvidhanadīpūrānmegho vṛṣṭo yathopari || 21 ||</l></lg>
+<lg n="22"><l>yacca sāmānyatodṛṣṭaṃ tadevaṃ gatipūrvikā |</l><l>puṃsi deśāntaraprāptiryathā sūrye'pi sātathā || 22 ||</l></lg>
+<pb n="17"/>
+<lg n="23"><l>prasiddhavastusādharmyādaprasiddhasya sādhanam |</l><l>upamānaṃ samākhyātaṃ yathā gaurgavayastathā || 23 ||</l></lg>
+<lg n="24"><l>śābdamāptopadeśastu mānamevaṃ caturvidham |</l><l>prameyaṃ tvātmadehārthabuddhīndriyasukhādi ca || 24 ||</l></lg>
+<pb n="18"/>
+<lg n="25"><l>kimetaditi sandigdhaḥ pratyayaḥ saṃśayo mataḥ |</l><l>pravartate yadarthitvāttattu sādhyaṃ prayojanam || 25 ||</l></lg>
+<lg n="26"><l>dṛṣṭāntastu bhavedeṣa vivādaviṣayo na yaḥ |</l><l>siddhāntastu caturbhedaḥ sarvatantrādibhedataḥ || 26 ||</l></lg>
+<pb n="19"/>
+<lg n="27"><l>pratijñāhetudṛṣṭāntopanayā nigamastathā |</l><l>avayavāḥ pañca tarkaḥ saṃśayoparamo bhavet || 27 ||</l></lg>
+<lg n="28"><l>yathā kākādisaṃpātāt sthāṇunā bhāvyamatra hi |</l><l>ūrdhvaṃ sandehatarkābhyāṃ pratyayo nirṇayo mataḥ || 28 ||</l></lg>
+<pb n="20"/>
+<lg n="29"><l>ācāryaśiṣyayoḥ pakṣapratipakṣaparigrahāt |</l><l>yaḥ kathā'bhyāsahetuḥ syādasau vāda udāhṛtaḥ || 29 ||</l></lg>
+<lg n="30"><l>vijigīṣukathā yā tu cchalajātyādidūṣaṇā |</l><l>sa jalpaḥ, sā vitaṇḍā tu yā pratipakṣavarjitā || 30 ||</l></lg>
+<pb n="21"/>
+<lg n="31"><l>hetvābhāsā asiddhādyāśchalaṃ kūpo navodakaḥ |</l><l>jātayo dūṣaṇābhāsāḥ pakṣādirdūṣyate na yaiḥ || 31 ||</l></lg>
+<pb n="25"/>
+<lg n="32"><l>nigrahasthānamākhyātaṃ paro yena nigṛhyate |</l><l>pratijñāhānisaṃnyāsavirodhādivibhedavat || 32 ||</l></lg>
+<pb n="28"/>
+<lg n="33"><l>naiyāyikamatasyaivaṃ samāsaḥ kathito'dhunā |</l><l>sāṃkhyābhimatabhāvānāmidānīmayamucyate || 33 ||</l></lg>
+<lg n="34"><l>sāṃkhyā nirīśvarāḥ kecitkecidīśvaradevatāḥ |</l><l>sarveṣāmapi teṣāṃ syāttattvānāṃ pañca viṃśatiḥ || 34 ||</l></lg>
+<pb n="29"/>
+<lg n="35"><l>sattvaṃ rajastamaśceti jñeyaṃ tāvad guṇatrayam |</l><l>prasādatoṣadainyādikāryaliṅgaṃ krameṇa tat || 35 ||</l></lg>
+<pb n="30"/>
+<lg n="36"><l>eteṣāṃ yā samāvasthā sā prakṛtiḥ kilocyate |</l><l>pradhānāvyaktaśabdābhyāṃ vācyā nityasvarūpikā || 36 ||</l></lg>
+<lg n="37"><l>tataḥ saṃjāyate buddhirmahāniti yakocyate |</l><l>ahaṃkārastato'pi syāttasmātṣoḍaśako gaṇaḥ || 37 ||</l></lg>
+<pb n="31"/>
+<lg n="38"><l>sparśanaṃ rasanaṃ ghrāṇaṃ cakṣuḥ śrotraṃ ca pañcamam |</l><l>pañca buddhīndriyāṇyāhustathā karmendriyāṇi ca || 38 ||</l></lg>
+<lg n="39"><l>pāyūpasthavacaḥpāṇipādākhyāni manastathā |</l><l>anyāni pañcarūpāṇi tanmātrāṇīti ṣoḍaśa || 39 ||</l></lg>
+<pb n="32"/>
+<lg n="40"><l>rūpāttejo rasādāpo gandhād bhūmiḥ svarānnabhaḥ |</l><l>sparśādvāyustathaivaṃ ca pañcabhyo bhūtapañcakam || 40 ||</l></lg>
+<lg n="41"><l>evaṃ caturviṃśatitattvarūpaṃ niveditaṃ sāṃkhyamate pradhānam |</l><l>anyastvakartā viguṇastu bhoktā tattvaṃ pumānnityacidabhyupetaḥ || 41 ||</l></lg>
+<pb n="33"/>
+<lg n="42"><l>pañcaviṃśatitattvāni sāṃkhyasyaivaṃ bhavanti ca |</l><l>pradhānanarayoścātra vṛttiḥ paṅgvandhayoriva || 42 ||</l></lg>
+<lg n="43"><l>prakṛtiviyogo mokṣaḥ puruṣasyaivāntarajñānāt |</l><l>mānatritayaṃ ca bhavet pratyakṣaṃ laiṅgikaṃ śābdam || 43 ||</l></lg>
+<pb n="34"/>
+<lg n="44"><l>evaṃ sāṃkhyamatasyāpi samāsaḥ kathito'dhunā |</l><l>jainadarśanasaṃkṣepaḥ kathyate suvicāravān || 44 ||</l></lg>
+<pb n="35"/>
+<lg n="45"><l>jinendro devatā tatra rāgadveṣavivarjitaḥ |</l><l>hatamohamahāmallaḥ kevalajñānadarśanaḥ || 45 ||</l></lg>
+<lg n="46"><l>surāsurendrasaṃpūjyaḥ sadbhūtārthopadeśakaḥ |</l><l>kṛtsnakarmakṣayaṃ kṛtvā saṃprāptaḥ paramaṃ padam || 46 ||</l></lg>
+<pb n="42"/>
+<lg n="47"><l>jīvājīvau tathā puṇyaṃ pāpamāsravasaṃvarau |</l><l>bandhaśca nirjarāmokṣau nava tattvāni tanmate || 47 ||</l></lg>
+<lg n="48"><l>tatra jñānādidharmebhyo bhinnābhinno vivṛttimān |</l><l>karttā śubhāśubhaṃ karma bhoktā karmaphalasya ca || 48 ||</l></lg>
+<lg n="49"><l>caitanyalakṣaṇo jīvo yaścaitadvaiparītyavān |</l><l>ajīvaḥ sa samākhyātaḥ puṇyaṃ satkarmapudgalāḥ || 49 ||</l></lg>
+<pb n="44"/>
+<lg n="50"><l>pāpaṃ tadviparītantu mithyātvādyāśca hetavaḥ |</l><l>yastairbandhaḥ sa vijñeya āsravo jinaśāsane || 50 ||</l></lg>
+<pb n="45"/>
+<lg n="51"><l>saṃvarastannirodhastu bandho jīvasya karmaṇaḥ |</l><l>anyonyānugamātkarmasambandho yo dvayorapi || 51 ||</l></lg>
+<lg n="52"><l>baddhasya karmaṇaḥ śāṭo yastu sā nirjarā matā |</l><pb n="46"/><l>ātyantiko viyogastu dehādermokṣa ucyate || 52 ||</l></lg>
+<lg n="53"><l>etāni tatra tattvāni yaḥ śraddhatte sthirāśayaḥ |</l><l>samyaktvajñānayogena tasya cāritrayogyatā || 53 ||</l></lg>
+<pb n="47"/>
+<lg n="54"><l>tathā bhavyatvapākena yasyaitat tritayaṃ bhavet |</l><l>samyagjñānakriyāyogājjāyate mokṣabhājanam || 54 ||</l></lg>
+<pb n="48"/>
+<lg n="55"><l>pratyakṣaṃ ca parokṣaṃ ca dve pramāṇe tathā mate |</l><l>anantadharmakaṃ vastu pramāṇaviṣayastviha || 55 ||</l></lg>
+<pb n="49"/>
+<lg n="56"><l>aparokṣatayā'rthasya grāhakaṃ jñānamīdṛśam |</l><l>pratyakṣamitaraj jñeyaṃ parokṣaṃ grahaṇekṣayā || 56 ||</l></lg>
+<pb n="50"/>
+<lg n="57"><l>yenotpādavyayadhrauvyayuktaṃ yatsattadiṣyate |</l><l>anantadharmakaṃ vastu tenoktaṃ mānagocaraḥ || 57 ||</l></lg>
+<pb n="51"/>
+<lg n="58"><l>jainadarśanasaṃkṣepa ityeṣa kathito'naghaḥ |</l><l>pūrvāparavighātastu yatra kvāpi na vidyate || 58 ||</l></lg>
+<pb n="52"/>
+<lg n="59"><l>devatāviṣaye bhedo nāsti naiyāyikaiḥ samam |</l><l>vaiśeṣikāṇāṃ tattveṣu vidyate'sau nirdiśyate || 59 ||</l></lg>
+<pb n="53"/>
+<lg n="60"><l>dravyaṃ guṇastathā karma sāmānyaṃ ca caturthakam |</l><l>viśeṣasamavāyau ca tattvaṣaṭkaṃ hi tanmate || 60 ||</l></lg>
+<lg n="61"><l>tatra dravyaṃ navadhā bhūjalatejo'nilāntarikṣāṇi |</l><l>kāladigātmamanāṃsi ca, guṇāḥ punaśca turviṃśatidhā || 61 ||</l></lg>
+<lg n="62"><l>sparśarasarūpagandhāḥ śabdaḥ saṅkhyā vibhāgasaṃyogau |</l><l>parimāṇaṃ ca pṛthaktvaṃ tathā paratvāparatve ca || 62 ||</l></lg>
+<lg n="63"><l>buddhiḥ sukhaduḥkhecchā dharmādharmau prayatnasaṃskārau |</l><l>dveṣaḥ snehagurutve dravatvavegau guṇā ete || 63 ||</l></lg>
+<pb n="54"/>
+<lg n="64"><l>utkṣepāvakṣepāvākuñcanakaṃ prasāraṇaṃ gamanam |</l><l>pañcavidhaṃ karmaitatparāpare dve tu sāmānye || 64 ||</l></lg>
+<lg n="65"><l>tatra paraṃ sattā''khyaṃ dravyatvādyaparamatha viśeṣastu |</l><l>niścayato nityadravyavṛttirantyo vinirdiṣṭaḥ || 65 ||</l></lg>
+<pb n="55"/>
+<lg n="66"><l>ya ihāyutasiddhānāmādhārādheyabhūtabhāvānām |</l><l>sambandha iha pratyayahetuḥ proktaḥ sa samavāyaḥ || 66 ||</l></lg>
+<pb n="56"/>
+<lg n="67"><l>pramāṇaṃ ca dvidhā'mīṣāṃ pratyakṣaṃ laiṅgikaṃ tathā |</l><l>vaiśeṣikamatasyaivaṃ saṃkṣepaḥ parikīrttitaḥ || 67 ||</l></lg>
+<lg n="68"><l>jaiminīyāḥ punaḥ prāhuḥ sarvajñādiviśeṣaṇaḥ |</l><l>devo na vidyate ko'pi yasya mānaṃ vaco bhavet || 68 ||</l></lg>
+<pb n="58"/>
+<lg n="69"><l>tasmādatīndriyārthānāṃ sākṣād draṣṭurabhāvataḥ |</l><l>nityebhyo vedavākyebhyo yathā'rthatvaviniścayaḥ || 69 ||</l></lg>
+<pb n="59"/>
+<lg n="70"><l>ata eva purā kāryo vedapāṭhaḥ prayatnataḥ |</l><l>tato dharmasya jijñāsā karttavyā dharmasādhanī || 70 ||</l></lg>
+<lg n="71"><l>nodanālakṣaṇo dharmo, nodanā tu kriyāṃ prati |</l><l>pravarttakaṃ vacaḥ prāhuḥ svaḥkāmo'gniṃ yajedyathā || 71 ||</l></lg>
+<lg n="72"><l>pratyakṣamanumānaṃ ca śabdaścopamayā saha |</l><l>arthāpattirabhāvaśca ṣaṭ pramāṇāni jaimineḥ || 72 ||</l></lg>
+<pb n="60"/>
+<lg n="73"><l>tatra pratyakṣamakṣāṇāṃ saṃprayoge satāṃ matiḥ |</l><l>ātmano buddhijanmetyanumānaṃ laiṅgikaṃ punaḥ || 73 ||</l></lg>
+<lg n="74"><l>śābdaṃ śāśvatavedotthamupamānaṃ prakīrttitam |</l><l>prasiddhārthasya sādharmyādaprasiddhasya bhājanam || 74 || <note>[ed. prasiddhārthastha]</note></l></lg>
+<pb n="61"/>
+<lg n="75"><l>dṛṣṭārthānupapattyā tu kasyāpyarthasya kalpanā |</l><l>kriyate yadbalenāsāvarthāpattirudāhṛtā || 75 ||</l></lg>
+<lg n="76"><l>pramāṇapañcakaṃ yatra vasturūpe na jāyate |</l><l>vastusattā'vabodhārthaṃ tatrābhāvapramāṇatā || 76 ||</l></lg>
+<pb n="62"/>
+<lg n="77"><l>jaiminīyamatasyāpi saṃkṣepo'yaṃ niveditaḥ |</l><l>evamāstikavādānāṃ kṛtaṃ saṃkṣepakīrttanam || 77 ||</l></lg>
+<lg n="78"><l>naiyāyikamatādanye bhedaṃ vaiśeṣikaiḥ saha |</l><l>na manyante mate teṣāṃ pañcaivāstikavādinaḥ || 78 ||</l></lg>
+<pb n="63"/>
+<lg n="79"><l>ṣaḍdarśanasaṅkhyā tu pūryate tanmate kila |</l><l>lokāyatamatakṣepātkathyate tena tanmatam || 79 ||</l></lg>
+<lg n="80"><l>lokāyatā vadantyevaṃ nāsti devo na nirvṛtiḥ |</l><l>dharmādharmau na vidyete na phalaṃ puṇyapāpayoḥ || 80 ||</l></lg>
+<pb n="64"/>
+<lg n="81"><l>etāvāneva loko'yaṃ yāvānindriyagocaraḥ |</l><l>bhadre ! vṛkapadaṃ paśya yadvadanti bahuśrutāḥ || 81 ||</l></lg>
+<pb n="66"/>
+<lg n="82"><l>piba khāda ca jātaśobhane ! yadatītaṃ varagātri ! tanna te |</l><l>na hi bhīru ! gataṃ nivarttate samudayamātramidaṃ kalevaram || 82 ||</l></lg>
+<pb n="67"/>
+<lg n="83"><l>kiṃ ca pṛthvī jalaṃ tejo vāyurbhūtacatuṣṭayam |</l><l>caitanyabhūmireteṣāṃ mānaṃ tvakṣajameva hi || 83 ||</l></lg>
+<lg n="84"><l>pṛthvyādibhūtasaṃhatyāṃ tathā dehādisambhavaḥ |</l><l>madaśaktiḥ surā'ṅgebhyo yadvattadvatsthitā''tmatā || 84 ||</l></lg>
+<lg n="85"><l>tasmād dṛṣṭaparityāgādadṛṣṭe ca pravartanam |</l><l>lokasya tadvimūḍhatvaṃ cārvākāḥ pratipedire || 85 ||</l></lg>
+<pb n="68"/>
+<lg n="86"><l>sādhyāvṛttinivṛttibhyāṃ yā prītirjāyate jane |</l><l>nirarthā sā matā teṣāṃ sā cākāśāt parā na hi || 86 ||</l></lg>
+<pb n="69"/>
+<lg n="87"><l>lokāyatamate'pyevaṃ saṃkṣepo'yaṃ niveditaḥ |</l><l>abhidheyatātparyārthaḥ paryālocyaḥ subuddhibhiḥ || 87 ||</l></lg>
+<trailer>iti haribhadrasūrikṛtaḥ ṣaḍdarśanasamuccayaḥ samāptaḥ ||</trailer>
+</div>
+</body>
+</text>
+</TEI>

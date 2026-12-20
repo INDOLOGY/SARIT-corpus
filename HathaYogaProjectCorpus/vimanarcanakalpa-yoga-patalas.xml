@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__vimanarcanakalpa-yoga-patalas" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Vimānārcanākalpa paṭala&lt;s on&gt; yoga</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00051).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00051 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.
+
+Contains paṭalas 96–100 of the Vimānārcanākalpa, on yoga: 96 Yamaniyamāsanaprāṇāyāmavidhi, 97 Pratyāhāravidhi, 98 Dhāraṇāvidhi, 99 Dhyānabhedavidhi, 100 Samādhibheda.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Vaiṣṇava General.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>As taught by the sage Marīci, the <hi rend="italic">Vimānārcanakalpa</hi> is an Āgama of the emphatically Vaidika Vaiṣṇava tradition of the Vaikhānasas. Composed mostly in straightforward ritualist prose that occasionally incorporates citations from the Vedic corpus, it seems to have taken shape in the tenth or eleventh century. The text begins with the <hi rend="italic">ṛṣi</hi>s inquiring, “By what path, with which mantras, worshipping what deity (<hi rend="italic">kiṃ mārgeṇa kair mantrair kaṃ devam</hi>) should we go about our worship?” Marīci replies by presenting citations from the Veda, Āraṇyakas, and Upaniṣads that identify the highest focus of worship with Viṣṇu Nārāyaṇa. He then invokes the <hi rend="italic">Vaikhānasa Gṛhyasūtra</hi> (Praśna 4, Khaṇḍa 12), which tersely states that after the conclusion of the installation of the three sacred fires (<hi rend="italic">agnyādhāna</hi>) and the offering of the oblations (<hi rend="italic">homa</hi>), the practitioner is obliged to perform the worship (<hi rend="italic">arcā</hi>) of Viṣṇu in the house (<hi rend="italic">gṛhe</hi>) or temple (<hi rend="italic">devāyatane</hi>) with devotion (<hi rend="italic">bhaktyā</hi>). As he explains to the other sages, as a <hi rend="italic">kalpa</hi> text, the <hi rend="italic">Vimānārcanakalpa</hi> provides a comprehensive account (<hi rend="italic">vistarataḥ</hi>, <hi rend="italic">samāsenokta</hi>) of all these already mandated ritual procedures and details (<hi rend="italic">śeṣa-viśeṣeṇa</hi>), accompanied by their mantras (<hi rend="italic">samantrakaṃ</hi>), and modes of implementation (<hi rend="italic">prayoga</hi>) presented step by step, covering everything from preparing the sacrificial ground, digging oblation pits, iconography, and rules for installing and worshipping different forms of the god to festivals. This massive project, almost entirely unrelated to the study of yoga, unfolds over the first eighty-nine chapters of the <hi rend="italic">kalpa</hi>. It is only as the text begins to draw to a conclusion, around chapter 90, that Marīci’s attention turns to reflecting on the nature of the body and its production, a topic that has traditionally been associated with discussions of yoga.</p><p>The present e-text of the <hi rend="italic">Vimānārcanakalpa</hi>, which begins “And now we will explain <hi rend="italic">aṣṭāṅgayoga</hi>” (<hi rend="italic">athāto aṣṭāṃgayogaṃ vakṣye</hi>), comprises chapters 96-100. Though the edition introduces a number of additional subheadings, the text itself seems to be organized into eight internal divisions, each of which is framed around a <hi rend="italic">sūtra</hi>-like statement. These run as follows: and now we will explain <hi rend="italic">aṣṭāṅgayoga</hi>; now, we shall discuss breath control (<hi rend="italic">prāṇāyāma</hi>); now, therefore, withdrawal of the senses (<hi rend="italic">pratyāhāra</hi>); now it follows that the meditative visualizations (<hi rend="italic">dhāraṇā</hi>) are eightfold; now, therefore, I shall describe meditation (<hi rend="italic">dhyāna</hi>); now I shall describe meditation with attributes (<hi rend="italic">saguṇadhyāna</hi>); now, therefore, I shall describe states of contemplative absorption (<hi rend="italic">samādhi</hi>); and now, therefore, we shall explain the method for enumerating the texts (<hi rend="italic">granthagaṇanāvidhi</hi>). (<hi rend="italic">athātaḥ prāṇāyāmaḥ, athātaḥ pratyāhāraḥ, athāto dhāraṇāni aṣṭadhā bhavanti, athāto dhyānaṃ vakṣye, atha saguṇadhyāna vakṣye, athātaḥ samādhiṃ vakṣye, athāto granthagaṇanāvidhiṃ vyākhyāsyāmaḥ</hi>).</p><p>From the perspective of the Haṭha Yoga Project, the most significant portion of the <hi rend="italic">Vimānārcanakalpa</hi> is the chapter on <hi rend="italic">aṣṭāṅgayoga</hi>. The <hi rend="italic">Vimānārcanakalpa</hi>’s presentation of <hi rend="italic">aṣṭāṅgayoga</hi> begins by defining yoga as the union of the individual self and the supreme self (<hi rend="italic">jīvātmaparamātmanor yogo yoga iti</hi>). Such a definition is of course antithetical to Patañjali’s system, which is rooted in the Sāṃkhya project of seeking to dissociate the self from material reality, perhaps with some assistance along the way from Īśvara. In a similar manner, the <hi rend="italic">Vimānārcanakalpa</hi> reinvents the typical canon of five <hi rend="italic">niyama</hi>s (<hi rend="italic">śauca</hi>, <hi rend="italic">saṃtoṣa</hi>, <hi rend="italic">tapaḥ</hi>, <hi rend="italic">svādhyāya</hi>, and <hi rend="italic">īśvarapraṇidhāna</hi>). Though his list comprises ten elements, of the originals he retains only <hi rend="italic">tapas</hi> and <hi rend="italic">saṃtoṣa</hi>. New <hi rend="italic">niyama</hi>s now include being a believer (<hi rend="italic">āstikya</hi>), philanthropy (<hi rend="italic">dāna</hi>), worshipping Viṣṇu (<hi rend="italic">viṣṇupūjā</hi>), listening to the meaning of the Veda (<hi rend="italic">vedārthaśravaṇa</hi>), shame regarding contemptible acts (<hi rend="italic">kutsitakarmasu lajjā</hi>), faith in the instructions of the guru (<hi rend="italic">gurūpadeśaśraddhā</hi>), recitation of mantras (<hi rend="italic">mantrābhyāsa</hi>), and making oblations (<hi rend="italic">homa</hi>).</p><p>As identified by Jim Mallinson and discussed in his comments in <hi rend="italic">Roots of Yoga</hi> accompanying a translation of a portion of the text, the <hi rend="italic">Vimānārcanakalpa</hi>’s most substantial contribution to the modern study of yoga is surely the pivotal insights it offers us into the history of postural practice. Whereas in Patañjali the topic of <hi rend="italic">āsana</hi> is treated in a very cursory fashion, the <hi rend="italic">Vimānārcanakalpa</hi> introduces us to nine forms of <hi rend="italic">āsana</hi>. In Mallinson’s translation these are: “the sacred (<hi rend="italic">brāhma</hi>), lucky mark, lotus, cow’s mouth (<hi rend="italic">gomukha</hi>), lion (<hi rend="italic">siṃha</hi>), the liberated (<hi rend="italic">mukta</hi>), hero’s, good fortune and peacock (<hi rend="italic">mayūra</hi>) postures.” As Mallinson has shown us, the last of these, the peacock (<hi rend="italic">mayūra</hi>) posture, is particularly significant as it is the earliest known textual description of a non-seated yoga posture.</p><p>Another dimension of the <hi rend="italic">Vimānārcanakalpa</hi>’s yoga chapters that warrants further research is its discussion of three modes of meditation, for there it draws upon the language of the <hi rend="italic">Brahmasūtra</hi>s and may well have much to tell us about the prescholastic history of Vedānta as a practice tradition.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Vimānārcanākalpa paṭala&lt;s on&gt; yoga</title>. Muktabodha Digital Library, catalogue number Y00051. <note>File “Y00051 - vimAnArcanAkalpa 96.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Prayāgadāsajī, Raghunāthacakravarti Bhaṭṭācārya and Setu Mādhavācārya (Eds.), "Śrī Vimānārcanākalpaḥ". Madras: Śrī Veṅkateśvara Mudraṇālaya, 1926, pp. 510–520.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00051, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 11 page or folio breaks (pb) and 1 notes; 9 verse groups (9 lines), 44 paragraphs, 12 headings, 6 colophons (trailer), in 5 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="vimanarcanakalpa-yoga-patalas" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="510"/>
+<head>(atha ṣaṇṇavatitamaḥ paṭalaḥ)</head>
+<head>athāto aṣṭāṅgayogaṃ vakṣye —</head>
+<p>jīvātmaparamātmanor yogo yoga ity āmananti | yamaniyamāsanaprāṇāyāmapratyāhāradhyānadhāraṇasamādhaya iti yogāṅgāni ||</p>
+<p>(yamasya lakṣaṇam)</p>
+<p>teṣu yamaḥ ahiṃsā, satyam, acauryaṃ, gṛhasthasya svadāraniratir anyeṣāṃ sarvatramaithunatyāgaḥ, dayā, ārjavaṃ, kṣāntiḥ, dhairyaṃ, mitāśanaṃ, śaucam iti yamaguṇā daśadhā bhavanti |</p>
+<p>(niyamasya lakṣaṇam)</p>
+<p>niyamas tu tapassantoṣāstikyadānaviṣṇupūjāvedārthaśravaṇakutsitakarmasulajjāgurūpadeśaśraddhāmantrā-</p>
+<pb n="511"/>
+<lg><l>bhyāso homa iti niyamaguṇā daśadhā bhavanti | etair viṃśatiguṇair yukto yogādhikārī bhavet |</l></lg>
+<p>(āsanasya [lakṣaṇam])</p>
+<lg><l>āsanāni navabhedāni - brahmasvastikapadmagomukhasiṃhamukhavīrabhadramayūrāṇi iti ||</l></lg>
+<p>dakṣiṇapādam ūrdhvaṃ, vāmapādam adhaḥ kṛtvā jānvantare aṅguṣṭhau nigūhya, aṅke vāmapāṇiṃ tadūrdhve dakṣiṇapāṇim utthānaṃ nyasya ṛjukāyo bhrūmadhyekṣaṇam āsanaṃ tad brāhmam ||</p>
+<lg><l>sīvanyā ubhayoḥ pārśvayoḥ gulphadvayaṃ nikṣipya pūrvavad āsanaṃ svastikam |</l></lg>
+<lg><l>ūrvor upari pādatalau vinyasya pūrvavad dhastataladvayaṃ nyaset tat padmāsanam |</l></lg>
+<p>dakṣiṇajānuṃ vāmajānuṃ saṃśliṣṭaṃ niv[e]śayet tat gomukham | (dakṣiṇetaraṃ dakṣiṇapārśve, adakṣiṇaṃ dakṣiṇorau iti gulphau niveśayet tat gomukham |)</p>
+<p>pūrvavat vṛṣaṇasyādhaḥ sīvanyāḥ pārśvayoḥ gulphau nyasya hastau prasārya jānvoḥ sthāpya nāsāgraṃ nirīkṣya saṃvṛtāsyo bhavet etat siṃhāsanam |</p>
+<lg><l>gulphaṃ savyaṃ meḍhrād upari vinyasya asavyaṃ tadupari nyaset etat muktāsanam | <note>(= siddhāsana)</note></l></lg>
+<lg><l>dakṣiṇaṃ pādaṃ vāmoror upari nyasya vāmapādopari dakṣiṇoruṃ nyaset etat vīrāsanam |</l></lg>
+<pb n="512"/>
+<p>brāhmaṃ jānvantaradvayamagnam aṅguṣṭhaṃ nigūhya bhrūmadhyekṣaṇaṃ gulphau vṛṣaṇasyādhas sīvanyāḥ pārśvayoḥ pādau nyasya pāṇibhyāṃ badhvā bhadrāsanaṃ | karatale bhūmau saṃsthāpya kūrparau nābhipārśvayor nyasya nataśirāḥ (unnataśirāḥ) pādau ḍaṇḍavad vyomni saṃsthito mayūrāsanam iti |</p>
+<p>(āsanasyottamatvādikam)</p>
+<p>eteṣu brāhmasvastikapadmāsanāny uttamāni | gomukhasiṃhamuktāni madhyāni | vīrabhadramayūrāṇi adhamāni iti vijñāyate |</p>
+<p>(mātṛkāntare 90 pa0)</p>
+<p>athātaḥ prāṇāyāmaḥ —</p>
+<p>prāṇāpānasamānayogaḥ prāṇāyāmaḥ recakapūrakakuṃbhaka iti sa ca trividho bhavet | niśvāsavisargo recakaḥ | niśvāsodhmānaṃ [niśvāsādhmānaṃ?] pūrakaḥ | niśvāsanirodhanaṃ kumbhakam iti |</p>
+<p>(recakādiprakāraḥ)</p>
+<p>prāṇam apānena saṃyojya dehamadhye rephabījānvitaṃ vahnimaṇḍalaṃ praveśya tatrasthapuruṣaṃ paśyati | agniṃ prajvālya agninā samam udarastham anilam iḍayā samāropya pūrayitvā nāsāgre ṛkārabījānvitam amṛtaṃ sravantam indumaṇḍalaṃ tatrasthapuruṣaṃ ca netrābhyāṃ paśyan manda[ṃ] piṅgalayā recayati | punar api piṅgalayā vāyum āropya pūrayitvā sakārabījā-</p>
+<pb n="513"/>
+<lg><l>nvitam arkamaṇḍalaṃ tatrasthapuruṣaṃ praviśya [paśyan] iḍayā śanair virecayet |</l></lg>
+<lg><l>evaṃ trisandhiṣu caturmāsam ācaret | pṛthak cihnopalakṣitā[ṃ] nāḍīśuddhim āpnoti |</l></lg>
+<p>prāṇam apānavāyunā saṃyojya iḍayā ṣoḍaśamātrair vāyunā saṃyojya iḍayā ṣoḍaśamātrair vāyum āropya makāraṃ saṃsmaret | paścāt catuṣṣaṣṭimātraṃ pūritaṃ dhārayet | yāvac chakyaṃ tāvac cārayati [dhārayati?] | piṅgalayā dvātriṃśanmātrair recayet | punaḥ piṇgalayā ṣoḍaśamātrair vāyum āropya makāramūrtiṃ saṃsmaran pūritaṃ prāṇaṃ dhārayet | akāramūrtiṃ dhyātvā catvāriṃśat praṇavaṃ japet | paścād iḍayā recayitvā punaḥ pūrvavad iḍayā vāyum āropya pūritvā dhārayet | praṇavaṃ saṃsmaran savyāhṛtikāṃ sapraṇavāṃ gāyatrīm ante saśiraskāṃ trir japet | evaṃ trisandhiṣu prāṇasaṃyamanaṃ karoti |</p>
+<p>tato 'gnimaṇḍalaṃ praviśya tatrasthapuruṣeṇa saṃyujya vahninā saha vāyum āropya, piṅgalayā ādityamaṇḍalam anupraviśya (tatrasthapuruṣeṇa saṃyojya) paścād iḍayā vāyum āropya, candramaṇḍalam anupraviśya, tatrasthapuruṣeṇa saṃyujya, tato vahninā kuṇḍalīmukhaṃ taptvā, vāyum āropya suṣumnayā cordhvaṃ nītvā kaṇṭhamadhye [kandamadhye?] sthitaṃ hṛdayakamalam ūrdhvamukhaṃ vikasitaṃ kṛtvā tatra paramātmānaṃ nārāyaṇaṃ paśyatīti vijñāyate |</p>
+<pb n="514"/>
+<trailer>iti śrīvaikhānase marīciprokte vimānārcanākalpe yamaniyamāsanaprāṇāyāmavidhir nāma ṣaṇṇavatitamaḥ paṭalaḥ || 96 ||</trailer>
+</div>
+<div>
+<head>(mātṛkāntare 91 pa0)</head>
+<head>(atha saptanavatitamaḥ paṭalaḥ)</head>
+<head>(pratyāhārasvarūpam, tadbhedaḥ)</head>
+<p>athātaḥ pratyāhāraḥ pañcadhā bhavati | indriyāṇāṃ sarvebhyo viṣayebhyo balād āharaṇam, ātmani sarvam ātmava[d] dīkṣamāṇaṃ, vihitakarmāṇi (karmaṇāṃ) bahir vināmanasākṛtaṃ, pādāṅguṣṭhādimūrdhāntam aṣṭādaśa marmasthāneṣu vāyum āropya, dhārayitvā sthānāt sthanād ūrdhvato 'dhastāc ca samākarṣaṇaṃ, nāḍīmārgeṣu vāyum āropya nirodhanam iti ca |</p>
+<p>(aṣṭādaśamarmasthānāni tallakṣaṇam)</p>
+<p>pādāṅguṣṭha gulpha jaṅghā(madhya) citimūla jānūrumadhya pāyumūla dehamadhya meḍhra nābhi hṛdaya kaṇṭhatālumūlanāsikāmūlā'kṣimaṇḍalabhrūmadhyalalāṭamūrdhān iti aṣṭādaśa sthānāni |</p>
+<p>eteṣāṃ pramāṇaṃ pādamānaṃ sārdhacaturaṅgulaṃ, tadavasānam (gulpha) aṅgulaṃ, tato daśāṅgulaṃ jaṅghāmadhyaṃ, tato daśāṅgulaṃ citimūlaṃ, tadvyaṃgulaṃ jānu, tato navāṅgulam ūrumadhyaṃ, navāṅgulaṃ pāyūmūlaṃ, tadardhādhikaṃ tryaṅgulaṃ dehamadhyaṃ, tato dvyardhāṅgulaṃ me(ḍhra)mūlaṃ, nābhiḥ caturaṅgulam, tadekāṃ</p>
+<pb n="515"/>
+<p>daśāṅgulaṃ hṛnmadhyam, tato dvādaśāṅgulaṃ kaṇṭhakūbaram, ṣaḍaṅgulaṃ tālumūlaṃ | tataś caturaṅgulaṃ nāsikāmūlaṃ, akṣi maṇḍalaṃ dvyaṅgulaṃ, dvyaṅgulaṃ bhrūmadhyaṃ, tato dvyaṅgulaṃ lalaṭāntaṃ tryaṅgulaṃ mūrdheti |</p>
+<p>(tatra vāyusaṃyamanaprakāraḥ)</p>
+<p>eteṣu sthāneṣu manasā vāyum āropya, sthānāt samākṛṣya nirodhaṃ cordhvato 'dhaś ca yathākrameṇa karoti | iḍāpiṅgalābhyāṃ vāyum āropya, kuṇḍalīpārśvayoḥ āpūrya, nāsābhyām udarasthaṃ vāyum āropya, pūrayitvā, bhrūmadhye kūrcau samāropya, dhārayati | evaṃ nityaṃ samācaret | ātmanaḥ prāṇaṃ suṣumnayā bhrūmadhyāntaṃ samāropya, yāvan maṇḍalodayaṃ tāvat saṃyamanaṃ karotīti vijñāyate |</p>
+<trailer>iti śrīvaikhānase marīciprokte vimānārcanākalpe ayutagranthasaṃhitāyāṃ pratyāhāravidhir nāma saptanavatitamaḥ paṭalaḥ || 97 ||</trailer>
+</div>
+<div>
+<head>(mātṛkāntare 92)</head>
+<head>(atha aṣṭanavatitamaḥ paṭalaḥ)</head>
+<p>(dhāraṇalakṣaṇam, śarīre pṛthivyādisthānam, tatra dhyeyaṃ rūpam)</p>
+<p>athāto dhāraṇāni aṣṭadhā bhavanti | teṣv ātmani yamādiguṇayuktamanasas sthitiḥ, hṛtpadmāntarākāśe bāhyā kāśe dhāraṇaṃ ca, pṛthivyādimahābhūteṣu pañcasu devānāṃ paṃca dhāraṇāni, hṛtpadmamadhye paramātmānandavigrahadhāraṇam iti |</p>
+<pb n="516"/>
+<p>pādādijānuparyantaṃ pṛthivīsthānaṃ tatra lakārasaṃyuktaṃ (no) vāyum āropya, aniruddhamūrttiṃ dhyātvā, dhārayet | jānvoḥ (noḥ) pāyuparyantam, apāṃsthānaṃ tatra vakārasaṃyuktaṃ vāyum āropya, acyutamūrttiṃ dhyātvā dhārayet | pāyor hṛdayāntam agnisthānaṃ tatra rephayutaṃ vāyum āropya satyamūrtiṃ dhyātvā dhārayet | hṛdayāt bhrūmadhyāntnaṃ vāyusthānaṃ tatra yakārasaṃyuktaṃ vāyum āropya, puruṣamūrttiṃ dhyātvā dhārayet | ābhrūmadhyāt mūrdhāntaṃ vyomasthānaṃ tatra hakārasaṃyuktaṃ vāyum āropya viṣṇumūrttiṃ dhyātvā dhārayet | eteṣāṃ devānāṃ dhyānasvarūpaṃ pūrvaṃ nāḍīṣv akārasaṃyuktaṃ vāyum āropya hṛnmadhye praṇavena kāryam | sve sve saṃbhṛ(hṛ)tyakaraṇe praṇavasya nādānte paramānandavigrahaṃ paramātmānaṃ nārāyaṇaṃ śuddhasphaṭikasaṃkāśaṃ dhyātvā, dhārayet | etāṃ dhāraṇāṃ niyamādisaṃyuktaḥ nityaṃ vācaret | ityāha marīciḥ |</p>
+<trailer>iti śrīvaikhānase dhāraṇāvidhir nāma aṣṭanavatitamaḥ paṭalaḥ || 98 || (mātṛkāntare 93)</trailer>
+</div>
+<div>
+<head>(ekonavatitamaḥ paṭalaḥ)</head>
+<head>(dhyānasvarūpam, tadvibhāgaḥ)</head>
+<p>athāto dhyānaṃ vakṣye - paramātmano jīvātmanā cintanaṃ dhyānaṃ, niṣkalaṃ sakalam iti (tatdvividham) niṣkalaṃ devair apy anabhilakṣyam adṛśyaṃ syāt | sakalaṃ dvividhaṃ nirguṇaṃ saguṇaṃ ceti | nirguṇaṃ niṣkalasvabhāvaḥ | para-</p>
+<pb n="517"/>
+<p>mātmano [']nyan na kiṃ cid astīti kāṣṭhe agnir iva sarvaṃ vyāpya ākāśopamaḥ sarveṣāṃ ātmaguhāyāṃ nihitaḥ antar bahiś ca saṃsthito dṛśyādṛśyasthūlasūkṣmaḥ amalo'tyacchaḥ aprameyo niravayavo nirudyogo nityo 'cintyo niṣkalaḥ tam eva prāṇāyāmapratyāhāradhāraṇād ātmasaṃskāraṃ kṛtvā ātmanā paśyet |</p>
+<p>madhyadehān mūrdhaparyantaṃ bhruvor madhye antarātmānaṃ nārāyaṇaṃ sarvajagatkāraṇam avyayam avyaktam ekarūpa[ṃ] paraṃ jyotir jvalati | avabhāsayati | ekaṃ nirguṇadhyānam ‘nārāyaṇaparaṃ jyotir ātmā nārāyaṇaḥ paraḥ’ iti śrutiḥ | tasmāt pradhānaparamo 'vyayo viṣṇus sadā dhyeyaḥ |</p>
+<p>niṣkalam eva prāṇāyāmair vikasitahṛdayakamalāntarākāśe vaiśvānaraśikhāmadhye paraṃ jyotir jvālārūpavat svayam eva puruṣaḥ kṛṣṇapiṅgalaḥ ūrdhvaretā virūpākṣaḥ viśvarūpaḥ paramānandavigraho bhavet | taṃ paramayā bhaktyā paśyet | tatra sannihito bhavet | iti nirguṇadhyānaṃ bhavatīti vijñāyate || (mātṛkāntare 93 pa0)</p>
+<p>prāṇam apānena saṃyojya, tam anupraviśya tatra puruṣaṃ dṛṣṭvā, punaḥ piṅgalayā ādityamaṇḍalam anupraviśya, tatrasthapuruṣaṃ dṛṣṭvā, tataś ceḍayā candramaṇḍalam anupraviśya, tatra maṇḍala-</p>
+<pb n="518"/>
+<p>puruṣaṃ dṛṣṭvā tato jvalitāgninā kuṇḍalīmukhajvalanena dagdhvā, suṣumnayācordhvaṃ gatvā, prāṇāyāmena vikasitahṛdakamalāntarākāśe vaiśvānaraśikhāmadhye caturaśraṃ hemābhaṃ bindunā saha yakārabījānvitaṃ māhendramaṇḍalaṃ tanmadhye ardhacandrākṛtiṃ śvetaṃ bindunā saha vakārabījānvitaṃ vāruṇaṃ (maṇḍalaṃ) dhyātvā, tanmadhye praṇavaveṣṭitaṃ suvarṇābham ādibījaṃ smṛtvā, prajvalitajyotīrūpam eva bhaktyā sakalaṃ saṃkalpya devībhūṣaṇāyudhais saha pariṣadgaṇais saha kalyāṇaguṇanidhiṃ pūrvavad dhyāyet | etat saguṇadhyānam uttamam | sarvasiddhipradaṃ sarvatra prayoktavyam |</p>
+<p>hṛtpadmāntarākāśe vaiśvānaraśikhāmadhye agni(arka)maṇḍalaṃ pūrvavad dhyātvā, tanmadhye paraṃ jyotir eva sakalaṃ saṃkalpya, devībhūṣaṇāyudhaiḥ pariṣadgaṇais saha vṛtaṃ yajñamūrttiṃ pūrvavad dhyāyet | agnihotrādihomaḥ tadapi saguṇadhyānam | hṛtpadme vaiśvānaraśikhāmadhye arkamaṃḍalaṃ pūrvavat dhyātvā, padmamadhye paraṃ jyotir eva sakalaṃ saṃkalpya taruṇādityasaṃkāśaṃ viṣṇuṃ pūrvavad dhyāyet | etat saguṇadhyānaṃ sarvatra prayoktavyam sarvasiddhipradam | hṛdayakamalāntarākāśe vaiśvānaraśikhāmadhye somamaṇḍalaṃ pūrvavad dhyātvā tanmadhye paraṃ jyotir eva sakalaṃ saṃkalpya,</p>
+<pb n="519"/>
+<lg><l>śuddhasphaṭikasaṃkāśaṃ nārāyaṇamūrttiṃ dhyāyet | saguṇadhyānaṃ sarvasiddhipradaṃ sarvatra prayoktavyam |</l></lg>
+<p>evaṃ saguṇadhyānaṃ caturvidhaṃ bhavati | etāni vaidikadhyānamārgāṇi anyāny avaidikāni sarvāṇi jaghanyāni | taiḥ ṣaḍbhiḥ prakāraiḥ bhagavantaṃ nārāyaṇaṃ nityam abhyaset | sarvaṃ samādhinā paśyatīti vijñāyate |</p>
+<trailer>iti śrīvaikhānase marīciprokte vimānārcanākalpe dhyānabhedavidhiḥ nāma ekonaśatatamaḥ paṭalaḥ || 99 ||</trailer>
+</div>
+<div>
+<head>(mātṛkāntare 94)</head>
+<head>(atha śatatamaḥ paṭalaḥ)</head>
+<head>(sāmādhisvarūpam-tatphalam)</head>
+<p>athātaḥ samādhiṃ vakṣye - jīvātmaparamātmano samāvasthā samādhiḥ | yathā anuṣṇopalam ādityadarśanād uṣṇatvam āśritam iva (tathā) parāmātmadarśanāt pratyagātmā nityaśuddhabuddhamuktasvabhāva(ka)paramānandamayatvaṃ prāpya, paramātmānaṃ nārāyaṇaṃ sadā paśyaty anubhavaty eva | aṣṭāṅgayogamārgeṇa nityam aṇimādyaiśvaryaṃ ca prāpneti | jīvanmukto bhavet |</p>
+<p>(dehatyāgaprakāraḥ)</p>
+<p>atha cāntyakāle sarvadvārāṇi saṃyamya, prāṇam apānena saṃyojya, śodhayitvā, sarveṣu nāḍīmārgeṣu nirudhya</p>
+<pb n="520"/>
+<p>haṃseti suṣumnayā cordhvaṃ gatvā, hṛdayāmbhoje prāṇam āropya tadantarākāśe pare jyotiṣi manovṛttiṃ susaṃyamya, paramātmānaṃ paśyan bhruvor madhye prāṇam āropya, praṇavākṣareṇa sabindunādena [samudghāṭayati] samutthā(pya)payitvā, prāṇam utsṛjati | prāṇena saha sarvam ātmani pralīyate | tadā paramātmanā saha vaikuṇṭham avapnoti |</p>
+<p>(granthopasaṃhāraḥ)</p>
+<p>ityevaṃ saṃsārasamudrottaraṇopāyasādhanaṃ jñānayogaṃ ca brahmaṇā purā mama praṇītam | tad eva yuṣmākaṃ mayā coktaṃ | jñānopadeśaṃ guruśiṣyamārgeṇa jñātvā, paścāt paramātmānaṃ sadā paśyet |</p>
+<p>evaṃ sadā dhyātum aśakyatvāt, pratimādiṣu pañcamūrtināmabhedaiḥ samāvāhya abhyarcayet | etat samūrtārcanam | sarvasiddhipradatvāt gṛhe devāyatane vā samūrtārcanam eva kārayet | anyathā na paraṃ padam āpnoti | tasmāt śruticoditaṃ param aguhyam etat jñānayogaṃ ca jñātvā samācared ity āha marīciḥ |</p>
+<trailer>iti śrīvaikhānase marīciprokte vimānārcanākalpe ayutagranthasaṃhitāyāṃ samādhibhedonāma śatatamaḥ paṭalaḥ 100 ||</trailer>
+<trailer>(mātṛkāntare 96 pa0)</trailer>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__astangayoganirupana" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Aṣṭāṅgayoganirūpaṇa</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Original input of the e-text, for the Haṭha Yoga Project.</resp><name>Ramya Rajagopal</name></respStmt>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00005).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00005 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by Ramya Rajagopal.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Vaiṣṇava General.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>The anonymous “Exposition of the eight subcomponents of yoga” (<hi rend="italic">Aṣṭāṅgayoganirūpaṇa</hi>) is of unknown provenance. Most likely, it is a work of North Indian origin, produced within the Rāmānandī Saṃpradāya by the branch of the lineage that recognizes the authority of the Śrīvaiṣṇava teacher Rāmānuja. Patterned after the tradition of the <hi rend="italic">Yogayājñavalkya</hi> (from which it draws some of its innovations, right down to its opening verses having the female sage Gārgī as the teacher who relates the teaching), “The Exposition” exemplifies three of the defining trends within the wider world of yogic textuality during the early modern period. First, it discards the original philosophical perspective of Patañjalian Yoga, an uncompromising dualism rooted in Sāṃkhya philosophy in which Prakṛti and Puruṣa are entirely unrelated in nature, and replaces it with a modified variety of Vedānta. Second, it treats <hi rend="italic">aṣṭāṅga</hi> yoga as inseparable from Kuṇḍalinī yoga. Finally, the text represents Kuṇḍalinī yoga and its subtle body technologies as entirely unrelated to the traditions of the Śākta tantras.</p><p>Gārgī begins by relating the story of how in the past some sages on the banks of the Ganges inquired of Skanda regarding the attainment of <hi rend="italic">aṣṭāṅgayoga</hi>, a teaching that is framed as being for the benefit of “the believers” (<hi rend="italic">āstikya</hi>), and which he received from the sage Vyāsa. This teaching, labeled “<hi rend="italic">brahmavidyā</hi>,” incorporates direct textual citations from Upaniṣadic texts. For example, “<hi rend="italic">dve brahmaṇī veditavye paraṃ cāparameva ca</hi>” (v. 13) is from <hi rend="italic">Maitrī Upaniṣad</hi> 6.22. The text also incorporates close paraphrasing, as when it draws from the fifteenth chapter of the <hi rend="italic">Bhagavad Gītā</hi> (15.16-18). The main teaching conveyed is that Brahman is twofold, consisting of the higher and lower, which correspond to the imperishable and the perishable. The perishable is everything in this world. The individual soul, which is of the nature of the non-supreme Brahman, is how Brahman manifests in his aspect as the self or essence of all beings. In his supreme form, he is Puruṣottama. These teachings from the Upaniṣads and the <hi rend="italic">Gītā</hi> are then emended, revealing that Puruṣottama is really Rāma.</p><p>To know this Rāma, one must practice the <hi rend="italic">aṣṭāṅgayoga</hi>, a category whose contents are roughly derived from Patañjali. For example, <hi rend="italic">niyama</hi> now simply means <hi rend="italic">svādhyāya</hi>. When it comes to the philosophically charged concepts, the adoption of a new perspective demands shifts in epistemology and ontology. This is perhaps clearest when it comes to our text’s understanding of <hi rend="italic">dhyāna</hi> and <hi rend="italic">samādhi</hi>. <hi rend="italic">Dhyāna</hi>, which our text explains by incorporating Rāmānuja’s gloss of the term in his <hi rend="italic">Śrībhāṣya</hi> as an uninterrupted stream of cognition like a flow of oil (<hi rend="italic">tailadhārāvadacchinnajñānasantānalakṣaṇam</hi>), still suggests one-pointed, focused concentration. But the function of this mental concentration has been filtered through Vedāntic understandings. Initially, such concentration reveals the distinction between the knower and the known. But, gradually, this perception dissolves. As knower, known, and intellect cease to be differentiated and the nature of the conscious self as supreme bliss begins to become apparent, the yogī is said to enter into <hi rend="italic">samādhi</hi>. This demands a daily practice, which is to be done in the evening.</p><p>The last three pages of the text (37-39) teach a series of practices, all of which are to be accomplished while the body, head, and neck are kept erect and the eyes are fixed ‘at the top of the nose’—presumably between the brows. The yogī brings his breath into one of three channels and retains it. Once the sleeping <hi rend="italic">kuṇḍalī</hi> is awakened, he draws it into the <hi rend="italic">suṣumnā</hi>. At this point, he has a variety of options. He can leave his body through the <hi rend="italic">brahmarandhra</hi> and with Rāma’s blessing enter into the light. Or, using the fire in the belly, he can enter the heart to worship Kṛṣṇa. Or he can concentrate on the goddess Śrī, who dwells between the brows in the form of a spot of light the size of a grain of rice. It is through practices such as these that the yogī can extend his life or develop an adamantine body.</p><p>An interesting feature of the text, again speaking to its likely origin in Rāmānandī circles, is its repeated reinforcement of the devotional dimension of these practices, all of which are dependent upon Rāma’s grace, a perspective the yogī must cultivate if he wishes to be successful.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Aṣṭāṅgayoganirūpaṇa</title>. Muktabodha Digital Library, catalogue number Y00005. <note>File “Y00005 - aSTAGgayoganirUpaNa.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Manuscript: The Adyar Library and Research Centre. Ms. No. TR470. See pages 293–294 in: K. Parameswara Aithal, T. H. Visvanathan and A. A. Ramanathan (Eds.), "Descriptive Catalogue of Sanskrit Manuscripts in the Adyar Library: Vol. 8 (Sāṃkhya, Yoga, Vaiśeṣika and Nyāya)". Adyar: The Adyar Library and Research Centre, 1972.</bibl>
+<bibl><note>Type of source: manuscript.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00005, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 7 page or folio breaks (pb) and 0 notes; 51 verse groups (100 lines), 2 paragraphs, 0 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="astangayoganirupana" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="33"/>
+<p>gārya uvāca</p>
+<lg><l>purā tu jāhnavītīre maharṣigaṇasaṃvṛtam |</l><l>sanatkumāram āsīnaṃ dvādaśādityatejasam ||</l></lg>
+<lg><l>apṛcchan yogino bhaktyā yoginām arthasiddhaye |</l><l>sanatkumāra bhagavan sarvajño 'si viśeṣataḥ ||</l></lg>
+<lg><l>āstikyasiddhaye nṝṇāṃ kṣipradharmārthasādhanam |</l><l>sarvāsāṃ sārabhūtā kā vidyānāṃ kāmadā tathā ||</l></lg>
+<lg><l>aṣṭāṅgayogasiddhir hi gīyate surasaṃsadi ||</l></lg>
+<lg><l>kṛpayā sarvatattvajña premṇā muniṣu sattama |</l></lg>
+<p>sanatkumāra uvāca</p>
+<pb n="34"/>
+<lg><l>sādhu pṛṣṭaṃ mahābhāga sarvalokahitāya hi |</l><l>smārito'smi mune śānta sāṃprataṃ vacanena te ||</l></lg>
+<lg><l>kathayiṣyāmi tatsiddhiṃ śruṇutaikāgramānasāḥ |</l><l>amumevādhikṛtyārthaṃ purā nārāyaṇātmakam ||</l></lg>
+<lg><l>apṛcchaṃ muniśārdūlaṃ vyāsaṃ vedavidāṃ varam |</l><l>nāradoktaṃ purā tattu bhṛguṇātha prakīrtitam ||</l></lg>
+<lg><l>tato vyāsena kathitaṃ kṛpayā tena yoginā |</l><l>evaṃ paraṃparāprāptamaṣṭāṃgaṃ yogamuttamam ||</l></lg>
+<lg><l>kathayiṣyāmi sarveṣāṃ hitāyārtiprabhaṃjakam |</l><l>āstikyasiddhidaṃ loke bhuktimuktipradāyakam ||</l></lg>
+<lg><l>brahmavidyā karagatā yeneyaṃ saṃprakīrtitā |</l><l>dustaraṃ bhavavārāśiṃ tartumeṣā gatiḥ parā ||</l></lg>
+<lg><l>sarvāsāmapi vidyānāṃ sārabhūteyamīritā |</l><l>brahmaviṣṇumahādevamahendrādimahātmabhiḥ ||</l></lg>
+<lg><l>mānitā copadiṣṭā ca paravidyāphalapradā |</l><l>ādāviṣṭārthasidhyarthaviniyogādikaḥ kramaḥ ||</l></lg>
+<pb n="35"/>
+<lg><l>tato jñānātmikāceṣṭiravyayā siddhidā matā |</l><l>dve brahmaṇī veditavye paraṃ cāparameva ca ||</l></lg>
+<lg><l>aparaṃ brahmajīvastu kṣarākṣaravibhedavān |</l><l>kṣarastu sarvabhūtaṃ syāt kūṭastho hyakṣaraḥ smṛtaḥ ||</l></lg>
+<lg><l>paraṃ brahma tu sarvātmā paramātmā prakīrtitaḥ |</l><l>bibharti sarvalokāṃśca praviśyāntarniyacchati ||</l></lg>
+<lg><l>īśvaro yo'vyayo nityaḥ sa eva puruṣottamaḥ |</l><l>atītaḥ kṣaramatyarthamakṣaraṃ ca paraḥ pumān ||</l></lg>
+<lg><l>yasmāt tasmāttu vikhyāto loke'sau puruṣottamaḥ |</l><l>iti yo vetti puruṣamasaṃmūḍhaḥ parārthavit ||</l></lg>
+<lg><l>sa sarvavit bhajedenaṃ ramānāthaṃ samādhinā |</l><l>yastu vedavidāṃ śreṣṭho yogamārabhya buddhimān ||</l></lg>
+<lg><l>yamaṃ ca niyamaṃ caiva pīṭhabhedāṃs tathaiva ca |</l><l>prāṇāyāmāṃś ca vividhān pratyāhāraṃ ca sādhayet ||</l></lg>
+<lg><l>dhāraṇaṃ dhyānabhedāṃś ca sa samādhiṃ prasādhayet |</l><l>yamādidhyānaparyantāḥ samādheḥ siddhihetavaḥ ||</l></lg>
+<pb n="36"/>
+<lg><l>samādhiḥ svāṃgasahitas tv aṣṭāṃgo yoga ucyate |</l><l>svādhyāyo niyamaḥ proktaḥ svastikādy āsanaṃ viduḥ ||</l></lg>
+<lg><l>recakaḥ pūrakaś cāpi kuṃbhakaś ceti viśrutaḥ |</l><l>prāṇāyāmas tridhā proktaḥ pratyāhāraḥ sa kathyate ||</l></lg>
+<lg><l>cittopasaṃhṛtiryā tu viṣayebhyaśca yoginaḥ |</l><l>kuryād dhi pratyahaṃ yogam etāvad iti niścayaḥ ||</l></lg>
+<lg><l>niṣiddhācārataḥ puṃso nivṛttir yama ucyate |</l><l>ātmany evātra manasaḥ sthāpanaṃ dhāraṇaṃ smṛtam ||</l></lg>
+<lg><l>tailadhārāvadacchinnajñānasantānalakṣaṇam |</l><l>dhyānaṃ syādātmavijñānaṃ jñātajñeyabhidātmakam ||</l></lg>
+<lg><l>jñātur jñeyasya buddheś ca bhedajñānaṃ yadā nahi |</l><l>paramānandajanane parānande cidātmani ||</l></lg>
+<lg><l>mano yadā mahāyogaṃ samādhir gīyate tadā |</l><l>evam abhyasya medhāvī paṃcakālaparāyaṇaḥ ||</l></lg>
+<lg><l>tattatkālavidhānoktam ācāraṃ ca samācaret |</l><l>sāyaṃkāle pratidinaṃ yogaṃ kuryād vicakṣaṇaḥ ||</l></lg>
+<pb n="37"/>
+<lg><l>viviktadeśe kīṭādisarvabādhāvivarjite |</l><l>mṛdvāsane sukhāsīnaḥ svastikādyāsane tathā ||</l></lg>
+<lg><l>ṛjukāyaśirogrīvo nāsāgranyastalocanaḥ |</l><l>iḍayā vāyum ākṛṣya kuṃbhayec ca śanaiḥ śanaiḥ ||</l></lg>
+<lg><l>udbodhya kuṇḍalīṃ suptāṃ suṣumnāyāṃ praveśayet |</l><l>yadā tu yogino dehe jihāsā vartate tadā ||</l></lg>
+<lg><l>om ity uccārayed yāgī ramānātham anusmaran |</l><l>brahmaraṃdhrād vinirgacchan praviśed arcirākṛtim ||</l></lg>
+<lg><l>arcirādikamārgeṇa praviśya paramaṃ padam |</l><l>sāyujyaṃ parameśasya labdhvānandī bhavec ciram ||</l></lg>
+<lg><l>yadi syātparameśasya kaiṃkaryaṃ dhīrbalīyasī |</l><l>tadā yogaṃ sthiraḥ kuryād upadeśāt guroḥ svayam ||</l></lg>
+<lg><l>pūrvoktenaiva mārgeṇa yogaṃ kuryādvicakṣaṇaḥ |</l><l>iḍayā vāyumākṛṣya suṣumnāyāṃ praveśayet ||</l></lg>
+<lg><l>arciṣā saha koṣṭhāgneḥ praviśet hṛdayāṃbujam |</l><l>tatrasthaṃ keśavaṃ budhvā śaṃkhacakragadādharam ||</l></lg>
+<pb n="38"/>
+<lg><l>ājñāsthānamatītyaiva bhrūmadhyaṃ praviśetsudhīḥ |</l><l>nīvāraśūkavatsūkṣmaṃ tatra paśyet śriyaḥ patim ||</l></lg>
+<lg><l>sahasrapatrakamalamadhyasthaṃ candramaṇḍalam |</l><l>tatra paśyedramādhīśaṃ surādhīśaṃ sudhātmakam ||</l></lg>
+<lg><l>tatsaṃkalpāt candrabimbāt sravatpīyūṣabindunā |</l><l>antar bahis tathā vyāptaṃ svasya dehaṃ vicintayet ||</l></lg>
+<lg><l>suṣumnāyās tathā mārgād avaruddhya śanaiḥ śanaiḥ |</l><l>prāṇādīn sthāpayed vāyau tattatsthāneṣu pūrvavat ||</l></lg>
+<lg><l>evaṃ ca pratyahaṃ kurvan sandhyāmadhyamarātriṣu |</l><l>vinā hastena kurvīta vāyordhāraṇamātmani ||</l></lg>
+<lg><l>śārīrādadhikaṃ vāyuṃ dvādaśāṃgulamānakam |</l><l>śarīreṇa samaṃ kuryānnyūnaṃ vā vāyumātmani ||</l></lg>
+<lg><l>evam abhyāsayogena vajrakāyo bhaven naraḥ |</l><l>kālamṛtyū vinirjitya jīved ācandratārakam ||</l></lg>
+<lg><l>śarīradhāraṇaṃ bhogo jñānaṃ sāmarthyameva ca |</l><l>kṣetraṃ grahaṃ dhanaṃ dhānyaṃ yaccānyadupakalpitam ||</l></lg>
+<pb n="39"/>
+<lg><l>tatsarvaṃ tu ramānāthasvādhīnaṃ kalayet sudhīḥ |</l><l>puṇyakṛtsukham āpnoti dhruvam ity eva buddhimān ||</l></lg>
+<lg><l>cintayet satataṃ yogī citte viṣṇuṃ parāt param |</l><l>dharmaśāstraṃ sadā paśyet guruśuśrūṣaṇe rataḥ ||</l></lg>
+<lg><l>grahasthaḥ sveṣu dāreṣu ramed yogī jitendriyaḥ |</l><l>sādhūn eva sadā yogī pṛcched vai hitamātmanaḥ ||</l></lg>
+<lg><l>vicārayec ca vedārthān sadā vedāntam abhyaset |</l><l>bahuneha kim uktena vihitaṃ naiva saṃtyajet ||</l></lg>
+<lg><l>niṣiddhaṃ nānutiṣṭhed dhi sāro'yaṃ dharmasaṃgrahaḥ |</l><l>parāvarāṇāṃ bhūtānāmantaryāmini śārṅgiṇi ||</l></lg>
+<lg><l>mano vinyasya kāleṣu yogadhyānaparāyaṇaḥ |</l><l>sarvān kāmān avāpnoti yogeśakṛpayā budhaḥ ||</l></lg>
+<trailer>ity aṣṭāṃgayoganirūpaṇam ||</trailer>
+</div>
+</body>
+</text>
+</TEI>

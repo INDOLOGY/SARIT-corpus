@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:id="sarit__yogavisaya" xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="en">
+<fileDesc>
+<titleStmt>
+<title type="main">Yogaviṣaya</title>
+<title type="sub">A SARIT edition</title>
+<respStmt><resp>Publication of the e-text in the Muktabodha Digital Library (catalogue number Y00041).</resp><orgName>Muktabodha Indological Research Institute</orgName></respStmt>
+<respStmt><resp>Conversion of the Muktabodha e-text to TEI for SARIT (automated conversion with Claude Code, 2026).</resp><persName>Dominik Wujastyk</persName></respStmt>
+</titleStmt>
+<publicationStmt>
+<authority>SARIT: Search and Retrieval of Indic Texts</authority>
+<availability status="restricted">
+<p>The source e-text is published in the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>) by the Muktabodha Indological Research Institute, with the following licence statement:</p>
+<p>“Use of this material (e-texts, metadata, descriptions, and curation, including the Curator's Overviews) is covered by Creative Commons license BY-NC 4.0. ... You must give appropriate credit to Muktabodha Indological Research Institute in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. ... The non-commercial terms above also apply to training AI or machine-learning models on E-Text material.”</p>
+<licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<p>This TEI version is distributed by <ref target="http://sarit.indology.info">SARIT</ref> under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</p>
+<p>Under this licence, you are free <list><item>to Share — to copy and redistribute the material in any medium or format</item><item>to Adapt — to remix, transform, and build upon the material</item></list></p>
+<p>Under the following conditions: <list><item>Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Credit is due to the Muktabodha Indological Research Institute, to the Haṭha Yoga Project, and to SARIT.</item><item>NonCommercial — You may not use the material for commercial purposes.</item><item>ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.</item></list></p>
+<p>More information and fuller details of this license are given on the Creative Commons website.</p>
+<p>SARIT assumes no responsibility for unauthorised use that infringes the rights of any copyright owners, known or unknown.</p>
+</licence>
+</availability>
+<date>2026</date>
+</publicationStmt>
+<notesStmt>
+<note>TEI conversion of the e-text Y00041 of the Muktabodha Digital Library (<ref target="https://muktabodha-digital-library.org/">https://muktabodha-digital-library.org/</ref>). The library's catalogue record says: “From the Haṭha Yoga Project, original input by James Mallinson, EFEO, Pondicherry, August 12, 2002.
+
+Attributed to Mīnanātha in Mallik's edition.” The file was taken from the library's data repository (<ref target="https://github.com/muktabodha-v2/muktalib-v2-data">https://github.com/muktabodha-v2/muktalib-v2-data</ref>, commit 1948eab17595, of 2026-12-11; the library gives the date of its data as 2026-12-03) on 2026-12-20.</note>
+<note>Traditions, according to the Muktabodha catalogue: Yoga, Kaula General.</note>
+<note><p>Curator’s overview, from the Muktabodha Digital Library:</p><p>Based on a manuscript of unknown provenance preserved in the collection of the Government Oriental Manuscript Library at Madras, this text, tentatively entitled “Yoga Subject Matter” (<hi rend="italic">Yogaviṣaya</hi>), was first published by Dr. Kalyani Mallik in her pioneering 1954 compendium <hi rend="italic">Siddhasiddhānta Paddhati and Other Works of the Natha Yogis</hi>. Beyond its contribution to early studies of Nātha traditions, the provenance of the work, and therefore its historical significance, remains uncertain. The text itself claims to be authored by Mīnanātha, the Lord of Yogīs. In what is surely a reference to the frequently retold narrative in which Matsyendranātha receives the transmission of the scriptures by overhearing a private conversation between the god and goddess, the author identifies himself as the son or disciple (<hi rend="italic">putra</hi>) of Umā and Śaṅkara. Apart from this detail, however, and several initial references to Kula and Akula teachings, the work basically offers a bare catalog of the <hi rend="italic">cakra</hi>s, channels, and winds, and their modes of operation. Initially (vv. 8–12), the focus is on what the text calls the sixfold Kaula <hi rend="italic">cakra</hi>s (<hi rend="italic">kaulāni ṣaṭ cakrāṇi</hi>) and three channels, their place within the body, the number of petals within each lotus, and their corresponding syllables. Then (vv. 13–18) the text outlines the ten varieties of <hi rend="italic">prāṇa</hi> and the correlation of the parts of <hi rend="italic">oṃ</hi> with the three knots within the subtle body. What follows next is an extremely terse treatment of the performance of various deliberate physical contractions that close and manipulate different channels, through actions such as contracting the throat and blocking the nine gates to the body. Verses 25–27 hint at an internalized visualization and liturgical worship of the deity in the form of consciousness, and 28–29 teach the <hi rend="italic">ajapa japa</hi> of the <hi rend="italic">so 'haṃ</hi> mantra. The text concludes with an encoded discussion of esoteric practices that draws upon the idiom of earlier Śākta accounts of congress with <hi rend="italic">yoginī</hi>s.</p></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<head>Electronic source</head>
+<bibl><title>Yogaviṣaya</title>. Muktabodha Digital Library, catalogue number Y00041. <note>File “Y00041 - yogaviSaya.txt” of the library's data repository, folder content/txt_IAST. A copy is kept in the folder originals of HathaYogaProjectCorpus, together with the HTML file served by the library, its catalogue record and its curator’s overview.</note></bibl>
+</listBibl>
+<listBibl>
+<head>Source of the e-text, according to the Muktabodha catalogue</head>
+<bibl>Edition: Kalyani Mallik (Ed.), "Siddha-Siddhānta-Paddhati and Other Works of the Nātha Yogīs". Poona: Poona Oriental Book House, 1954. Edited from Government Oriental Manuscripts Library, Madras (obtained from Tirupati), Ms. No. D. 4367, 60 granthas, 4 pages.</bibl>
+<bibl><note>Type of source: printed edition.</note></bibl>
+</listBibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<editorialDecl>
+<p>The source is the plain-text IAST version of the e-text in the Muktabodha data repository. It was converted to TEI by a script. The wording, transliteration, punctuation, daṇḍas, verse numbers and editorial brackets of the source are kept unchanged; the text was only normalised to Unicode NFC.</p>
+<p>The source marks page and folio numbers of the printed edition or manuscript as &lt;&lt;(p.12)&gt;&gt; or &lt;&lt;(f.191b)&gt;&gt;; these are encoded as <gi>pb</gi> with the number in the n attribute. Other remarks in double angle brackets (readings of the edition or manuscript, identifications of quotations) are encoded as <gi>note</gi>.</p>
+<segmentation>
+<p>The source separates verses and paragraphs by blank lines. Each such block was classified mechanically. A block of short lines ending in a daṇḍa or double daṇḍa is encoded as a verse (<gi>lg</gi>, with one <gi>l</gi> for each line of the source); a verse number found between the final double daṇḍas is copied to the n attribute of <gi>lg</gi> and also left in the text. Other blocks are encoded as <gi>p</gi>, with <gi>lb</gi> where the source has a line break. A block beginning with iti that contains a word such as paṭala, adhyāya or samāpta, or that ends the text, is taken as a colophon (<gi>trailer</gi>) and closes a division (<gi>div</gi>); short single lines at the start of a division are taken as headings (<gi>head</gi>). This structure is a first approximation and needs checking against the source edition.</p>
+</segmentation>
+</editorialDecl>
+</encodingDesc>
+<revisionDesc>
+<change when="2026-12-20" who="Dominik Wujastyk">
+<list>
+<item>Downloaded the e-text Y00041, with its catalogue record, curator’s overview and HTML version, from the data repository of the Muktabodha Digital Library (commit 1948eab17595) on 2026-12-20.</item>
+<item>Converted the plain-text IAST version to TEI by script (automated conversion with Claude Code). Created the TEI header on the model of the SARIT header template, from the Muktabodha catalogue record; licence set to CC BY-NC-SA 4.0.</item>
+<item>Encoded 3 page or folio breaks (pb) and 3 notes; 33 verse groups (68 lines), 0 paragraphs, 1 headings, 1 colophons (trailer), in 1 divisions.</item>
+<item>Checked the text mechanically against the source: apart from white space and the page markers, the letters of the TEI text are identical, in order, to those of the source. Validated the file against schemas/sarit.rng with Jing.</item>
+<item>Placed the file in the folder HathaYogaProjectCorpus of the SARIT-corpus repository.</item>
+</list>
+</change>
+</revisionDesc>
+</teiHeader>
+<text xml:id="yogavisaya" xml:lang="sa-Latn">
+<body>
+<div>
+<pb n="45"/>
+<head>|| yogaviṣayaḥ ||</head>
+<lg n="1"><l>guruś ca guruputraś ca ye cānye gurubāndhavāḥ |</l><l>anyeṣāṃ ca kramāj jyeṣṭhās teṣāṃ pādau namāmy aham || 1 || <note>[ed. jyeṣṭās]</note></l></lg>
+<lg n="2"><l>yādṛśī bhāvanātītaṃ taṃ guruṃ praṇamāmy aham |</l><l>bhrāntaś ca bhramate loko nirbhrāntaḥ kṛtaniścayaḥ || 2 ||</l></lg>
+<lg n="3"><l>tasya sidhyanti puruṣā ādināthe vyavasthitāḥ |</l><l>kulajātisamāyuktaḥ sucaritraguṇānvitaḥ || 3 ||</l></lg>
+<lg n="4"><l>gurubhaktiyuto dhīmān sa śiṣya iti kathyate |</l><l>ākulenādināthena kejāpūpīnavāsinā || 4 ||</l></lg>
+<lg n="5"><l>kṛpayaiva paraṃ tattvaṃ mīnanātho 'pi bodhataḥ |</l><l>mīnanātho 'pi sacchiṣyaṃ pratyuvāca samāhitaḥ || 5 ||</l></lg>
+<lg n="6"><l>tvaṃ gurus tvañ ca śiṣyaś ca śiṣyasya ca guror api |</l><l>nānayor api bhedo 'tra samasiddhiḥ prajāyate || 6 ||</l></lg>
+<lg n="7"><l>umāśaṅkaraputro 'haṃ mīnanātho munīśvaraḥ |</l><l>kathayāmi paraṃ tattvaṃ kulākulavibodhakam || 7 ||</l></lg>
+<lg n="8"><l>ādhāraḥ svādhiṣṭhānañ ca maṇipūram anāhatam |</l><l>viśuddhir ājñā kaulāni ṣaṭ cakrāṇi śubhāni ca || 8 ||</l></lg>
+<lg n="9"><l>ādhāraś ca gude tasthau svādhiṣṭhānañ ca liṅgake |</l><l>maṇipūraṃ nābhigataṃ hṛdaye cāpy anāhatam || 9 ||</l></lg>
+<lg n="10"><l>viśuddhiḥ kaṇṭhadeśe ca ājñā cakraṃ bhruvor mukham |</l><l>cakrabhedam iti jñātvā cakrātītaṃ nirañjanam || 10 ||</l></lg>
+<lg n="11"><l>iḍā vahati vāme ca piṅgalā vahati dakṣiṇe |</l><l>iḍāpiṅgalayor madhye suṣumnā sukharūpiṇī || 11 ||</l></lg>
+<pb n="46"/>
+<lg n="12"><l>ādhāre liṅganābhau hṛdayasarasije tālumūle lalāṭe</l><l>dve patre ṣoḍaśāre dvidaśadaśadale dvādaśārdhe catuṣke |</l><l>nāsānte bālamadhye ḍaphakaṭhasahite kaṇṭhadeśe svarāṇām</l><l>haṃ kṣaṃ tattvārthayuktaṃ sakaladalagataṃ varṇarūpaṃ namāmi || 12 ||</l></lg>
+<lg n="13"><l>prāṇo 'pānaḥ samānaś ca udāno vyāna eva ca |</l><l>pañcakarmendriyayuktāḥ kriyāśaktisamudyatāḥ || 13 ||</l></lg>
+<lg n="14"><l>nāgaḥ kūrmaś ca kṛkaro devadatto dhanañjayaḥ |</l><l>pañcajñānendriyair yuktāḥ buddhiśaktisamanvitāḥ || 14 ||</l></lg>
+<lg n="15"><l>pāvakaś śaktimadhyastho nābhicakre raviḥ sthitaḥ |</l><l>bandhamudrā kṛtās sarve nāsāgre tu sulocanam || 15 ||</l></lg>
+<lg n="16"><l>akāro vahnideśe ca ukāro hṛdi saṃsthitaḥ |</l><l>makāraś ca bhruvor madhye vacanāc ca nibodhayet || 16 || <note>[ed. caḥ]</note></l></lg>
+<lg n="17"><l>brahmagranthir adhaṣkāre viṣṇugranthir hṛdi sthitaḥ |</l><l>rudragranthir bhruvor madhye vimucyante trayas tathā || 17 ||</l></lg>
+<lg n="18"><l>akāro brahma ity āhuḥ ukāro viṣṇur ucyate |</l><l>makāre ca śivaṃ sākṣācchānteśśāntataraṃ param || 18 ||</l></lg>
+<lg n="19"><l>kaṇṭhasaṃkocanaṃ kṛtvā dve nāḍyau stambhayed dṛḍham |</l><l>rasanāpīḍyamānās tu ṣoḍaśaś cordhvagāminī || 19 ||</l></lg>
+<lg n="20"><l>trikūṭaṃ trihaṭhā caiva golhāṭaṃ śikharaṃ tathā |</l><l>triśikhaṃ vajram oṅkāram ūrdhvanākhaṃ bhruvor mukham || 20 ||</l></lg>
+<lg n="21"><l>ākuñcayed raviñ caiva paścān nāḍī pravartate |</l><l>bhede trihaṭhasaṃghaṭṭam ubhayoś śaśidarśanam || 21 ||</l></lg>
+<lg n="22"><l>praṇavā gudanālā ca nālinī sarpiṇī tathā |</l><l>vaṅkanāli kṣayā śaurī kuṇḍalī kuṇḍalāḥ smṛtāḥ || 22 ||</l></lg>
+<pb n="47"/>
+<lg n="23"><l>kuṇḍalīṃ (lī) cālayet prāṇo (ṇān) bhedite śaśimaṇḍale |</l><l>sidhyanti vajragumbhāni nava dvārāṇi bandhayet || 23 ||</l></lg>
+<lg n="24"><l>sumanaḥ pāvanārūḍhaḥ sa gāḍhaṃ nirguṇas tathā |</l><l>brahmasthānaninādena śaṃkhiny amṛtavarṣiṇī || 24 ||</l></lg>
+<lg n="25"><l>ṣaṭcakramaṇḍaloddhāraṃ jñānadīpaṃ prakāśayet |</l><l>sarveṣāṃ snāpanaṃ dehe kriyate devatārcanam || 25 ||</l></lg>
+<lg n="26"><l>candrāmṛtena cidrūpam īśvaraṃ snāpya bhaktitaḥ |</l><l>manaḥpuṣpaṃ tathā deyam arcayet paramaṃ śivam || 26 ||</l></lg>
+<lg n="27"><l>ātmarūpaṃ tam ālokya jñānarūpaṃ nirāmayam |</l><l>dṛśyate deharūpeṇa sarvavyāpī nirañjanaḥ || 27 ||</l></lg>
+<lg n="28"><l>haṃsa haṃsa pade vākyaṃ prāṇināṃ deham āśritaḥ |</l><l>samprāṇāpānayor granthirūpe...ty abhidhīyate || 28 ||</l></lg>
+<lg n="29"><l>sahasram ekañ ca yutaṃ ṣaṭchataṃ caiva sarvadā |</l><l>uccārapadato haṃsaḥ so 'ham ity abhidhīyate || 29 ||</l></lg>
+<lg n="30"><l>pūrvabhāge matho liṅgaṃ śaṃkhinyāṃ caiva paścimam |</l><l>jyotirliṅgaṃ bhruvor madhye raktaśuklātmakaṃ śivam || 30 ||</l></lg>
+<lg n="31"><l>pūrvapaścimadigbhāge vajradaṇḍe vyavasthite |</l><l>dvau ṣaṣṭibhoginī sthānaṃ paścāl liṅgaṃ prakāśayet || 31 || <note>[ed. paśāl]</note></l></lg>
+<lg n="32"><l>śītāśītaṃ paraṃ sthānaṃ medomajjābhipūritam |</l><l>sravati brahmaṇaḥ sthānāt siñcate bhuvanatrayam || 32 ||</l></lg>
+<lg n="33"><l>sarvavyādhikriyākarma - vātapittasamanvitam |</l><l>daśāṣṭadoṣarahitaṃ mīnanāthena kathyate || 33 ||</l></lg>
+<trailer>|| iti matsyendranāthaviracitaṃ bhaktisaṃ(?) sampūrṇam ||</trailer>
+</div>
+</body>
+</text>
+</TEI>
