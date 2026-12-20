@@ -360,13 +360,12 @@
       '<a href="' + C.esc(C.readerUrl(t.id, h.seg)) + '" title="Read this passage in context">context</a>' +
       '<a href="' + C.esc(C.xmlUrl(t, h.line)) + '" title="Open the TEI source at this line on GitHub" target="_blank" rel="noopener">XML l.' + h.line + '</a>' +
       '<button type="button" class="linkish copy-cite" title="Copy a full citation">cite</button>' +
-      '<a href="' + C.esc(C.issueUrl(t, h, h.snippet)) + '" title="Report an error in this passage: opens a new issue on GitHub with the details filled in (needs a GitHub account)" target="_blank" rel="noopener">report error</a>' +
       '</span></div>' +
       '<div class="snip ' + cls + '">' + (h.pre ? '… ' : '') + C.renderText(h.snippet, h.hls, script, h.fmt) + (h.post ? ' …' : '') + '</div>' +
       '</article>';
   }
 
-  // Texts are listed in catalogue order (SARIT, Dharma, GRETIL, each by title) or by number of
+  // Texts are listed in catalogue order (SARIT, Dharma, HYP, GRETIL, each by title) or by number of
   // matching passages; passages within a text are always in the order of the text.
   function sortedGroups() {
     const g = Array.from(run.results.values()).filter(r => !r.error).map(r => ({ r, t: CAT.byId.get(r.text) }));

@@ -120,16 +120,17 @@ For every hit the site shows as much as the TEI markup provides:
   when a file marks more than one edition).
 * **XML l.** — a link to the exact line of the TEI file on GitHub.
 
-**report error** opens a new issue in the site's GitHub repository, with the
-text, file, line, reference and passage already filled in; describe the error
-and submit it. You need a GitHub account.
-
 **cite** copies a full citation to the clipboard, including the source edition
 named in the TEI header and the file's GitHub address. **Download results**
 saves all hits as a tab-separated file that opens in Excel or LibreOffice.
 **context** opens the passage in the reader, where you can page through the
 text, switch script and jump to a reference. The reader opens in the script
 chosen on the search page.
+
+In the reader, the passage you came to has a **report error** link. It opens a
+new issue in the site's GitHub repository, with the text, file, line, reference
+and passage already filled in; describe the error and submit it. You need a
+GitHub account.
 
 The search address in your browser's location bar records the query and all
 options, so it can be bookmarked or cited.

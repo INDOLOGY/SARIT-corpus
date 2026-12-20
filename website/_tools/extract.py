@@ -70,7 +70,9 @@ def fmt_merge(cur, rend):
 # div types that are not normally part of a citation number
 DIV_TYPES_NOT_CITED = {'upaparva', 'upaparvan', 'subparva', 'section-group', 'group'}
 # collections kept in sub-folders of the SARIT repository: (folder, collection name)
-SUBFOLDER_COLLECTIONS = [('UTDharmaCorpus', 'Dharma')]
+SUBFOLDER_COLLECTIONS = [('UTDharmaCorpus', 'Dharma'), ('HathaYogaProjectCorpus', 'HYP')]
+# collections whose TEI keeps the colours and bold of the source documents (@rend)
+FMT_COLLECTIONS = {'Dharma'}
 # order of the collections in the catalogue
 COLL_ORDER = ['SARIT'] + [c for _, c in SUBFOLDER_COLLECTIONS] + ['GRETIL']
 
@@ -659,7 +661,7 @@ def main():
             continue
         cfg = cfgall.get(base, {})
         meta = header_meta(root)
-        x = Extractor(root, cfg, fmt=coll in [c for _, c in SUBFOLDER_COLLECTIONS])
+        x = Extractor(root, cfg, fmt=coll in FMT_COLLECTIONS)
         try:
             segs = x.run()
         except RecursionError:
