@@ -1,7 +1,7 @@
 # Jekyll configuration for the SARIT corpus search site.
 # The site source lives in /website; the text data (website/data) is generated
 # by _tools/extract.py during the GitHub Actions build and is not committed.
-title: SARIT Corpus Search
+title: SARIT Corpora Search
 description: >-
   Search the SARIT, GRETIL, UT Dharmaśāstra TEI corpus and the Haṭha Yoga Project corpus of Sanskrit and other Indian-language
   texts in IAST or Devanagari, with scholarly references for every hit.
