@@ -366,7 +366,7 @@
       '</article>';
   }
 
-  // Texts are listed in catalogue order (SARIT, Dharma, GRETIL, each by title) or by number of
+  // Texts are listed in catalogue order (SARIT, Dharma, HYP, GRETIL, each by title) or by number of
   // matching passages; passages within a text are always in the order of the text.
   function sortedGroups() {
     const g = Array.from(run.results.values()).filter(r => !r.error).map(r => ({ r, t: CAT.byId.get(r.text) }));

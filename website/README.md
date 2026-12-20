@@ -1,6 +1,6 @@
 # SARIT corpus search site
 
-A Jekyll site that searches three collections of TEI files:
+A Jekyll site that searches four collections of TEI files:
 
 * the SARIT texts, in the root folder of this repository;
 * the Dharmaśāstra collection, in the folder `UTDharmaCorpus/` of this
@@ -8,6 +8,9 @@ A Jekyll site that searches three collections of TEI files:
   [Resource Library for Dharmaśāstra Studies](https://sites.utexas.edu/sanskrit/resources/dharmasastra/),
   created by Patrick Olivelle and Donald R. Davis, Jr. at the University of
   Texas at Austin. The site labels this collection "Dharma";
+* the Haṭha Yoga Project texts from the Muktabodha Digital Library, in the
+  folder `HathaYogaProjectCorpus/` of this repository. The site labels this
+  collection "HYP" (the search button reads "HYP Yoga corpus");
 * the GRETIL texts, in the separate repository
   [wujastyk/GRETIL-corpus](https://github.com/wujastyk/GRETIL-corpus).
 
