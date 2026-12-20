@@ -44,7 +44,10 @@
       '<div class="gutter">' + (firstRef ? '<span class="g-ref">' + C.esc(firstRef) + '</span>' : '') +
       (m[2] ? '<span class="g-loc">' + C.esc(C.locLabel(m[2])) + '</span>' : '') +
       '<span class="g-acts"><a href="' + C.esc(C.xmlUrl(t, m[3])) + '" target="_blank" rel="noopener" title="TEI source">XML l.' + m[3] + '</a>' +
-      '<button type="button" class="linkish cite-seg" title="Copy citation">cite</button></span></div>' +
+      '<button type="button" class="linkish cite-seg" title="Copy citation">cite</button></span>' +
+      (i === target ? '<a class="g-report" href="' + C.esc(C.issueUrl(t, { ref: firstRef, ctx: meta.ctx[m[0]], loc: m[2], line: m[3], kind }, text)) +
+        '" title="Report an error in this passage: opens a new issue on GitHub with the details filled in (needs a GitHub account)" target="_blank" rel="noopener">report error</a>' : '') +
+      '</div>' +
       '<div class="stext">' + html + '</div></div>';
   }
 
