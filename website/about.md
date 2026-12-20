@@ -82,4 +82,21 @@ source document, the date it was downloaded, its licence statement and the
 changes made in the conversion, including the normalisation of the
 transliteration to IAST.
 
+## Haṭha Yoga Project
+
+The Haṭha Yoga Project collection (shown as "HYP Yoga corpus" in the search
+options) contains the e-texts of the
+[Muktabodha Digital Library](https://muktabodha-digital-library.org/) whose
+catalogue records say "From the Haṭha Yoga Project", published there in
+December 2026 under catalogue numbers Y00005–Y00072. They include works such as
+the Dattātreyayogaśāstra, the Khecarīvidyā and the Gorakṣasaṃhitā.
+
+Muktabodha publishes these e-texts under CC BY-NC 4.0. The 20 TEI versions
+searched on this site were converted in December 2026 and are distributed under
+CC BY-NC-SA 4.0. They are kept in the
+[HathaYogaProjectCorpus](https://github.com/wujastyk/SARIT-corpus/tree/main/HathaYogaProjectCorpus)
+folder of the SARIT-corpus repository. The header of each file names the
+printed edition or manuscript the e-text was taken from, with a link to a scan
+at the Internet Archive where one was found.
+
 </div>
