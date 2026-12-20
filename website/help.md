@@ -62,6 +62,25 @@ and a Sanskrit passage with several English words may be left in roman.
   * `AND` and `OR` (in capitals, with spaces round them) combine patterns as
     below, e.g. `yat(ra|o) AND tat(ra|as)`.
 
+**Two words a few words apart.** To find *prāṇa* followed by *apāna* with at
+most three words in between, search in Regex mode for
+
+    prāṇ\S*(\s+\S+){0,3}\s+apān
+
+Read it as: `prāṇ\S*` is *prāṇ* and the rest of that word (*prāṇam*,
+*prāṇakarma* …); `(\s+\S+){0,3}` is between none and three further words,
+each a space followed by non-space characters; `\s+apān` is a space and then
+the word beginning *apān*. Change `3` to allow more or fewer words in between,
+or write `{1,3}` if there must be at least one. A daṇḍa standing between
+spaces counts as a word. To find the two words in either order, join the
+pattern and its reverse with `|`:
+
+    prāṇ\S*(\s+\S+){0,3}\s+apān|apān\S*(\s+\S+){0,3}\s+prāṇ
+
+The match must lie inside one passage (a verse, paragraph or note).
+`prāṇ AND apān`, by contrast, finds every passage that contains both, however
+far apart.
+
 ### AND, OR and wildcards
 
 In any mode you can combine search terms with `AND` or `OR`, written in
