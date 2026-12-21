@@ -146,6 +146,15 @@ saves all hits as a tab-separated file that opens in Excel or LibreOffice.
 text, switch script and jump to a reference. The reader opens in the script
 chosen on the search page.
 
+**Downloads.** On the **Texts** page (and at the top of the reader) each text has
+three downloads. **XML** is the TEI source file on GitHub. **TXT** is a plain-text
+version made from the TEI with an XSLT stylesheet when the site is built: a short
+header (title, author, source edition, licence) followed by the text, one verse line
+per line, with notes in [square brackets] and variant readings left out. **PDF** opens
+a clean page of the whole text, set for printing: choose script, references and notes,
+then **Print / Save as PDF** and pick “Save as PDF” as the printer. No PDF files are
+stored; your browser makes the PDF.
+
 In the reader, the passage you came to has a **report error** link. It opens a
 new issue in the site's GitHub repository, with the text, file, line, reference
 and passage already filled in; describe the error and submit it. You need a

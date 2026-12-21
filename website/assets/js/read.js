@@ -22,6 +22,7 @@
     if (t.gretilHeader) h += '<dt>GRETIL header</dt><dd>' + t.gretilHeader.map(C.esc).join('<br>') + '</dd>';
     if (t.resp) h += '<dt>Responsibility</dt><dd>' + t.resp.map(C.esc).join('<br>') + '</dd>';
     h += '<dt>File</dt><dd><a href="' + C.esc(C.xmlUrl(t)) + '">' + C.esc(t.file) + '</a> · ' + t.coll + ' · ' + C.fmtNum(t.segs) + ' passages, ' + C.fmtSize(t.chars) + '</dd>';
+    h += '<dt>Download</dt><dd><a href="' + C.esc(C.xmlUrl(t)) + '">XML</a> · <a href="' + C.esc(C.txtUrl(t)) + '" download>plain text</a> · <a href="' + C.esc(C.printUrl(t)) + '">printable page (PDF)</a></dd>';
     if (t.gretilUrl) h += '<dt>GRETIL</dt><dd><a href="' + C.esc(t.gretilUrl) + '">' + C.esc(t.gretilUrl) + '</a></dd>';
     if (t.licence) h += '<dt>Licence</dt><dd>' + (/^https?:/.test(t.licence) ? '<a href="' + C.esc(t.licence) + '">' + C.esc(t.licence) + '</a>' : C.esc(t.licence)) + '</dd>';
     h += '</dl>';
