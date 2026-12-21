@@ -7,7 +7,7 @@ description: >-
   texts in IAST or Devanagari, with scholarly references for every hit.
 baseurl: "/SARIT-corpus"   # the repository name; change if the repo is renamed
 url: "https://indology.github.io"
-repository: wujastyk/SARIT-corpus
+repository: INDOLOGY/SARIT-corpus
 branch: main
 markdown: kramdown
 exclude:

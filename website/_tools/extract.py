@@ -604,7 +604,7 @@ def main():
     ap.add_argument('--repo', default='.')
     ap.add_argument('--out', default='website/data')
     ap.add_argument('--only', default='')
-    ap.add_argument('--repo-name', default='wujastyk/SARIT-corpus',
+    ap.add_argument('--repo-name', default='INDOLOGY/SARIT-corpus',
                     help='GitHub owner/name of the SARIT repository (for XML links)')
     ap.add_argument('--gretil', default='',
                     help='path to a checkout of the separate GRETIL repository; if not given, '

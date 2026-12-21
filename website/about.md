@@ -76,7 +76,7 @@ printed edition or scan before they are cited.
 The library publishes its texts as Google Docs. The TEI versions searched on
 this site were converted from those documents in December 2026: 85 source
 documents were combined into 41 files, one per work, which are kept in the
-[UTDharmaCorpus](https://github.com/wujastyk/SARIT-corpus/tree/main/UTDharmaCorpus)
+[UTDharmaCorpus](https://github.com/INDOLOGY/SARIT-corpus/tree/main/UTDharmaCorpus)
 folder of the SARIT-corpus repository. The header of each file records the
 source document, the date it was downloaded, its licence statement and the
 changes made in the conversion, including the normalisation of the
@@ -110,7 +110,7 @@ The 20 TEI versions
 searchable on this site were converted to TEI format with some minor additional documentation 
 in December 2026 and are distributed under
 CC BY-NC-SA 4.0. They are kept in the
-[HathaYogaProjectCorpus](https://github.com/wujastyk/SARIT-corpus/tree/main/HathaYogaProjectCorpus)
+[HathaYogaProjectCorpus](https://github.com/INDOLOGY/SARIT-corpus/tree/main/HathaYogaProjectCorpus)
 folder of the SARIT-corpus repository. The header of each file names the
 printed edition or manuscript the e-text was taken from, with a link to a scan
 at the Internet Archive where one was found.
