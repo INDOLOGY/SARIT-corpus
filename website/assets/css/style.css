@@ -459,3 +459,52 @@ mark [class^="f-"] { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------------------------------------------------------------
+   Printable view (print.html): a clean page of the whole text, set
+   for "Save as PDF" in the browser's print dialogue. Romanised text
+   is set in Gentium Book Plus, Devanagari in Noto Serif Devanagari.
+   ------------------------------------------------------------- */
+
+.p-tools { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 14px; font-family: var(--sans); font-size: 15px; }
+.p-doc { background: var(--card); border-radius: 10px; box-shadow: 0 8px 24px var(--shadow); padding: 28px 40px 40px; max-width: 900px; }
+.p-title { margin: 0 0 4px; }
+.p-sub, .p-author { margin: 0 0 6px; font-size: 1.15em; color: var(--muted); }
+.p-meta { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; font-size: .78em; margin: 14px 0 22px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.p-meta dt { color: var(--muted); }
+.p-meta dd { margin: 0; overflow-wrap: anywhere; }
+.p-ctx { margin: 1.4em 0 .4em; padding-bottom: 2px; border-bottom: 1px solid var(--saffron); color: var(--accent); font-size: .8em; break-after: avoid; page-break-after: avoid; }
+.pseg { position: relative; margin: 0 0 .55em 7.5em; }
+.p-body.no-refs .pseg { margin-left: 0; }
+.p-ref { position: absolute; left: -7.5em; width: 7em; top: .3em; font-size: .68em; line-height: 1.3; color: var(--muted); overflow-wrap: anywhere; }
+.p-loc { display: block; }
+.pseg.latn .stext { font-family: var(--text); font-size: 1.05rem; line-height: 1.6; }
+.pseg.deva .stext { font-family: var(--deva); }
+.pseg.k-h .stext { font-weight: 700; break-after: avoid; page-break-after: avoid; }
+.pseg.k-n .stext, .pseg.k-v .stext { font-size: .85em; color: var(--muted); padding-left: 1.2em; }
+.pseg .stext { break-inside: avoid-page; page-break-inside: avoid; }
+
+@media (max-width: 640px) {
+  .p-doc { padding: 16px; }
+  .pseg { margin-left: 0; }
+  .p-ref { position: static; display: block; width: auto; }
+}
+
+@page { size: A4; margin: 20mm 18mm 22mm; }
+@media print {
+  :root, :root[data-theme="dark"] {
+    --ink: #000; --muted: #444; --accent: #6b4a0c; --card: #fff; --paper: #fff; --rule: #bbb;
+    --f-red: #B3261E; --f-darkred: #7A1410; --f-blue: #1F5FBF; --f-darkblue: #1B2A6B;
+    --f-green: #1E7A3C; --f-purple: #6B2FA0; --f-cyan: #0B7C8C;
+  }
+  html, body { background: #fff; color: #000; }
+  body { font-size: 11pt; }
+  .site-head, .site-foot, .p-tools, .status { display: none !important; }
+  main.wrap { max-width: none; padding: 0; margin: 0; }
+  .p-doc { box-shadow: none; border-radius: 0; padding: 0; max-width: none; }
+  .p-head { break-after: page; page-break-after: always; }
+  .p-title { font-size: 22pt; margin-top: 30mm; }
+  .p-meta { font-size: 8.5pt; }
+  .pseg.latn .stext { font-size: 11pt; }
+  a { color: inherit; text-decoration: none; }
+}

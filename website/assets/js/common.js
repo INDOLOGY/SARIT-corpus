@@ -28,6 +28,9 @@
     const repo = t.repo ? 'https://github.com/' + t.repo : S.repo;
     return repo + '/blob/' + (t.branch || S.branch) + '/' + path + (line ? '#L' + line : '');
   }
+  // the plain-text download (made from the TEI during the build) and the printable view
+  function txtUrl(t) { return S.base + 'data/txt/' + encodeURIComponent(t.id) + '.txt'; }
+  function printUrl(t) { return S.base + 'print.html?t=' + encodeURIComponent(t.id); }
   function readerUrl(id, seg) {
     return S.base + 'read.html?t=' + encodeURIComponent(id) + (seg != null ? '&s=' + seg + '#s' + seg : '');
   }
@@ -200,5 +203,5 @@
     return chars + ' chars';
   }
 
-  G.SaritCommon = { S, catalogue, esc, xmlUrl, readerUrl, issueUrl, citation, renderText, scriptClass, converter, looksEnglish, getScript, setScript, copyText, fmtNum, fmtSize, authorsOf, locLabel };
+  G.SaritCommon = { S, catalogue, esc, xmlUrl, txtUrl, printUrl, readerUrl, issueUrl, citation, renderText, scriptClass, converter, looksEnglish, getScript, setScript, copyText, fmtNum, fmtSize, authorsOf, locLabel };
 })(self);

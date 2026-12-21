@@ -18,7 +18,9 @@
       '<td>' + ({ Deva: 'Devanagari', Latn: 'Roman', mixed: 'mixed' }[t.script] || '') + '</td>' +
       '<td class="num">' + C.fmtSize(t.chars) + '</td>' +
       '<td class="t-acts"><a href="' + S.base + '?coll=sel&texts=' + encodeURIComponent(t.id) + '">search</a> ' +
-      '<a href="' + C.esc(C.xmlUrl(t)) + '">XML</a></td></tr>').join('');
+      '<a href="' + C.esc(C.xmlUrl(t)) + '" title="The TEI XML source file, on GitHub">XML</a> ' +
+      '<a href="' + C.esc(C.txtUrl(t)) + '" download title="Plain text, made from the TEI file">TXT</a> ' +
+      '<a href="' + C.esc(C.printUrl(t)) + '" title="A clean page of the whole text, to print or save as PDF">PDF</a></td></tr>').join('');
   }
   C.catalogue().then(cat => {
     CAT = cat;

@@ -42,6 +42,9 @@ jobs:
           pip install lxml
           python website/_tools/extract.py --repo . --gretil _gretil --gretil-repo-name "$GRETIL_REPO" --out website/data
 
+      - name: Make the plain-text downloads from the TEI files (XSLT)
+        run: python website/_tools/make_txt.py --repo . --gretil _gretil --data website/data
+
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"

@@ -32,10 +32,17 @@ from the Actions tab ("Run workflow").
      reference (`xml:id`, `@n` or `<label>`), page/line of the printed edition
      (`<pb/>`, `<lb/>`), line number in the XML file, and sub-references inside
      the passage (half-verse ids, anchors, page breaks).
-2. The pages (`index.html`, `texts.html`, `read.html`, `help.md`) load that data in
+   Then `_tools/make_txt.py` converts every text in the catalogue with the XSLT
+   stylesheet `_tools/tei-to-txt.xsl` and writes `data/txt/<id>.txt`, the plain-text
+   download offered on the Texts page (header, text, notes in square brackets; the
+   editor's readings of `<app>` and `<choice>`; no `<rdg>`, `<sic>` or `<del>`).
+2. The pages (`index.html`, `texts.html`, `read.html`, `print.html`, `help.md`) load that data in
    the browser. Searching is done in web workers (`assets/js/search-worker.js`);
    `assets/js/translit.js` converts texts and queries to a common normalised IAST
-   form, so IAST and Devanagari match each other.
+   form, so IAST and Devanagari match each other. `print.html?t=<id>` shows the whole
+   of one text on a clean page with a print stylesheet (A4, Gentium Book Plus for
+   romanised text, Noto Serif Devanagari for Devanagari), so that the browser's
+   "Save as PDF" makes a PDF on demand. No PDFs are stored.
 3. `.github/workflows/search-site.yml` runs the extractor and Jekyll on every push
    to `main` and deploys the result. The `data/` folder is generated, not committed.
 
@@ -50,6 +57,7 @@ The workflow file must be in `.github/workflows/` on the `main` branch.
 pip install lxml
 git clone https://github.com/wujastyk/GRETIL-corpus ../GRETIL-corpus
 python3 website/_tools/extract.py --repo . --gretil ../GRETIL-corpus --out website/data   # ~1–2 minutes
+python3 website/_tools/make_txt.py --repo . --gretil ../GRETIL-corpus --data website/data   # plain-text downloads
 cd website
 bundle install
 bundle exec jekyll serve      # then open http://localhost:4000/SARIT-corpus/
