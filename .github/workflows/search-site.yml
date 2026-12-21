@@ -1,4 +1,4 @@
-# Builds the SARIT corpus search site (website/) and publishes it on GitHub Pages.
+# Builds the SARIT Corpora Search site (website/) and publishes it on GitHub Pages.
 # One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 name: Build and deploy search site
 
