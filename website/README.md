@@ -14,7 +14,7 @@ A Jekyll site that searches four collections of TEI files:
 * the GRETIL texts, in the separate repository
   [wujastyk/GRETIL-corpus](https://github.com/wujastyk/GRETIL-corpus).
 
-It is published with GitHub Pages at <https://wujastyk.github.io/SARIT-corpus/>.
+It is published with GitHub Pages at <https://indology.github.io/SARIT-corpus/>.
 
 The build checks out both repositories. It runs on every push to `main` here,
 and also when the GRETIL repository sends a `gretil-updated` signal (its own

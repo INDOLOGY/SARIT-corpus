@@ -6,7 +6,7 @@ description: >-
   Search the SARIT, GRETIL, UT Dharmaśāstra TEI corpus and the Haṭha Yoga Project corpus of Sanskrit and other Indian-language
   texts in IAST or Devanagari, with scholarly references for every hit.
 baseurl: "/SARIT-corpus"   # the repository name; change if the repo is renamed
-url: "https://wujastyk.github.io"
+url: "https://indology.github.io"
 repository: wujastyk/SARIT-corpus
 branch: main
 markdown: kramdown
