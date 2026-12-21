@@ -1,4 +1,4 @@
-# Jekyll configuration for the SARIT corpus search site.
+# Jekyll configuration for the SARIT Corpora Search site.
 # The site source lives in /website; the text data (website/data) is generated
 # by _tools/extract.py during the GitHub Actions build and is not committed.
 title: SARIT Corpora Search
@@ -7,7 +7,7 @@ description: >-
   texts in IAST or Devanagari, with scholarly references for every hit.
 baseurl: "/SARIT-corpus"   # the repository name; change if the repo is renamed
 url: "https://indology.github.io"
-repository: wujastyk/SARIT-corpus
+repository: INDOLOGY/SARIT-corpus
 branch: main
 markdown: kramdown
 exclude:

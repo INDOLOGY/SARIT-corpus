@@ -1,4 +1,4 @@
-# SARIT corpus search site
+# SARIT Corpora Search site
 
 A Jekyll site that searches four collections of TEI files:
 

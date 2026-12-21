@@ -27,7 +27,7 @@
     if (t.licence) h += '<dt>Licence</dt><dd>' + (/^https?:/.test(t.licence) ? '<a href="' + C.esc(t.licence) + '">' + C.esc(t.licence) + '</a>' : C.esc(t.licence)) + '</dd>';
     h += '</dl>';
     $('#r-head').innerHTML = h;
-    document.title = t.title + ' · SARIT Corpus Search';
+    document.title = t.title + ' · SARIT Corpora Search';
     $('#r-search').href = S.base + '?coll=sel&texts=' + encodeURIComponent(t.id) + '&q=';
   }
 

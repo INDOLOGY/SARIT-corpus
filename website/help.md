@@ -9,7 +9,7 @@ slug: help
 
 Type a word or phrase and press **Search**. The search runs in your browser over
 the TEI files of two repositories: the SARIT texts in
-[wujastyk/SARIT-corpus](https://github.com/wujastyk/SARIT-corpus) and the GRETIL
+[INDOLOGY/SARIT-corpus](https://github.com/INDOLOGY/SARIT-corpus) and the GRETIL
 texts in [wujastyk/GRETIL-corpus](https://github.com/wujastyk/GRETIL-corpus).
 
 ## Scripts and transliteration
